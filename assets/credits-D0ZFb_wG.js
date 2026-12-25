@@ -6,5 +6,7 @@ const n=`[
   "icones.json",
   "modelos.json",
   "texturas.json",
-  "texturas-forjaferro.json"
-]`;export{n as default};
+  "texturas-forjaferro.json",
+  "texturas-masmorra.json"
+]
+`;export{n as default};
