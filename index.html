@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reinos Esquecidos</title>
+  <meta name="description" content="RPG 3D de fantasia medieval sombria com co-op online, jogado direto no navegador." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0a0d'/%3E%3Cpath d='M16 3c-3 6 3 8 0 13s3 7 0 13' stroke='%23b070ff' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-cIPWzk7s.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DS72UNC1.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="vignette"></div>
+  <div id="floaters"></div>
+
+  <div id="hud" hidden>
+    <div id="status">
+      <div id="portrait"><span id="portraitIcon"></span><b id="lvl">1</b></div>
+      <div id="bars">
+        <div class="bar hp"><i id="hpFill"></i><span id="hpText"></span></div>
+        <div class="bar en"><i id="enFill"></i><span id="enText"></span></div>
+        <div class="bar xp"><i id="xpFill"></i><span id="xpText"></span></div>
+        <div id="mini">
+          <div class="pill" title="Medo: cresce no escuro, longe de luz e de aliados">👁 <div class="tiny fear"><i id="fearFill"></i></div></div>
+          <div class="pill" title="Óleo da lanterna (L liga e desliga)">🪔 <div class="tiny oil"><i id="oilFill"></i></div></div>
+          <div class="pill" id="buffs"></div>
+        </div>
+      </div>
+    </div>
+    <div id="tracker"></div>
+    <div id="mapWrap"><canvas id="minimap" width="168" height="168"></canvas><b class="north">N</b></div>
+    <div id="region"></div>
+    <div id="party"></div>
+    <div id="boss" hidden><div id="bossName"></div><div class="bar bossbar"><i id="bossFill"></i></div></div>
+    <div id="cross"></div>
+    <div id="prompt" hidden></div>
+    <div id="hint" hidden>Clique no jogo para controlar a câmera · <b>Esc</b> ou <b>Tab</b> solta o mouse</div>
+    <div id="chatBox"><div id="log"></div><input id="chatIn" maxlength="200" placeholder="Enter para escrever no chat..." /></div>
+    <div id="hotbar"></div>
+    <div id="sideMenu"></div>
+  </div>
+
+  <div id="banner"><div id="bannerTitle"></div><div id="bannerSub"></div></div>
+  <div id="dialog" hidden></div>
+  <div id="modal" hidden><div id="panel"></div></div>
+  <div id="intro" hidden><div id="introLine"></div><div id="introTitle">REINOS ESQUECIDOS</div><div class="skip">Espaço ou clique para pular</div></div>
+  <div id="menu"></div>
+  <div id="fade"></div>
+</body>
+</html>
