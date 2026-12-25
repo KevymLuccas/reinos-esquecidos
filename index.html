@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Reinos Esquecidos</title>
+    <title>Reinos Esquecidos 2.0</title>
     <meta name="description" content="RPG 3D de fantasia medieval sombria com co-op online, jogado direto no navegador." />
     <link
       rel="icon"
@@ -13,8 +13,8 @@
     <link rel="preload" href="./fonts/oswald-600.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin />
-    <script type="module" crossorigin src="./assets/index-A_awm96v.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BklfCaC9.css">
+    <script type="module" crossorigin src="./assets/index-BJD-AyQa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C8QSr3f9.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -32,7 +32,7 @@
               <div class="trilho"><u id="hpLag"></u><i id="hpFill"></i></div>
               <span id="hpText" class="num"></span>
             </div>
-            <div class="vbar en">
+            <div class="vbar en" id="enBar">
               <div class="trilho"><i id="enFill"></i></div>
               <span id="enText" class="num"></span>
             </div>
@@ -55,10 +55,22 @@
         <div id="bossName"></div>
         <div class="trilho"><i id="bossFill"></i></div>
       </div>
+      <!-- duelo: vidas em cima, contagem e resultado no centro, convite -->
+      <div id="duelo">
+        <div class="lado"><span>Você</span><div class="trilho"><i id="duEu"></i></div></div>
+        <span class="vs" data-ic="duelo"></span>
+        <div class="lado"><span id="duNome"></span><div class="trilho"><i id="duFill"></i></div></div>
+      </div>
+      <div id="duCentro"></div>
+      <div id="duConvite"></div>
       <!-- centro: mira, direção do dano, interação -->
       <div id="mira"><i class="pt"></i><i class="tk a"></i><i class="tk b"></i><i class="tk c"></i><i class="tk d"></i><i class="hm"></i></div>
       <div id="dano"></div>
+      <svg id="carga" viewBox="-20 -20 40 40" aria-hidden="true"><circle r="15" class="trilha" /><circle id="cargaArco" r="15" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90)" /></svg>
       <div id="prompt"><span class="tecla" id="promptKey"></span><span id="promptText"></span></div>
+      <!-- coleta: barra enquanto segura E, e o que caiu -->
+      <div id="coleta"><div id="coletaTxt"></div><div class="trilho"><i id="coletaFill"></i></div><small>solte <span class="tecla" id="coletaKey"></span> para parar</small></div>
+      <div id="ganhos"></div>
       <div id="hint" hidden><span>Clique no jogo para controlar a câmera</span><span class="tecla">Esc</span><span>solta o mouse</span></div>
       <!-- embaixo: avisos e chat (esquerda), atalhos (centro), dica (direita), experiência (borda) -->
       <div id="rodape">
@@ -68,6 +80,8 @@
           <div class="chatLinha"><span class="tecla">Enter</span><input id="chatIn" maxlength="200" placeholder="Escrever para o grupo" /></div>
         </div>
       </div>
+      <!-- montaria: só enquanto montado -->
+      <div id="montaria"><span id="mtIc"></span><div class="trilho"><i id="mtFill"></i></div><span class="alt"><span data-ic="altitude"></span><b id="mtAlt" class="num"></b></span></div>
       <div id="hotbar"></div>
       <div id="dica"></div>
       <div id="xp"><i id="xpFill"></i></div>
@@ -83,7 +97,7 @@
       <div id="morte" hidden></div>
       <div id="dialog" class="dialogo" hidden></div>
       <div id="modal" class="modal" hidden><div id="panel" class="janela"></div></div>
-      <div id="dica" class="ficha" hidden></div>
+      <div id="fichaDica" class="ficha" hidden></div>
       <div id="intro" hidden>
         <div id="introLine"></div>
         <div id="introTitle">REINOS ESQUECIDOS</div>
