@@ -1,51 +1,98 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Reinos Esquecidos</title>
-  <meta name="description" content="RPG 3D de fantasia medieval sombria com co-op online, jogado direto no navegador." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0a0d'/%3E%3Cpath d='M16 3c-3 6 3 8 0 13s3 7 0 13' stroke='%23b070ff' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
-  <script type="module" crossorigin src="./assets/index-cIPWzk7s.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DS72UNC1.css">
-</head>
-<body>
-  <canvas id="game"></canvas>
-  <div id="vignette"></div>
-  <div id="floaters"></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reinos Esquecidos</title>
+    <meta name="description" content="RPG 3D de fantasia medieval sombria com co-op online, jogado direto no navegador." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f0d0c'/%3E%3Cpath d='M16 3c-3 6 3 8 0 13s3 7 0 13' stroke='%23b5432a' stroke-width='3' fill='none'/%3E%3C/svg%3E"
+    />
+    <link rel="preload" href="./fonts/oswald-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/oswald-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" crossorigin src="./assets/index-A_awm96v.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BklfCaC9.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
 
-  <div id="hud" hidden>
-    <div id="status">
-      <div id="portrait"><span id="portraitIcon"></span><b id="lvl">1</b></div>
-      <div id="bars">
-        <div class="bar hp"><i id="hpFill"></i><span id="hpText"></span></div>
-        <div class="bar en"><i id="enFill"></i><span id="enText"></span></div>
-        <div class="bar xp"><i id="xpFill"></i><span id="xpText"></span></div>
-        <div id="mini">
-          <div class="pill" title="Medo: cresce no escuro, longe de luz e de aliados">👁 <div class="tiny fear"><i id="fearFill"></i></div></div>
-          <div class="pill" title="Óleo da lanterna (L liga e desliga)">🪔 <div class="tiny oil"><i id="oilFill"></i></div></div>
-          <div class="pill" id="buffs"></div>
+    <!-- ================= HUD (src/ui/hud/*, src/ui/hud.css) ================= -->
+    <div id="floaters"></div>
+    <div id="hud" hidden>
+      <div id="marcas"></div>
+      <!-- canto de cima, esquerda: vitais, objetivo, aliados -->
+      <div id="esq">
+        <div id="vitais">
+          <div id="emblema"><span id="emblemaIc"></span><b id="lvl">1</b></div>
+          <div id="barras">
+            <div class="vbar hp">
+              <div class="trilho"><u id="hpLag"></u><i id="hpFill"></i></div>
+              <span id="hpText" class="num"></span>
+            </div>
+            <div class="vbar en">
+              <div class="trilho"><i id="enFill"></i></div>
+              <span id="enText" class="num"></span>
+            </div>
+            <div id="estado">
+              <span class="ctx" id="medoPill"><span data-ic="medo"></span><span class="mini medo"><i id="fearFill"></i></span></span>
+              <span class="ctx" id="oleoPill"><span data-ic="lanterna"></span><span class="mini oleo"><i id="oilFill"></i></span><span class="tecla" id="oleoKey"></span></span>
+              <span id="buffs"></span>
+            </div>
+          </div>
+        </div>
+        <div id="objetivo"><span class="tecla" id="objKey"></span><span id="objText"></span><span id="objDist" class="num"></span></div>
+        <div id="party"></div>
+      </div>
+      <!-- canto de cima, direita: minimapa e região -->
+      <div id="dir">
+        <div id="mapWrap"><canvas id="minimap" width="168" height="168"></canvas><b class="north">N</b><span class="tecla mapKey" id="mapKey"></span></div>
+        <div id="region"><b id="regionName"></b><span id="regionSub"></span></div>
+      </div>
+      <div id="boss">
+        <div id="bossName"></div>
+        <div class="trilho"><i id="bossFill"></i></div>
+      </div>
+      <!-- centro: mira, direção do dano, interação -->
+      <div id="mira"><i class="pt"></i><i class="tk a"></i><i class="tk b"></i><i class="tk c"></i><i class="tk d"></i><i class="hm"></i></div>
+      <div id="dano"></div>
+      <div id="prompt"><span class="tecla" id="promptKey"></span><span id="promptText"></span></div>
+      <div id="hint" hidden><span>Clique no jogo para controlar a câmera</span><span class="tecla">Esc</span><span>solta o mouse</span></div>
+      <!-- embaixo: avisos e chat (esquerda), atalhos (centro), dica (direita), experiência (borda) -->
+      <div id="rodape">
+        <div id="feed"></div>
+        <div id="chatBox">
+          <div id="log"></div>
+          <div class="chatLinha"><span class="tecla">Enter</span><input id="chatIn" maxlength="200" placeholder="Escrever para o grupo" /></div>
         </div>
       </div>
+      <div id="hotbar"></div>
+      <div id="dica"></div>
+      <div id="xp"><i id="xpFill"></i></div>
     </div>
-    <div id="tracker"></div>
-    <div id="mapWrap"><canvas id="minimap" width="168" height="168"></canvas><b class="north">N</b></div>
-    <div id="region"></div>
-    <div id="party"></div>
-    <div id="boss" hidden><div id="bossName"></div><div class="bar bossbar"><i id="bossFill"></i></div></div>
-    <div id="cross"></div>
-    <div id="prompt" hidden></div>
-    <div id="hint" hidden>Clique no jogo para controlar a câmera · <b>Esc</b> ou <b>Tab</b> solta o mouse</div>
-    <div id="chatBox"><div id="log"></div><input id="chatIn" maxlength="200" placeholder="Enter para escrever no chat..." /></div>
-    <div id="hotbar"></div>
-    <div id="sideMenu"></div>
-  </div>
+    <div id="banner">
+      <div id="bannerTitle"></div>
+      <div id="bannerRule"></div>
+      <div id="bannerSub"></div>
+    </div>
 
-  <div id="banner"><div id="bannerTitle"></div><div id="bannerSub"></div></div>
-  <div id="dialog" hidden></div>
-  <div id="modal" hidden><div id="panel"></div></div>
-  <div id="intro" hidden><div id="introLine"></div><div id="introTitle">REINOS ESQUECIDOS</div><div class="skip">Espaço ou clique para pular</div></div>
-  <div id="menu"></div>
-  <div id="fade"></div>
-</body>
+    <!-- ================= TELAS (src/ui/panels/*, src/main.ts, src/ui/panels.css) ================= -->
+    <div id="screens">
+      <div id="morte" hidden></div>
+      <div id="dialog" class="dialogo" hidden></div>
+      <div id="modal" class="modal" hidden><div id="panel" class="janela"></div></div>
+      <div id="dica" class="ficha" hidden></div>
+      <div id="intro" hidden>
+        <div id="introLine"></div>
+        <div id="introTitle">REINOS ESQUECIDOS</div>
+        <div class="skip"><span class="tecla">Espaço</span> ou clique para pular</div>
+      </div>
+      <canvas id="brasas"></canvas>
+      <div id="menu"></div>
+    </div>
+
+    <div id="fade"></div>
+  </body>
 </html>

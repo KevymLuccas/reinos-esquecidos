@@ -1,0 +1,7 @@
+[
+ { "arquivo": "public/fonts/oswald-600.woff2", "nome": "Oswald SemiBold (latin)", "autor": "The Oswald Project Authors (Vernon Adams, Kalapi Gajjar, Cyreal)", "licenca": "SIL Open Font License 1.1", "fonte": "https://cdn.jsdelivr.net/fontsource/fonts/oswald@latest/latin-600-normal.woff2", "uso": "títulos, botões, nomes e números" },
+ { "arquivo": "public/fonts/oswald-700.woff2", "nome": "Oswald Bold (latin)", "autor": "The Oswald Project Authors (Vernon Adams, Kalapi Gajjar, Cyreal)", "licenca": "SIL Open Font License 1.1", "fonte": "https://cdn.jsdelivr.net/fontsource/fonts/oswald@latest/latin-700-normal.woff2", "uso": "títulos grandes" },
+ { "arquivo": "public/fonts/barlow-400.woff2", "nome": "Barlow Regular (latin)", "autor": "The Barlow Project Authors (Jeremy Tribby)", "licenca": "SIL Open Font License 1.1", "fonte": "https://cdn.jsdelivr.net/fontsource/fonts/barlow@latest/latin-400-normal.woff2", "uso": "texto corrido" },
+ { "arquivo": "public/fonts/barlow-500.woff2", "nome": "Barlow Medium (latin)", "autor": "The Barlow Project Authors (Jeremy Tribby)", "licenca": "SIL Open Font License 1.1", "fonte": "https://cdn.jsdelivr.net/fontsource/fonts/barlow@latest/latin-500-normal.woff2", "uso": "texto de destaque leve" },
+ { "arquivo": "public/fonts/barlow-600.woff2", "nome": "Barlow SemiBold (latin)", "autor": "The Barlow Project Authors (Jeremy Tribby)", "licenca": "SIL Open Font License 1.1", "fonte": "https://cdn.jsdelivr.net/fontsource/fonts/barlow@latest/latin-600-normal.woff2", "uso": "texto em negrito" }
+]
