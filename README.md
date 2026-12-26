@@ -124,15 +124,32 @@ O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
 | <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>Esc</kbd> | Pausa (solta o mouse) |
 
+### Com controle
+
+Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão: as dicas da tela passam a mostrar os botões dele. Mexeu no teclado ou no mouse, elas voltam. A lista completa fica na pausa.
+
+| Xbox / PlayStation | Ação | Xbox / PlayStation | Ação |
+|---|---|---|---|
+| Analógico esquerdo | Andar (apertar liga ou desliga a corrida) | <kbd>X</kbd> / quadrado | Interagir e pegar itens (segure para coletar) |
+| Analógico direito | Câmera (apertar trava a mira) | <kbd>Y</kbd> / triângulo | Golpe próprio da arma |
+| <kbd>A</kbd> / xis | Pular (voando, subir) | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>A</kbd> <kbd>B</kbd> <kbd>X</kbd> <kbd>Y</kbd> | Usar habilidades |
+| <kbd>B</kbd> / círculo | Esquivar (voando, descer) | Direcional para cima, para a direita | Poção de vida, poção de energia |
+| <kbd>RB</kbd> / <kbd>R1</kbd> | Ataque leve | Direcional para baixo, para a esquerda | Sacar ou guardar a arma, lanterna |
+| <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe pesado | <kbd>LT</kbd> / <kbd>L2</kbd> + direcional para cima, para baixo | Chamar a montaria, montar ou desmontar |
+| <kbd>LB</kbd> / <kbd>L1</kbd> | Defender (no tempo certo, apara) | <kbd>View</kbd> / <kbd>Share</kbd> | Inventário (<kbd>LB</kbd> e <kbd>RB</kbd> trocam de painel) |
+| <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>View</kbd> / <kbd>Share</kbd> | Mapa |
+
+Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
+
 ## Antes de partir
 
-- **Nada para instalar, nenhum cadastro.** Abra o endereço num computador com teclado e mouse, de preferência no Chrome ou no Edge atualizados. O navegador precisa de WebGL 2.
+- **Nada para instalar, nenhum cadastro.** Abra o endereço num computador, com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados. O navegador precisa de WebGL 2.
 - **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre. Se preferir, fixe em Baixo, Médio ou Alto.
 - **O progresso fica no seu navegador.** O jogo salva sozinho e há três espaços manuais. Limpar os dados do site apaga tudo. Em janela anônima, não conte com ele depois. Em outro navegador ou computador, você começa do zero.
 
 ## Ainda na bigorna
 
-Em desenvolvimento, chegando uma atualização por vez: ondas de criaturas à noite, os gigantes Montaros, poderes especiais para cada classe, acampar em barraca, jogar com controle e no celular, visão em primeira pessoa e conta para guardar o progresso.
+Em desenvolvimento, chegando uma atualização por vez: ondas de criaturas à noite, os gigantes Montaros, poderes especiais para cada classe, acampar em barraca, jogar no celular, visão em primeira pessoa e conta para guardar o progresso.
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
