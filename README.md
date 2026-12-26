@@ -19,6 +19,8 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
+<p align="center"><sub>Versão 2.2.14 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
 ## Onde você veio parar
@@ -148,9 +150,50 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 - **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre. Se preferir, fixe em Baixo, Médio ou Alto.
 - **O progresso fica no seu navegador.** O jogo salva sozinho e há três espaços manuais. Limpar os dados do site apaga tudo. Em janela anônima, não conte com ele depois. Em outro navegador ou computador, você começa do zero.
 
+## O que já saiu da forja
+
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.14, de 26 de dezembro de 2026.**
+
+**26 de dezembro**
+
+- **2.2.14** · Nenhuma criatura aparece do nada: cada uma surge com animação própria e um aviso antes.
+- **2.2.13** · Controle de Xbox, de PlayStation e genérico, com os botões certos na tela, foco nos menus, remapear e vibração.
+- **2.2.12** · O herói nada de verdade: braçada, boiar e mergulho, com a arma guardada.
+
+**25 de dezembro**
+
+- **2.2.11** · O castelo ao norte de Auren desceu ao nível do chão, com portão e muralha inteiros, e o cemitério foi arrumado.
+- **2.2.10** · As criaturas não reiniciam nem piscam mais a animação ao andar, perseguir ou se amontoar.
+- **2.2.9** · Quem leva um golpe fica atordoado por um instante e perde o ataque que armava.
+- **2.2.8** · O chat não abre mais a pausa sozinho.
+- **2.2.7** · Armas firmes na mão das quatro classes: o Mago aponta o cajado e a magia sai da ponta.
+- **2.2.6** · Inimigos e chefes com corpos novos e aviso antes do golpe. Chefe de covil só aparece na missão dele.
+- **2.2.5** · Mouse e movimento mais soltos, e o fim do passo deslizando para trás com a mira travada.
+- **2.2.4** · A história funciona em co-op, com missões em grupo e um Fragmento para cada jogador.
+- **2.2.3** · Co-op mais firme: consertos na sala, no duelo e nas missões em grupo, e os inimigos pararam de piscar.
+- **2.2.2** · Pulo, câmera e flechas.
+- **2.2.1** · Créditos novos.
+- **2.2** · Luz nova, catacumbas com textura, começo de jogo recalibrado e forja nas cidades.
+- **Segunda reforma** · Quatro cidades grandes, montarias, mais inimigos, mais história e duelo entre jogadores.
+- **Primeira reforma** · Mundo, interface, combate, armas, sons e efeitos refeitos. Chega a forja de armas.
+- **Primeira versão** · O Ato I jogável.
+
 ## Ainda na bigorna
 
-Em desenvolvimento, chegando uma atualização por vez: ondas de criaturas à noite, os gigantes Montaros, poderes especiais para cada classe, acampar em barraca, jogar no celular, visão em primeira pessoa e conta para guardar o progresso.
+**Sobre a bigorna agora**
+
+- **Visão em primeira pessoa.** O mundo visto por dentro do elmo: as próprias mãos, a arma, o escudo e a sela. Está na quinta passada de acabamento e só sai quando não houver defeito à vista.
+- **Heróis guardados.** Um cofre no próprio aparelho que guarda cada versão do herói, para que nenhum progresso suma por engano. Em revisão.
+- **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor está sendo erguido e a parte de dentro do jogo passa por consertos.
+
+**Na fila da forja**
+
+- Ondas de criaturas à noite.
+- Poderes especiais para cada classe, a começar pela telecinese do Mago.
+- Os gigantes Montaros.
+- Acampar em barraca e descansar com os amigos.
+- Caçadores raros, daqueles de que se foge.
+- Jogar no celular, com toque.
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
