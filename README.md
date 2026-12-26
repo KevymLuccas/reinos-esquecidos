@@ -84,6 +84,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 
 - **Lutar.** Ataque leve, golpe pesado, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
+- **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, os inimigos percebem você de mais longe e aparece o que não aparece de dia.
 - **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
