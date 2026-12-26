@@ -132,7 +132,7 @@ O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a
 
 ## Ainda na bigorna
 
-Em desenvolvimento, chegando uma atualização por vez: ondas de criaturas à noite, os gigantes Montaros, poderes especiais para cada classe, nadar e acampar em barraca.
+Em desenvolvimento, chegando uma atualização por vez: ondas de criaturas à noite, os gigantes Montaros, poderes especiais para cada classe, acampar em barraca, jogar com controle e no celular, visão em primeira pessoa e conta para guardar o progresso.
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
