@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 28" width="880" height="28" role="img" aria-label="Divisor">
+<title>Divisor</title>
+<defs>
+<linearGradient id="fe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a423a"/><stop offset=".45" stop-color="#2e2924"/><stop offset="1" stop-color="#1b1815"/></linearGradient>
+<linearGradient id="bo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a7b6a"/><stop offset=".5" stop-color="#4a4139"/><stop offset="1" stop-color="#0d0b0a"/></linearGradient>
+<radialGradient id="re" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#a09180"/><stop offset=".45" stop-color="#554b41"/><stop offset="1" stop-color="#15120f"/></radialGradient>
+<filter id="gr" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".035 .16" numOctaves="4" seed="11"/><feColorMatrix values="0 0 0 0 .02  0 0 0 0 .015  0 0 0 0 .01  1.9 0 0 0 -.72"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+<filter id="cl" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".5 .7" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .75  0 0 0 0 .66  0 0 0 0 .55  0 2.6 0 0 -1.5"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+<radialGradient id="lo"><stop offset="0" stop-color="#ffb066"/><stop offset=".45" stop-color="#dc6536"/><stop offset="1" stop-color="#8f3018"/></radialGradient></defs>
+<path d="M6 14L30 11.4L424 10.6L424 17.4L30 16.6ZM874 14L850 11.4L456 10.6L456 17.4L850 16.6Z" fill="#3b342e"/><path d="M6 14L30 11.4L424 10.6L424 17.4L30 16.6ZM874 14L850 11.4L456 10.6L456 17.4L850 16.6Z" fill="none" stroke="#0d0b0a" stroke-width="1"/>
+<path d="M30 12.4L424 11.7M850 12.4L456 11.7" stroke="#847666" stroke-opacity=".6" stroke-width="1"/>
+<path d="M440 1.5L460 14L440 26.5L420 14Z" fill="#2e2924" stroke="#0d0b0a"/><path d="M421.5 13.8L440 2.4L458.5 13.8" fill="none" stroke="#8a7b6a" stroke-width="1"/>
+<path d="M440 7L451.5 14L440 21L428.500 14Z" fill="url(#lo)" stroke="#120d0a"/>
+<circle cx="408" cy="14.9" r="4.1" fill="#0b0908" opacity=".75"/><circle cx="408" cy="14" r="3.2" fill="url(#re)"/><circle cx="472" cy="14.9" r="4.1" fill="#0b0908" opacity=".75"/><circle cx="472" cy="14" r="3.2" fill="url(#re)"/>
+</svg>

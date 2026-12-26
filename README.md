@@ -1,0 +1,171 @@
+<p align="center">
+  <a href="https://kevymluccas.github.io/reinos-esquecidos/"><img src="midia/capa.jpg" width="880" alt="Tela de título de Reinos Esquecidos: a Vila de Auren ao entardecer, com os lampiões da praça acesos"></a>
+</p>
+
+<h1 align="center">Reinos Esquecidos</h1>
+
+<p align="center"><b>Uma Fenda voltou a respirar em Eldoria. Leve óleo para a lanterna.</b></p>
+
+<p align="center">
+  <a href="https://kevymluccas.github.io/reinos-esquecidos/"><img src="midia/jogar.svg" width="460" alt="Jogar agora, direto no navegador"></a>
+</p>
+
+<p align="center"><a href="https://kevymluccas.github.io/reinos-esquecidos/">https://kevymluccas.github.io/reinos-esquecidos/</a></p>
+
+<p align="center">
+  <img src="midia/sem-instalar.svg" width="250" alt="Roda no navegador">
+  <img src="midia/dupla.svg" width="250" alt="Co-op online">
+</p>
+
+<p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
+
+<p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
+
+## Onde você veio parar
+
+Você acorda na hospedaria da Vila de Auren com uma arma gasta, um gibão puído e um só óleo de lanterna. Três aldeões sumiram na estrada do leste, e quem volta de lá fala de vozes chamando pelo nome.
+
+Há mil anos, um império abriu portas que não devia e virou ruína em uma única noite. Agora uma delas voltou a respirar, aqui perto. E a noite sempre chega.
+
+> "Tranque a porta ao sair. Depois que os sinos param, eu não abro para ninguém."
+>
+> Mirela, dona da hospedaria
+
+## O que há lá fora
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="midia/vila.jpg" width="420" alt="Praça da Vila de Auren ao entardecer, com aldeões, fogueira, poço e janelas acesas"><br><sub>Auren ao cair da tarde. Aproveite o fogo enquanto ele dura.</sub></td>
+    <td width="50%" align="center"><img src="midia/floresta.jpg" width="420" alt="Três Esquecidos cercam o herói na estrada da floresta, à noite"><br><sub>De noite, a estrada não é sua.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="midia/combate.jpg" width="420" alt="Mago lança projéteis arcanos roxos contra os Esquecidos"><br><sub>O mago estudou o que destruiu os antigos. Continua estudando.</sub></td>
+    <td width="50%" align="center"><img src="midia/cidade.jpg" width="420" alt="O herói diante do portão de Zahir, com muralha de arenito e braseiros acesos"><br><sub>Zahir, no deserto. O portão está aberto. Desconfie.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="midia/montaria.jpg" width="420" alt="O herói voa montado em um dragão negro sobre a floresta"><br><sub>Cavalo se compra. Dragão, ninguém vende.</sub></td>
+    <td width="50%" align="center"><img src="midia/masmorra.jpg" width="420" alt="Salão de pedra no fundo das catacumbas, com um esqueleto gigante de chifres acorrentado diante de uma luz branca"><br><sub>O ar que sobe dali é mais velho que a vila.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="midia/dupla.jpg" width="420" alt="Guerreiro e mago lado a lado na estrada da floresta, em co-op"><br><sub>Duas tochas espantam mais sombra que uma.</sub></td>
+    <td width="50%" align="center"><img src="midia/painel.jpg" width="420" alt="Inventário aberto, comparando a espada lendária Dente do Inverno com a arma equipada"><br><sub>Compare antes de trocar. Sua vida depende do ferro.</sub></td>
+  </tr>
+</table>
+
+## Quem você vai ser
+
+A classe define sua arma, suas quatro habilidades e seus talentos. Não dá para trocar depois.
+
+| Classe | O que dizem dela | Armas |
+|---|---|---|
+| **Guerreiro** | Aço, escudo e teimosia. | Espadas, montante, machado, maça e lança |
+| **Arqueiro** | Mata antes que a coisa chegue perto. Depois corre. | Arcos e besta |
+| **Mago** | Estudou o que destruiu os antigos. | Cajados e varinha |
+| **Assassino** | Rápido, silencioso e muito mais frágil do que parece. | Adagas, kunais e katana |
+
+Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errante sem Passado. Ela muda seus atributos, suas moedas e o que alguns moradores dizem a você.
+
+## Até onde vão as estradas
+
+| Reino | O que se conta | Onde bater à porta |
+|---|---|---|
+| **Eldoria** | Pinheiros e névoa baixa. Onde a primeira Fenda se abriu. | Vila de Auren |
+| **Lúmora** | Árvores gigantes. Algo tece a floresta por dentro. | Lumeval |
+| **Karvorn** | Pedra, minas e ferro. As forjas esfriaram. | Forjaferro |
+| **Zharak** | Deserto vermelho. Água virou moeda, e a moeda virou sangue. | Zahir |
+| **Vargard** | Neve e lagos congelados. Os mortos do norte não ficam mortos. | Hrimgard |
+
+- **Três atos, 43 missões.** No segundo ato, quatro cidades pedem socorro na mesma noite. Você decide qual estrada tomar primeiro.
+- **45 lugares para descobrir** fora das cidades. Procure o Poço das Vozes e a Ponte sem Rio.
+- **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
+- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão.
+
+## O que se aprende para durar
+
+- **Lutar.** Ataque leve, golpe pesado, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio.
+- **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
+- **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, os inimigos percebem você de mais longe e aparece o que não aparece de dia.
+- **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
+- **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
+
+Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
+
+<p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
+
+## Não vá sozinho
+
+Cabem até quatro jogadores numa sala. Cada um traz o próprio personagem e fica com o próprio saque.
+
+1. Todos abrem o jogo e entram com seu personagem.
+2. Quem vai receber aperta <kbd>O</kbd>, clica em **Criar sala** e depois em **Copiar código**.
+3. Mande o código de 5 caracteres aos amigos.
+4. Quem chega aperta <kbd>O</kbd>, digita o código e clica em **Entrar**.
+
+O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a conversa azedar, há duelo: <kbd>E</kbd> perto do outro para desafiar. Ninguém perde equipamento nem moeda; só a poção bebida não volta.
+
+> **Não conectou?** Todos precisam estar na mesma versão: recarreguem a página com <kbd>Ctrl</kbd> + <kbd>F5</kbd>. Algumas redes de empresa ou de celular podem bloquear a conexão.
+
+## Onde pôr as mãos
+
+| Tecla | Ação | Tecla | Ação |
+|---|---|---|---|
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Andar | <kbd>E</kbd> | Interagir e pegar itens (segure para coletar) |
+| Mouse | Câmera e mira (a roda aproxima e afasta) | <kbd>L</kbd> | Acender ou apagar a lanterna |
+| <kbd>Shift</kbd> | Correr | <kbd>H</kbd> | Chamar a montaria (segure para escolher) |
+| <kbd>Espaço</kbd> | Pular (voando, subir) | <kbd>X</kbd> | Montar ou desmontar |
+| <kbd>Q</kbd> | Esquivar | <kbd>Z</kbd> | Voando: descer e pousar |
+| Clique esquerdo | Ataque leve | <kbd>I</kbd> | Inventário |
+| Clique direito | Golpe pesado | <kbd>C</kbd> | Personagem |
+| <kbd>F</kbd> | Defender (no tempo certo, apara) | <kbd>K</kbd> | Habilidades |
+| <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> | Usar habilidades | <kbd>J</kbd> | Diário de missões |
+| <kbd>R</kbd> | Golpe próprio da arma | <kbd>M</kbd> | Mapa |
+| <kbd>5</kbd> <kbd>6</kbd> | Poção de vida, poção de energia | <kbd>P</kbd> | Companheiros |
+| <kbd>T</kbd> | Travar a mira | <kbd>O</kbd> | Co-op online |
+| <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
+| <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>Esc</kbd> | Pausa (solta o mouse) |
+
+## Antes de partir
+
+- **Nada para instalar, nenhum cadastro.** Abra o endereço num computador com teclado e mouse, de preferência no Chrome ou no Edge atualizados. O navegador precisa de WebGL 2.
+- **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre. Se preferir, fixe em Baixo, Médio ou Alto.
+- **O progresso fica no seu navegador.** O jogo salva sozinho e há três espaços manuais. Limpar os dados do site apaga tudo. Em janela anônima, não conte com ele depois. Em outro navegador ou computador, você começa do zero.
+
+## Ainda na bigorna
+
+Em desenvolvimento, chegando uma atualização por vez: ondas de criaturas à noite, os gigantes Montaros, poderes especiais para cada classe, nadar e acampar em barraca.
+
+<p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
+
+## Quem acendeu o fogo
+
+**Reinos Esquecidos é um projeto de Welson e Luccão**, criado para aprendizado: design de jogo, programação, arte 3D e jogo online. O desenvolvimento é nativo de IA, com inteligência artificial em todas as etapas, da ideia aos testes.
+
+**Forjado com** Three.js e WebGL, TypeScript, Vite, WebRTC com PeerJS, Web Audio, IndexedDB, IA generativa e GitHub Pages.
+
+<details>
+<summary><b>Créditos de terceiros</b></summary>
+
+<br>
+
+- **Músicas:** Kevin MacLeod ([incompetech.com](https://incompetech.com)), "Black Vortex", "Crossing the Chasm", "Gathering Darkness" e "Myst on the Moor", [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Sons de cavalo:** congusbongus (OpenGameArt), "Horse gallop on different surfaces"; Lemasson A, Remeuf K, Trabalon M, Cuir F e Hausberger M, "Mares Prefer the Voices of Highly Fertile Stallions" (PLOS ONE, via Wikimedia Commons). Ambos em [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Demais sons e músicas de terceiros:** a maior parte vem do OpenGameArt, em CC0 ou domínio público.
+- **Ícones:** Lorc, Delapouite, Skoll, Carl Olsen, DarkZaitzev, Faithtoken, sbed, Willdabeast e Zeromancer, de [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Texturas:** [Poly Haven](https://polyhaven.com), CC0.
+- **Fontes:** The Oswald Project Authors e The Barlow Project Authors, SIL Open Font License 1.1.
+
+Sons e músicas foram recortados e ajustados. A lista completa está no jogo: menu principal, botão **Créditos**.
+
+</details>
+
+<p><sub>Este repositório guarda o jogo publicado, pronto para rodar. O código-fonte não está aqui.</sub></p>
+
+<p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
+
+<p align="center">
+  <a href="https://kevymluccas.github.io/reinos-esquecidos/"><img src="midia/jogar.svg" width="460" alt="Jogar agora, direto no navegador"></a>
+</p>
+
+<p align="center"><a href="https://kevymluccas.github.io/reinos-esquecidos/">https://kevymluccas.github.io/reinos-esquecidos/</a></p>
+
+<p align="center"><i>Até a próxima noite.</i></p>
