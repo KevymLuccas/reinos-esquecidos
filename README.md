@@ -184,7 +184,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 - **Visão em primeira pessoa.** O mundo visto por dentro do elmo: as próprias mãos, a arma, o escudo e a sela. Está na quinta passada de acabamento e só sai quando não houver defeito à vista.
 - **Heróis guardados.** Um cofre no próprio aparelho que guarda cada versão do herói, para que nenhum progresso suma por engano. Em revisão.
-- **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor está sendo erguido e a parte de dentro do jogo passa por consertos.
+- **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
 
 **Na fila da forja**
 
