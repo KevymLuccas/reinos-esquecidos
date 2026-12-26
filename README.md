@@ -35,20 +35,20 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="midia/vila.jpg" width="420" alt="Praça da Vila de Auren ao entardecer, com aldeões, fogueira, poço e janelas acesas"><br><sub>Auren ao cair da tarde. Aproveite o fogo enquanto ele dura.</sub></td>
-    <td width="50%" align="center"><img src="midia/floresta.jpg" width="420" alt="Três Esquecidos cercam o herói na estrada da floresta, à noite"><br><sub>De noite, a estrada não é sua.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/vila.jpg" width="420" alt="Praça da Vila de Auren ao entardecer, com aldeões, fogueira, poço e janelas acesas"><br><sub>Auren ao cair da tarde. Aproveite o fogo enquanto ele dura.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/floresta.jpg" width="420" alt="Três Esquecidos cercam o herói na estrada da floresta, à noite"><br><sub>De noite, a estrada não é sua.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="midia/combate.jpg" width="420" alt="Mago lança projéteis arcanos roxos contra os Esquecidos"><br><sub>O mago estudou o que destruiu os antigos. Continua estudando.</sub></td>
-    <td width="50%" align="center"><img src="midia/cidade.jpg" width="420" alt="O herói diante do portão de Zahir, com muralha de arenito e braseiros acesos"><br><sub>Zahir, no deserto. O portão está aberto. Desconfie.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/combate.jpg" width="420" alt="Mago lança projéteis arcanos roxos contra os Esquecidos"><br><sub>O mago estudou o que destruiu os antigos. Continua estudando.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/cidade.jpg" width="420" alt="O herói diante do portão de Zahir, com muralha de arenito e braseiros acesos"><br><sub>Zahir, no deserto. O portão está aberto. Desconfie.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="midia/montaria.jpg" width="420" alt="O herói voa montado em um dragão negro sobre a floresta"><br><sub>Cavalo se compra. Dragão, ninguém vende.</sub></td>
-    <td width="50%" align="center"><img src="midia/masmorra.jpg" width="420" alt="Salão de pedra no fundo das catacumbas, com um esqueleto gigante de chifres acorrentado diante de uma luz branca"><br><sub>O ar que sobe dali é mais velho que a vila.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/montaria.jpg" width="420" alt="O herói voa montado em um dragão negro sobre a floresta"><br><sub>Cavalo se compra. Dragão, ninguém vende.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/masmorra.jpg" width="420" alt="Salão de pedra no fundo das catacumbas, com um esqueleto gigante de chifres acorrentado diante de uma luz branca"><br><sub>O ar que sobe dali é mais velho que a vila.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="midia/dupla.jpg" width="420" alt="Guerreiro e mago lado a lado na estrada da floresta, em co-op"><br><sub>Duas tochas espantam mais sombra que uma.</sub></td>
-    <td width="50%" align="center"><img src="midia/painel.jpg" width="420" alt="Inventário aberto, comparando a espada lendária Dente do Inverno com a arma equipada"><br><sub>Compare antes de trocar. Sua vida depende do ferro.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/dupla.jpg" width="420" alt="Guerreiro e mago lado a lado na estrada da floresta, em co-op"><br><sub>Duas tochas espantam mais sombra que uma.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/painel.jpg" width="420" alt="Inventário aberto, comparando a espada lendária Dente do Inverno com a arma equipada"><br><sub>Compare antes de trocar. Sua vida depende do ferro.</sub></td>
   </tr>
 </table>
 
