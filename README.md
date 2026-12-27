@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.20 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.21 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -155,10 +155,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.20, de 27 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.21, de 27 de dezembro de 2026.**
 
 **27 de dezembro**
 
+- **2.2.21** · Animações refeitas dos inimigos, do povo das cidades, das montarias e da esquiva do herói: pé firme no chão e movimento sem tranco.
 - **2.2.20** · Heróis guardados: o jogo salva sozinho nos momentos importantes, e uma lista no próprio aparelho guarda as versões do herói que seriam apagadas.
 - **2.2.19** · Visão em primeira pessoa: a tecla <kbd>7</kbd>, ou a roda do mouse até o fim, põe você dentro do elmo, com as próprias mãos, a arma e a sela à vista.
 
@@ -194,7 +195,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- **Animações refeitas.** O passo do herói já saiu. Faltam os golpes, as criaturas e os aldeões. Em construção.
+- **Animações refeitas.** O passo e a esquiva do herói, os inimigos, o povo das cidades e as montarias já saíram. Faltam os golpes do herói. Em construção.
 - **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
 
 **Na fila da forja**
