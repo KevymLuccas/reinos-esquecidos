@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.19 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.20 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -151,14 +151,15 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 - **Nada para instalar, nenhum cadastro.** Abra o endereço num computador, com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados. O navegador precisa de WebGL 2.
 - **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre. Se preferir, fixe em Baixo, Médio ou Alto.
-- **O progresso fica no seu navegador.** O jogo salva sozinho e há três espaços manuais. Limpar os dados do site apaga tudo. Em janela anônima, não conte com ele depois. Em outro navegador ou computador, você começa do zero.
+- **O progresso fica no seu navegador.** O jogo salva sozinho nos momentos importantes, há três espaços manuais e uma lista de heróis guardados, de onde se recupera uma versão que seria apagada. Limpar os dados do site apaga tudo. Em janela anônima, não conte com ele depois. Em outro navegador ou computador, você começa do zero.
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.19, de 27 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.20, de 27 de dezembro de 2026.**
 
 **27 de dezembro**
 
+- **2.2.20** · Heróis guardados: o jogo salva sozinho nos momentos importantes, e uma lista no próprio aparelho guarda as versões do herói que seriam apagadas.
 - **2.2.19** · Visão em primeira pessoa: a tecla <kbd>7</kbd>, ou a roda do mouse até o fim, põe você dentro do elmo, com as próprias mãos, a arma e a sela à vista.
 
 **26 de dezembro**
@@ -194,7 +195,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 **Sobre a bigorna agora**
 
 - **Animações refeitas.** O passo do herói já saiu. Faltam os golpes, as criaturas e os aldeões. Em construção.
-- **Heróis guardados.** Um cofre no próprio aparelho que guarda cada versão do herói, para que nenhum progresso suma por engano. Em revisão.
 - **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
 
 **Na fila da forja**
