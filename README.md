@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.26 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.27 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -155,10 +155,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.26, de 27 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.27, de 27 de dezembro de 2026.**
 
 **27 de dezembro**
 
+- **2.2.27** · Todo mundo cai com peso: o seu herói, o amigo na sala, a Ysolde, o Golem de Karvorn, o Devorador das Minas e o Cão da Cova tombam conforme o golpe e o chão, e quem é reerguido se levanta de onde o corpo ficou.
 - **2.2.26** · Os Montaros: gigantes de pedra e olhos vermelhos que andam à noite. O chão treme a cada passo, muito antes de eles aparecerem. A noite caça: matilhas de Cães da Cova farejam quem anda longe do abrigo. O uivo avisa, e quem o corta com um golpe pesado ganha tempo.
 - **2.2.25** · Corpos com peso: os inimigos e quase todas as feras caem de verdade, conforme o golpe e o chão, e o povo das cidades desvia de você em vez de atravessar.
 - **2.2.24** · Mundo sólido: pedra, árvore, parede e móvel barram o corpo no lugar certo, nada fica solto no ar, e o começo do jogo em Auren ficou mais leve.
