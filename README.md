@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.16 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.17 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -87,6 +87,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Lutar.** Ataque leve, golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
+- **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, os inimigos percebem você de mais longe e aparece o que não aparece de dia.
 - **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
@@ -154,10 +155,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.16, de 26 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.17, de 26 de dezembro de 2026.**
 
 **26 de dezembro**
 
+- **2.2.17** · Vilas seguras: nenhum monstro passa do muro das cidades e dos acampamentos de gente, e o que teimar encontra a guarda.
 - **2.2.16** · Golpe de perto: com a tecla <kbd>B</kbd>, as quatro classes batem com o que têm na mão e empurram quem colou.
 - **2.2.15** · A entrada virou uma cena só: a foto do lugar onde você parou se dissolve no jogo já pronto, e ninguém perde vida antes de enxergar a tela.
 - **2.2.14** · Nenhuma criatura aparece do nada: cada uma surge com animação própria e um aviso antes.
@@ -187,7 +189,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 **Sobre a bigorna agora**
 
 - **Visão em primeira pessoa.** O mundo visto por dentro do elmo: as próprias mãos, a arma, o escudo e a sela. Pronta e revisada, passa agora pelos últimos testes: só sai quando não houver defeito à vista.
-- **Vilas seguras.** Guardas que defendem o portão e monstros que não passam do muro. Em teste.
 - **Animações refeitas.** Passos, golpes e transições do herói e das criaturas. Em construção.
 - **Heróis guardados.** Um cofre no próprio aparelho que guarda cada versão do herói, para que nenhum progresso suma por engano. Em revisão.
 - **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
