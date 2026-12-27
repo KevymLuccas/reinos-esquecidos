@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.25 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.26 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -88,7 +88,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
-- **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, os inimigos percebem você de mais longe e aparece o que não aparece de dia.
+- **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
 - **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
@@ -155,10 +155,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.25, de 27 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.26, de 27 de dezembro de 2026.**
 
 **27 de dezembro**
 
+- **2.2.26** · Os Montaros: gigantes de pedra e olhos vermelhos que andam à noite. O chão treme a cada passo, muito antes de eles aparecerem. A noite caça: matilhas de Cães da Cova farejam quem anda longe do abrigo. O uivo avisa, e quem o corta com um golpe pesado ganha tempo.
 - **2.2.25** · Corpos com peso: os inimigos e quase todas as feras caem de verdade, conforme o golpe e o chão, e o povo das cidades desvia de você em vez de atravessar.
 - **2.2.24** · Mundo sólido: pedra, árvore, parede e móvel barram o corpo no lugar certo, nada fica solto no ar, e o começo do jogo em Auren ficou mais leve.
 - **2.2.23** · Comunidade à mão: o título e a pausa levam ao servidor do jogo no Discord, com lugar próprio para contar um defeito ou sugerir uma ideia. Na abertura, a marca do estúdio, que qualquer tecla pula.
@@ -199,12 +200,10 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- **Os gigantes Montaros.** Andam à noite, de olhos vermelhos, e o chão treme a cada passo. Em construção.
 - **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
 
 **Na fila da forja**
 
-- Ondas de criaturas à noite.
 - Poderes especiais para cada classe, a começar pela telecinese do Mago.
 - Acampar em barraca e descansar com os amigos.
 - Caçadores raros, daqueles de que se foge.
