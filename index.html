@@ -13,10 +13,11 @@
     <link rel="preload" href="./fonts/oswald-600.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin />
-    <script type="module" crossorigin src="./assets/index-B9N1Aq-Z.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-4_KsJ0RC.css">
+    <style>html { background: #1c1715; }</style>
+    <script type="module" crossorigin src="./assets/index-DaImoxUc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DBSSsC98.css">
   </head>
-  <body>
+  <body style="background: #1c1715">
     <canvas id="game"></canvas>
 
     <!-- ================= HUD (src/ui/hud/*, src/ui/hud.css) ================= -->
@@ -94,6 +95,7 @@
 
     <!-- ================= TELAS (src/ui/panels/*, src/main.ts, src/ui/panels.css) ================= -->
     <div id="screens">
+      <div id="vista" hidden></div>
       <div id="morte" hidden></div>
       <div id="dialog" class="dialogo" hidden></div>
       <div id="modal" class="modal" hidden><div id="panel" class="janela"></div></div>
@@ -104,8 +106,37 @@
         <div class="skip"><span class="tks" data-tk="Espaço" data-ta="confirmar"><span class="tecla">Espaço</span></span> <span data-no-teclado="ou clique para pular" data-no-controle="para pular">ou clique para pular</span></div>
       </div>
       <canvas id="brasas"></canvas>
-      <div id="menu"></div>
+      <div id="menu" data-fundo="carga">
+        <div class="tela carga abre casca"><div class="coluna"><div class="marca"><b>Reinos</b><b>Esquecidos</b><small id="cascaLinha"></small></div></div></div>
+      </div>
     </div>
+    <script>
+      // Antes de o jogo chegar: a marca já está na tela e a foto do último lugar já vem vindo (src/ui/panels/vistas.ts continua daqui).
+      (function () {
+        var l = null;
+        try {
+          l = JSON.parse(localStorage.getItem('re_vista') || 'null');
+        } catch (e) {}
+        if (!l || !/^(auren|eldoria|catacumbas|lumora|karvorn|zharak|vargard)$/.test(l.id) || !l.linha) l = { id: 'auren', linha: 'Ato I · A Primeira Fenda' };
+        document.getElementById('cascaLinha').textContent = l.linha;
+        var v = document.getElementById('vista'),
+          f = v.appendChild(document.createElement('div')),
+          i = new Image();
+        f.className = 'foto';
+        i.src = './entrada/' + l.id + '.webp';
+        // só começa a clarear com a imagem já decodificada: o esmaecer não engasga no primeiro quadro
+        i.decode().then(function () {
+          if (f.dataset.ja || !f.isConnected) return; // o jogo já cuidou dela
+          f.dataset.ja = '1';
+          if (!i.isConnected) f.insertBefore(i, f.firstChild);
+          f.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, easing: 'ease-in-out' });
+        }, function () {});
+        window.__vista = i;
+        v.dataset.id = l.id;
+        v.style.setProperty('--foco', l.foco || 0.76);
+        v.hidden = false;
+      })();
+    </script>
 
     <div id="fade"></div>
   </body>
