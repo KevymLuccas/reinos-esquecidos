@@ -14,10 +14,126 @@
     <link rel="preload" href="./fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin />
     <style>html { background: #1c1715; }</style>
-    <script type="module" crossorigin src="./assets/index-BP2endR0.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-6j8fPKNc.css">
+    <script>
+      // Vinheta do estúdio (o resto dela está no começo do body): pede a imagem já aqui, antes de a folha de estilo chegar.
+      // Não passa quando a página recarregou sozinha porque o vídeo caiu (src/core/contexto.ts) nem nos testes sem &vinheta=1.
+      (function () {
+        var b = location.search,
+          caiu = 0;
+        try {
+          caiu = (JSON.parse(sessionStorage.getItem('re_voltar') || 'null') || {}).t || 0;
+        } catch (e) {}
+        if (Date.now() - caiu < 300000 || (/[?&]test\b/.test(b) && !/[?&]vinheta=1\b/.test(b))) return;
+        window.__estudio = { i: new Image() };
+        window.__estudio.i.src = './entrada/estudio.webp';
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DaOGR1cK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CwJb6DwN.css">
   </head>
   <body style="background: #1c1715">
+    <script>
+      // Vinheta do estúdio: 2,6 s por cima do carregamento, que corre por baixo sem esperar por ela (estilo em src/ui/menus.css).
+      // Tecla, toque, clique e botão do controle pulam. O que pulou é engolido até soltar: não pode clicar no título que vem depois.
+      (function () {
+        var E = window.__estudio;
+        if (!E) return;
+        var tela = document.body.appendChild(document.createElement('div')),
+          nasceu = Date.now(),
+          teclas = {}, // apertadas durante a vinheta e ainda não soltas
+          presos = 0, // idem, quantos botões do controle
+          dedo = 0, // quando encostou o dedo (ou o botão do mouse) que ainda não saiu
+          fase = 0; // 0 esperando a imagem, 1 passando, 2 pulada, 3 acabou
+        tela.id = 'estudio';
+        tela.setAttribute('role', 'img');
+        tela.setAttribute('aria-label', 'Fantom Games Studios');
+        tela.appendChild(E.i);
+        function fim() {
+          fase = 3;
+          if (dedo && Date.now() - dedo < 1500) return void setTimeout(fim, 100); // a placa, já transparente, espera o dedo sair: o toque é dela, não do título
+          tela.remove();
+        }
+        function pula() {
+          if (fase > 1) return;
+          fase = 2;
+          [E.i, tela].forEach(function (x) {
+            x.animate([{ opacity: getComputedStyle(x).opacity }, { opacity: 0 }], { duration: 240, easing: 'ease-out', fill: 'forwards' });
+          });
+          setTimeout(fim, 260); // enquanto some, ela ainda segura o clique que vem logo depois do toque
+        }
+        function passa() {
+          fase = 1;
+          // cada animação vai do começo ao fim de uma vez: a placa toca sozinha, mesmo com a página ocupada montando o mundo
+          var t = { duration: 2600, fill: 'both' },
+            s = 'ease-in-out';
+          E.i.animate([{ opacity: 0, easing: s }, { opacity: 1, offset: 0.23 }, { opacity: 1, offset: 0.75, easing: s }, { opacity: 0, offset: 0.95 }, { opacity: 0 }], t);
+          if (!matchMedia('(prefers-reduced-motion: reduce)').matches) E.i.animate([{ transform: 'scale(0.97)' }, { transform: 'none' }], t);
+          tela.animate([{ opacity: 1 }, { opacity: 1, offset: 0.8, easing: s }, { opacity: 0 }], t).onfinish = fim;
+        }
+        // Imagem já na mão (o comum): entra no primeiro quadro, antes de o jogo ocupar a página. Senão ela tem 1,2 s para chegar, e o
+        // jogo não espera mais: a placa sai por animação, e não por relógio, para sair na hora mesmo com a página ocupada
+        E.i.decoding = 'sync';
+        if (E.i.complete && E.i.naturalWidth) passa();
+        else {
+          var espera = tela.animate([{ opacity: 1 }, { opacity: 0 }], { delay: 1200, duration: 240, easing: 'ease-out', fill: 'forwards' });
+          espera.onfinish = fim;
+          E.i.decode().then(function () {
+            // decide no quadro em que ela começaria: se a placa já saiu, não volta
+            requestAnimationFrame(function () {
+              if (fase || Date.now() - nasceu > 1200) return;
+              espera.cancel();
+              passa();
+            });
+          }, fim);
+        }
+        setTimeout(fim, 6000); // garantia: nada pode deixar a vinheta segurando o teclado
+
+        tela.addEventListener('pointerdown', function () {
+          dedo = Date.now();
+        });
+        tela.addEventListener('pointerup', pula);
+        ['pointerup', 'pointercancel'].forEach(function (t) {
+          addEventListener(t, function () {
+            setTimeout(function () {
+              dedo = 0; // o clique que o navegador faz depois do toque ainda cai na placa
+            }, 150);
+          }, true);
+        });
+        function engole(e) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+        }
+        addEventListener('keydown', function (e) {
+          if (fase > 2 && !(e.repeat && teclas[e.code])) return void delete teclas[e.code];
+          if (e.ctrlKey || e.altKey || e.metaKey || /^(F\d|Audio|Media)/.test(e.key)) return; // atalhos do navegador
+          teclas[e.code] = 1;
+          engole(e);
+          pula();
+        }, true);
+        addEventListener('keyup', function (e) {
+          if (!teclas[e.code]) return;
+          delete teclas[e.code];
+          engole(e);
+        }, true);
+
+        function apertados() {
+          var l = (navigator.getGamepads && document.hasFocus() && navigator.getGamepads()) || [],
+            n = 0;
+          for (var i = 0; i < l.length; i++) for (var j = 0; l[i] && j < l[i].buttons.length; j++) if (l[i].buttons[j].pressed || l[i].buttons[j].value > 0.5) n++;
+          return n;
+        }
+        (function olha() {
+          var n = apertados();
+          if (n) pula();
+          presos = fase < 3 ? n : Math.min(presos, n);
+          if (fase < 3 || presos) requestAnimationFrame(olha);
+        })();
+        // o controle do jogo pergunta antes de usar um aperto (src/systems/entrada/index.ts)
+        E.segura = function () {
+          return fase < 3 || (presos > 0 && apertados() <= presos);
+        };
+      })();
+    </script>
     <canvas id="game"></canvas>
 
     <!-- ================= HUD (src/ui/hud/*, src/ui/hud.css) ================= -->
