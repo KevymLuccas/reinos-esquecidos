@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.17 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.18 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -155,10 +155,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.17, de 26 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.18, de 26 de dezembro de 2026.**
 
 **26 de dezembro**
 
+- **2.2.18** · Animações do herói: andar, parar, correr, pular e pousar se emendam sem tranco, com o pé firme no chão.
 - **2.2.17** · Vilas seguras: nenhum monstro passa do muro das cidades e dos acampamentos de gente, e o que teimar encontra a guarda.
 - **2.2.16** · Golpe de perto: com a tecla <kbd>B</kbd>, as quatro classes batem com o que têm na mão e empurram quem colou.
 - **2.2.15** · A entrada virou uma cena só: a foto do lugar onde você parou se dissolve no jogo já pronto, e ninguém perde vida antes de enxergar a tela.
@@ -189,7 +190,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 **Sobre a bigorna agora**
 
 - **Visão em primeira pessoa.** O mundo visto por dentro do elmo: as próprias mãos, a arma, o escudo e a sela. Pronta e revisada, passa agora pelos últimos testes: só sai quando não houver defeito à vista.
-- **Animações refeitas.** Passos, golpes e transições do herói e das criaturas. Em construção.
+- **Animações refeitas.** O passo do herói já saiu. Faltam os golpes, as criaturas e os aldeões. Em construção.
 - **Heróis guardados.** Um cofre no próprio aparelho que guarda cada versão do herói, para que nenhum progresso suma por engano. Em revisão.
 - **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
 
