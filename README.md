@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.18 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.19 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -114,7 +114,7 @@ O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a
 | Tecla | Ação | Tecla | Ação |
 |---|---|---|---|
 | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Andar | <kbd>E</kbd> | Interagir e pegar itens (segure para coletar) |
-| Mouse | Câmera e mira (a roda aproxima e afasta) | <kbd>L</kbd> | Acender ou apagar a lanterna |
+| Mouse | Câmera e mira (a roda aproxima, até a primeira pessoa, e afasta) | <kbd>L</kbd> | Acender ou apagar a lanterna |
 | <kbd>Shift</kbd> | Correr | <kbd>H</kbd> | Chamar a montaria (segure para escolher) |
 | <kbd>Espaço</kbd> | Pular (voando, subir) | <kbd>X</kbd> | Montar ou desmontar |
 | <kbd>Q</kbd> | Esquivar | <kbd>Z</kbd> | Voando: descer e pousar |
@@ -127,7 +127,7 @@ O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a
 | <kbd>T</kbd> | Travar a mira | <kbd>O</kbd> | Co-op online |
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
 | <kbd>B</kbd> | Golpe de perto (empurra quem colou) | <kbd>Esc</kbd> | Pausa (solta o mouse) |
-| <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | | |
+| <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>7</kbd> | Primeira ou terceira pessoa |
 
 ### Com controle
 
@@ -143,7 +143,7 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe pesado | <kbd>LT</kbd> / <kbd>L2</kbd> + direcional para cima, para baixo | Chamar a montaria, montar ou desmontar |
 | <kbd>LB</kbd> / <kbd>L1</kbd> | Defender (no tempo certo, apara) | <kbd>View</kbd> / <kbd>Share</kbd> | Inventário (<kbd>LB</kbd> e <kbd>RB</kbd> trocam de painel) |
 | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe de perto (empurra quem colou) | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>View</kbd> / <kbd>Share</kbd> | Mapa |
-| <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | | |
+| <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico direito | Primeira ou terceira pessoa |
 
 Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
@@ -155,7 +155,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.18, de 26 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.19, de 27 de dezembro de 2026.**
+
+**27 de dezembro**
+
+- **2.2.19** · Visão em primeira pessoa: a tecla <kbd>7</kbd>, ou a roda do mouse até o fim, põe você dentro do elmo, com as próprias mãos, a arma e a sela à vista.
 
 **26 de dezembro**
 
@@ -189,7 +193,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- **Visão em primeira pessoa.** O mundo visto por dentro do elmo: as próprias mãos, a arma, o escudo e a sela. Pronta e revisada, passa agora pelos últimos testes: só sai quando não houver defeito à vista.
 - **Animações refeitas.** O passo do herói já saiu. Faltam os golpes, as criaturas e os aldeões. Em construção.
 - **Heróis guardados.** Um cofre no próprio aparelho que guarda cada versão do herói, para que nenhum progresso suma por engano. Em revisão.
 - **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
