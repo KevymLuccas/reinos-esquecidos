@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.24 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.25 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -155,10 +155,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.24, de 27 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.25, de 27 de dezembro de 2026.**
 
 **27 de dezembro**
 
+- **2.2.25** · Corpos com peso: os inimigos e quase todas as feras caem de verdade, conforme o golpe e o chão, e o povo das cidades desvia de você em vez de atravessar.
 - **2.2.24** · Mundo sólido: pedra, árvore, parede e móvel barram o corpo no lugar certo, nada fica solto no ar, e o começo do jogo em Auren ficou mais leve.
 - **2.2.23** · Comunidade à mão: o título e a pausa levam ao servidor do jogo no Discord, com lugar próprio para contar um defeito ou sugerir uma ideia. Na abertura, a marca do estúdio, que qualquer tecla pula.
 - **2.2.22** · Animações de luta do herói: golpes, giros e poderes das quatro classes, sacar a arma, montar, cair e se levantar, vistos também na tela do amigo. A escada do mirante de Lumeval ganhou degraus em que o pé pisa.
@@ -198,7 +199,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- **Corpos com peso.** Inimigos, feras e gente que caem de verdade, conforme o golpe e o chão. Em construção.
 - **Os gigantes Montaros.** Andam à noite, de olhos vermelhos, e o chão treme a cada passo. Em construção.
 - **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
 
