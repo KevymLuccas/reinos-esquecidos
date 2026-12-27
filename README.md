@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.15 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.16 · atualizada em 26 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -84,7 +84,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 
 ## O que se aprende para durar
 
-- **Lutar.** Ataque leve, golpe pesado, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio.
+- **Lutar.** Ataque leve, golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, os inimigos percebem você de mais longe e aparece o que não aparece de dia.
@@ -125,7 +125,8 @@ O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a
 | <kbd>5</kbd> <kbd>6</kbd> | Poção de vida, poção de energia | <kbd>P</kbd> | Companheiros |
 | <kbd>T</kbd> | Travar a mira | <kbd>O</kbd> | Co-op online |
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
-| <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>Esc</kbd> | Pausa (solta o mouse) |
+| <kbd>B</kbd> | Golpe de perto (empurra quem colou) | <kbd>Esc</kbd> | Pausa (solta o mouse) |
+| <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | | |
 
 ### Com controle
 
@@ -140,7 +141,8 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>RB</kbd> / <kbd>R1</kbd> | Ataque leve | Direcional para baixo, para a esquerda | Sacar ou guardar a arma, lanterna |
 | <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe pesado | <kbd>LT</kbd> / <kbd>L2</kbd> + direcional para cima, para baixo | Chamar a montaria, montar ou desmontar |
 | <kbd>LB</kbd> / <kbd>L1</kbd> | Defender (no tempo certo, apara) | <kbd>View</kbd> / <kbd>Share</kbd> | Inventário (<kbd>LB</kbd> e <kbd>RB</kbd> trocam de painel) |
-| <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>View</kbd> / <kbd>Share</kbd> | Mapa |
+| <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe de perto (empurra quem colou) | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>View</kbd> / <kbd>Share</kbd> | Mapa |
+| <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | | |
 
 Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
@@ -152,10 +154,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.15, de 26 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.16, de 26 de dezembro de 2026.**
 
 **26 de dezembro**
 
+- **2.2.16** · Golpe de perto: com a tecla <kbd>B</kbd>, as quatro classes batem com o que têm na mão e empurram quem colou.
 - **2.2.15** · A entrada virou uma cena só: a foto do lugar onde você parou se dissolve no jogo já pronto, e ninguém perde vida antes de enxergar a tela.
 - **2.2.14** · Nenhuma criatura aparece do nada: cada uma surge com animação própria e um aviso antes.
 - **2.2.13** · Controle de Xbox, de PlayStation e genérico, com os botões certos na tela, foco nos menus, remapear e vibração.
@@ -184,7 +187,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 **Sobre a bigorna agora**
 
 - **Visão em primeira pessoa.** O mundo visto por dentro do elmo: as próprias mãos, a arma, o escudo e a sela. Pronta e revisada, passa agora pelos últimos testes: só sai quando não houver defeito à vista.
-- **Golpe corpo a corpo.** Bater de perto com a arma que estiver na mão, nas quatro classes. Em teste.
 - **Vilas seguras.** Guardas que defendem o portão e monstros que não passam do muro. Em teste.
 - **Animações refeitas.** Passos, golpes e transições do herói e das criaturas. Em construção.
 - **Heróis guardados.** Um cofre no próprio aparelho que guarda cada versão do herói, para que nenhum progresso suma por engano. Em revisão.
