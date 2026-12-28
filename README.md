@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.31 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.32 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -89,6 +89,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
+- **Saber fugir.** Longe das estradas há caçadores raros que quase ninguém derruba. Ferro arrastando no mato é o aviso. Se um deles vir você, corra para onde há gente: ele não entra.
 - **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego. Em grupo, só passa quando todos deitam. Com monstro por perto, não.
 - **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
@@ -170,10 +171,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.31, de 28 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.32, de 28 de dezembro de 2026.**
 
 **28 de dezembro**
 
+- **2.2.32** · Caçadores raros: longe das estradas ronda Varkas, o Cavaleiro Oco. Primeiro você ouve o ferro arrastando. Se ele vir você, corra: vila, cidade e acampamento de gente são refúgio. Quem o derruba ganha uma peça lendária.
 - **2.2.31** · Conta mais segura: quando o mesmo herói avança em dois lugares, a versão que você escolhe é exatamente a que abre e a que fica na conta, mesmo com o jogo aberto em duas abas ou dois computadores. A comparação das duas agora mostra também baús, chefes, pontos e ofícios.
 - **2.2.30** · O dragão cai com peso: vencido no chão, as patas cedem e a barriga bate primeiro; vencido em pleno voo, ele despenca com o embalo que tinha. O dragão que você doma se levanta do lugar em que caiu e levanta voo dali.
 - **2.2.29** · Telecinese do Mago: a partir do nível 12, a tecla <kbd>G</kbd> agarra o inimigo, ergue do chão e o arremessa, até contra os outros. Dormir na barraca: entre, deite e a noite passa, sozinho ou com os amigos. Com monstro por perto ninguém dorme.
@@ -227,7 +229,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Na fila da forja**
 
-- Caçadores raros, daqueles de que se foge.
 - Jogar no celular, com toque.
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
