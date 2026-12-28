@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.30 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.31 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -170,10 +170,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.30, de 28 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.31, de 28 de dezembro de 2026.**
 
 **28 de dezembro**
 
+- **2.2.31** · Conta mais segura: quando o mesmo herói avança em dois lugares, a versão que você escolhe é exatamente a que abre e a que fica na conta, mesmo com o jogo aberto em duas abas ou dois computadores. A comparação das duas agora mostra também baús, chefes, pontos e ofícios.
 - **2.2.30** · O dragão cai com peso: vencido no chão, as patas cedem e a barriga bate primeiro; vencido em pleno voo, ele despenca com o embalo que tinha. O dragão que você doma se levanta do lugar em que caiu e levanta voo dali.
 - **2.2.29** · Telecinese do Mago: a partir do nível 12, a tecla <kbd>G</kbd> agarra o inimigo, ergue do chão e o arremessa, até contra os outros. Dormir na barraca: entre, deite e a noite passa, sozinho ou com os amigos. Com monstro por perto ninguém dorme.
 - **2.2.28** · Sua conta: apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. Na primeira vez você escolhe quais heróis deste navegador vão para ela. Jogar sem conta continua igual.
