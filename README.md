@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.27 · atualizada em 27 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.28 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -109,6 +109,18 @@ O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a
 
 > **Não conectou?** Todos precisam estar na mesma versão: recarreguem a página com <kbd>Ctrl</kbd> + <kbd>F5</kbd>. Algumas redes de empresa ou de celular podem bloquear a conexão.
 
+## Leve o herói com você
+
+Com uma conta, você para num computador e continua em outro, com o mesmo herói. Não pedimos e-mail.
+
+1. Na tela do título, abra **Conta** e escolha **Criar conta**.
+2. Invente um apelido, de 3 a 16 caracteres, e uma senha, de 10 ou mais.
+3. Guarde o código de recuperação que aparece na tela. Só ele abre a conta se você esquecer a senha.
+4. Marque os heróis deste navegador que vão para ela e clique em **Guardar na conta**.
+5. No outro computador, abra **Conta** e escolha **Entrar**.
+
+Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senha, sair de todos os aparelhos, baixar os heróis e apagar a conta. Jogar sem conta continua igual.
+
 ## Onde pôr as mãos
 
 | Tecla | Ação | Tecla | Ação |
@@ -149,13 +161,17 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## Antes de partir
 
-- **Nada para instalar, nenhum cadastro.** Abra o endereço num computador, com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados. O navegador precisa de WebGL 2.
+- **Nada para instalar, e dá para jogar sem cadastro.** Abra o endereço num computador, com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados. O navegador precisa de WebGL 2.
 - **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre. Se preferir, fixe em Baixo, Médio ou Alto.
-- **O progresso fica no seu navegador.** O jogo salva sozinho nos momentos importantes, há três espaços manuais e uma lista de heróis guardados, de onde se recupera uma versão que seria apagada. Limpar os dados do site apaga tudo. Em janela anônima, não conte com ele depois. Em outro navegador ou computador, você começa do zero.
+- **O progresso fica no seu navegador e, se você quiser, na sua conta.** O jogo salva sozinho nos momentos importantes, há três espaços manuais e uma lista de heróis guardados, de onde se recupera uma versão que seria apagada. Sem conta, limpar os dados do site apaga tudo, janela anônima não guarda nada e outro computador começa do zero.
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.27, de 27 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.28, de 28 de dezembro de 2026.**
+
+**28 de dezembro**
+
+- **2.2.28** · Sua conta: apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. Na primeira vez você escolhe quais heróis deste navegador vão para ela. Jogar sem conta continua igual.
 
 **27 de dezembro**
 
@@ -201,18 +217,19 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- **Conta para guardar o progresso.** Apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. O servidor já está de pé; a parte de dentro do jogo passa por consertos antes de abrir.
+- Poderes especiais para cada classe, a começar pela telecinese do Mago.
+- Acampar em barraca e descansar com os amigos.
 
 **Na fila da forja**
 
-- Poderes especiais para cada classe, a começar pela telecinese do Mago.
-- Acampar em barraca e descansar com os amigos.
 - Caçadores raros, daqueles de que se foge.
 - Jogar no celular, com toque.
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
 ## Quem acendeu o fogo
+
+Achou um defeito ou teve uma ideia? O jogo tem um [servidor no Discord](https://discord.gg/qTb8TNX7ue), com lugar para os dois.
 
 **Reinos Esquecidos é um projeto de Welson e Luccão**, criado para aprendizado: design de jogo, programação, arte 3D e jogo online. O desenvolvimento é nativo de IA, com inteligência artificial em todas as etapas, da ideia aos testes.
 
