@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.28 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.29 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -89,6 +89,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
+- **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego. Em grupo, só passa quando todos deitam. Com monstro por perto, não.
 - **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
@@ -140,6 +141,7 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
 | <kbd>B</kbd> | Golpe de perto (empurra quem colou) | <kbd>Esc</kbd> | Pausa (solta o mouse) |
 | <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>7</kbd> | Primeira ou terceira pessoa |
+| <kbd>G</kbd> | Telecinese (Mago, a partir do nível 12) | | |
 
 ### Com controle
 
@@ -156,6 +158,7 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>LB</kbd> / <kbd>L1</kbd> | Defender (no tempo certo, apara) | <kbd>View</kbd> / <kbd>Share</kbd> | Inventário (<kbd>LB</kbd> e <kbd>RB</kbd> trocam de painel) |
 | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe de perto (empurra quem colou) | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>View</kbd> / <kbd>Share</kbd> | Mapa |
 | <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico direito | Primeira ou terceira pessoa |
+| <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Telecinese (Mago, a partir do nível 12) | | |
 
 Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
@@ -167,10 +170,11 @@ Em **Configurações → Controle** dá para escolher o tipo do controle, ajusta
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.28, de 28 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.29, de 28 de dezembro de 2026.**
 
 **28 de dezembro**
 
+- **2.2.29** · Telecinese do Mago: a partir do nível 12, a tecla <kbd>G</kbd> agarra o inimigo, ergue do chão e o arremessa, até contra os outros. Dormir na barraca: entre, deite e a noite passa, sozinho ou com os amigos. Com monstro por perto ninguém dorme.
 - **2.2.28** · Sua conta: apelido e senha, sem e-mail, para continuar o mesmo herói em outro computador. Na primeira vez você escolhe quais heróis deste navegador vão para ela. Jogar sem conta continua igual.
 
 **27 de dezembro**
@@ -217,8 +221,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Poderes especiais para cada classe, a começar pela telecinese do Mago.
-- Acampar em barraca e descansar com os amigos.
+- Poderes especiais para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
 
