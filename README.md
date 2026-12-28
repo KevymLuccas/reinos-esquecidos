@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.32 · atualizada em 28 de dezembro de 2026 · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.32 · atualizada em 28 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -81,6 +81,33 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **45 lugares para descobrir** fora das cidades. Procure o Poço das Vozes e a Ponte sem Rio.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
 - **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão.
+
+## O mapa de quem voltou
+
+Alguém andou o mundo de ponta a ponta, viveu para voltar e anotou tudo: cidade, covil, baú, fogueira, missão e cada bando à espera no mato, com o nível dele ao lado.
+
+> **Quer descobrir sozinho?** Então passe reto. Estes mapas contam onde está quase tudo.
+
+<p align="center"><a href="https://kevymluccas.github.io/reinos-esquecidos/midia/mapa/mundo.jpg"><img src="midia/mapa/vitrine.jpg" width="880" alt="Mapa do mundo visto de cima: Karvorn a noroeste, Vargard na neve a nordeste, Eldoria no centro, Lúmora na floresta a sudoeste e Zharak no deserto a sudeste, com as cinco cidades e os cinco covis marcados"></a></p>
+
+<p align="center"><sub>Clique em qualquer mapa para abrir em tamanho grande. Todos feitos com os dados do próprio jogo, na versão 2.2.32.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://kevymluccas.github.io/reinos-esquecidos/midia/mapa/mundo.jpg"><img src="midia/mapa/cartao-mundo.jpg" width="420" alt="Pedaço do mapa do mundo inteiro, em volta da Vila de Auren"></a><br><sub>Os cinco reinos numa folha só, com os oito chefes marcados.</sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://kevymluccas.github.io/reinos-esquecidos/midia/mapa/eldoria.jpg"><img src="midia/mapa/cartao-eldoria.jpg" width="420" alt="Pedaço do mapa de Eldoria, com a Vila de Auren e a Primeira Fenda"></a><br><sub>A Vila de Auren porta a porta, mais as ervas e os veios da mata.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://kevymluccas.github.io/reinos-esquecidos/midia/mapa/lumora.jpg"><img src="midia/mapa/cartao-lumora.jpg" width="420" alt="Pedaço do mapa de Lúmora, com a cidade de Lumeval e a Lagoa das Luzes"></a><br><sub>Lumeval, a Lagoa das Luzes e o caminho até a Teia Velha.</sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://kevymluccas.github.io/reinos-esquecidos/midia/mapa/karvorn.jpg"><img src="midia/mapa/cartao-karvorn.jpg" width="420" alt="Pedaço do mapa de Karvorn, com a cidade de Forjaferro dentro da muralha"></a><br><sub>Forjaferro encostada na rocha. A Mina Funda fica logo ali.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://kevymluccas.github.io/reinos-esquecidos/midia/mapa/zharak.jpg"><img src="midia/mapa/cartao-zharak.jpg" width="420" alt="Pedaço do mapa de Zharak, com a cidade de Zahir no deserto"></a><br><sub>Zahir por dentro, e o acampamento de Kaled perto demais.</sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://kevymluccas.github.io/reinos-esquecidos/midia/mapa/vargard.jpg"><img src="midia/mapa/cartao-vargard.jpg" width="420" alt="Pedaço do mapa de Vargard, com o Túmulo dos Jarls e o Ninho das Cinzas"></a><br><sub>Hrimgard, o Túmulo dos Jarls e o ninho que ninguém visita duas vezes.</sub></td>
+  </tr>
+</table>
+
+Cada reino traz também a planta da cidade, com quem trabalha atrás de cada porta. Só não está marcado o que anda sem rumo: os Montaros, as matilhas da noite e o ferro que arrasta no mato.
 
 ## O que se aprende para durar
 
