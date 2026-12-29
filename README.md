@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.34 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.35 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -111,7 +111,7 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 
 ## O que se aprende para durar
 
-- **Lutar.** Ataque leve, golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio.
+- **Lutar.** Ataque leve, golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio. De perto há oito jeitos de lutar: a sequência, a guarda e o golpe de lado mudam com o que você tem na mão. Apare na hora certa e contra-ataque; deixe o inimigo tonto e termine a luta.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
@@ -158,10 +158,10 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | Mouse | Câmera e mira (a roda aproxima, até a primeira pessoa, e afasta) | <kbd>L</kbd> | Acender ou apagar a lanterna |
 | <kbd>Shift</kbd> | Correr | <kbd>H</kbd> | Chamar a montaria (segure para escolher) |
 | <kbd>Espaço</kbd> | Pular (voando, subir) | <kbd>X</kbd> | Montar ou desmontar |
-| <kbd>Q</kbd> | Esquivar | <kbd>Z</kbd> | Voando: descer e pousar |
-| Clique esquerdo | Ataque leve | <kbd>I</kbd> | Inventário |
-| Clique direito | Golpe pesado | <kbd>C</kbd> | Personagem |
-| <kbd>F</kbd> | Defender (no tempo certo, apara) | <kbd>K</kbd> | Habilidades |
+| <kbd>Q</kbd> | Esquivar (em luta, passo curto; de novo, rolamento) | <kbd>Z</kbd> | Voando: descer e pousar |
+| Clique esquerdo | Ataque leve (muda com o lado em que você anda) | <kbd>I</kbd> | Inventário |
+| Clique direito | Golpe pesado (segure: carrega; em inimigo tonto: finaliza) | <kbd>C</kbd> | Personagem |
+| <kbd>F</kbd> | Defender (no tempo certo, apara e abre o contra-ataque) | <kbd>K</kbd> | Habilidades |
 | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> | Usar habilidades | <kbd>J</kbd> | Diário de missões |
 | <kbd>R</kbd> | Golpe próprio da arma | <kbd>M</kbd> | Mapa |
 | <kbd>5</kbd> <kbd>6</kbd> | Poção de vida, poção de energia | <kbd>P</kbd> | Companheiros |
@@ -169,7 +169,7 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
 | <kbd>B</kbd> | Golpe de perto (empurra quem colou) | <kbd>Esc</kbd> | Pausa (solta o mouse) |
 | <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>7</kbd> | Primeira ou terceira pessoa |
-| <kbd>G</kbd> | Telecinese (Mago, a partir do nível 12) | | |
+| <kbd>G</kbd> | Telecinese (Mago, a partir do nível 12) | <kbd>Caps Lock</kbd> | Andar devagar (segure) |
 
 ### Com controle
 
@@ -186,7 +186,7 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>LB</kbd> / <kbd>L1</kbd> | Defender (no tempo certo, apara) | <kbd>View</kbd> / <kbd>Share</kbd> | Inventário (<kbd>LB</kbd> e <kbd>RB</kbd> trocam de painel) |
 | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe de perto (empurra quem colou) | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>View</kbd> / <kbd>Share</kbd> | Mapa |
 | <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico direito | Primeira ou terceira pessoa |
-| <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Telecinese (Mago, a partir do nível 12) | | |
+| <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Telecinese (Mago, a partir do nível 12) | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico esquerdo | Andar devagar (liga ou desliga) |
 
 Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
@@ -213,10 +213,11 @@ As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para es
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.34, de 29 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.35, de 29 de dezembro de 2026.**
 
 **29 de dezembro**
 
+- **2.2.35** · A luta e o andar mudaram. O herói arranca, freia e faz a curva com peso, e o pé não escorrega. Cada arma tem a sua sequência, a sua guarda e o seu golpe para o lado em que você anda. Aparar abre um contra-ataque, e o golpe pesado em quem ficou tonto termina a luta de vez. Os inimigos esperam a vez, cercam, aprendem o golpe repetido e sentem de que lado apanharam.
 - **2.2.34** · Mais dois caçadores raros rondam longe das estradas, e nunca vem o mesmo duas vezes seguidas. **Sibilo**, o assassino de capuz e máscara de osso, chega quando os corvos gritam e ataca pelas costas: apare na hora certa e ele fica aberto. **Nezhar**, o mago de crânio de bode, paira com cinco velas acesas e abre uma fila de fogo no seu caminho; quando desce ao chão, cansado, é a hora de bater.
 - **2.2.33** · VR, em teste: com um óculos de realidade virtual, abra o jogo no navegador dele e escolha **Entrar em VR**. Você olha com a cabeça, balança a arma com a mão, ergue o escudo, puxa a corda do arco e abre as janelas do jogo na sua frente.
 
