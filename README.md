@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.35 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.36 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -79,6 +79,8 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 
 - **Três atos, 43 missões.** No segundo ato, quatro cidades pedem socorro na mesma noite. Você decide qual estrada tomar primeiro.
 - **45 lugares para descobrir** fora das cidades. Procure o Poço das Vozes e a Ponte sem Rio.
+- **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
+- **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. De noite elas fecham.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
 - **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão.
 
@@ -213,10 +215,11 @@ As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para es
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.35, de 29 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.36, de 29 de dezembro de 2026.**
 
 **29 de dezembro**
 
+- **2.2.36** · As ruas das cinco cidades e as quatro estradas ganharam nome, com placa na esquina, aviso na tela e lugar no mapa. Abriram oito feiras, com 36 comerciantes que recolhem a banca ao anoitecer. Há dezoito cantos novos pelo caminho, entre poços, capelas e mirantes, e ervas e minérios agora nascem em 24 pontos que viviam vazios. Na luta, seis acertos: aparar um tiro de longe não come mais o clique seguinte, e quem cai no meio da finalização volta com a proteção inteira.
 - **2.2.35** · A luta e o andar mudaram. O herói arranca, freia e faz a curva com peso, e o pé não escorrega. Cada arma tem a sua sequência, a sua guarda e o seu golpe para o lado em que você anda. Aparar abre um contra-ataque, e o golpe pesado em quem ficou tonto termina a luta de vez. Os inimigos esperam a vez, cercam, aprendem o golpe repetido e sentem de que lado apanharam.
 - **2.2.34** · Mais dois caçadores raros rondam longe das estradas, e nunca vem o mesmo duas vezes seguidas. **Sibilo**, o assassino de capuz e máscara de osso, chega quando os corvos gritam e ataca pelas costas: apare na hora certa e ele fica aberto. **Nezhar**, o mago de crânio de bode, paira com cinco velas acesas e abre uma fila de fogo no seu caminho; quando desce ao chão, cansado, é a hora de bater.
 - **2.2.33** · VR, em teste: com um óculos de realidade virtual, abra o jogo no navegador dele e escolha **Entrar em VR**. Você olha com a cabeça, balança a arma com a mão, ergue o escudo, puxa a corda do arco e abre as janelas do jogo na sua frente.
