@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.38 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.39 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -45,7 +45,7 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/cidade.jpg" width="420" alt="O herói diante do portão de Zahir, com muralha de arenito e braseiros acesos"><br><sub>Zahir, no deserto. O portão está aberto. Desconfie.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="midia/montaria.jpg" width="420" alt="O herói voa montado em um dragão negro sobre a floresta"><br><sub>Cavalo se compra. Dragão, ninguém vende.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/montaria.jpg" width="420" alt="O herói voa montado em um dragão negro sobre a floresta"><br><sub>Cavalo se compra ou se doma. Dragão, ninguém vende.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/masmorra.jpg" width="420" alt="Salão de pedra no fundo das catacumbas, com um esqueleto gigante de chifres acorrentado diante de uma luz branca"><br><sub>O ar que sobe dali é mais velho que a vila.</sub></td>
   </tr>
   <tr>
@@ -82,6 +82,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Uma aldeia que não está em mapa nenhum.** Fica na mata de Lúmora. Tem pão quente, criança na rua e um conselho só: saia antes do escuro.
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
 - **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
+- **Cinco dragões ancestrais** que dormem pelo mundo e trocam de covil. Boato de taverna, marca no chão e o faro da sua montaria levam até eles. Nenhum se compra nem se ganha à força.
 - **Um castelo queimado** no alto de uma montanha negra, no norte de Vargard. Dá para ver de longe, e um caminho só dá a volta na montanha até o portão.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. De noite elas fecham.
@@ -124,7 +125,7 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
 - **Saber fugir.** Longe das estradas rondam três caçadores raros que quase ninguém derruba. Ferro arrastando, corvos gritando ou um sino no escuro são o aviso. Se um deles vir você, corra para onde há gente: ele não entra.
 - **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego. Em grupo, só passa quando todos deitam. Com monstro por perto, não.
-- **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço, sente fome e cria laço com quem cuida dele. Lá no alto, os ventos erguem quem voa e as nuvens seguram quem cai.
+- **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço, sente fome e cria laço com quem cuida dele. Cavalo selvagem se doma: chegue devagar, com erva na mão, e segure firme na crina. Dragão ancestral escuta antes de obedecer. Lá no alto, os ventos erguem quem voa e as nuvens seguram quem cai.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
 Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
@@ -219,10 +220,11 @@ Com uma arma mítica, segure o botão lateral da outra mão: o gatilho e o botã
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.38, de 29 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.39, de 29 de dezembro de 2026.**
 
 **29 de dezembro**
 
+- **2.2.39** · Cinco **dragões ancestrais** dormem pelo mundo, e o covil de cada um muda de lugar. Boatos na taverna e na estrada, marcas no chão e o faro da sua montaria ajudam a achar o caminho. Cada dragão pede três expedições e uma prova só dele: quem passa faz o primeiro voo e fica com ele, já com sela. Nos campos pastam manadas de cavalos com potros, e os lobos caçam de verdade. Dá para domar um cavalo selvagem.
 - **2.2.38** · No norte de Vargard, no alto de uma montanha negra, há um castelo queimado que se vê de longe, e nele ainda manda o **Rei das Cinzas**. No fundo do vale do norte, atrás de uma porta sem maçaneta, espera **Balton**, com três servos. A chave está em duas metades: uma com o Rei, a outra com Lucas Wolf. Cada um dos três guarda uma arma mítica, com três habilidades, que vem na primeira vitória e não se perde.
 - **2.2.37** · Na mata de Lúmora há uma aldeia que não está em mapa nenhum, com dezessete moradores e uma história que termina do jeito que você decidir. É a casa de **Lucas Wolf**, o Alfa. Outras seis alcateias ganharam toca e nome pelos reinos. Acima das nuvens há sete ilhas que flutuam, colunas de vento que erguem quem voa e **Vorath**, que acende a brasa entre as placas antes de cada golpe. As montarias sentem fome, criam laço com quem cuida delas e rolam no ar com a tecla de esquiva.
 - **2.2.36** · As ruas das cinco cidades e as quatro estradas ganharam nome, com placa na esquina, aviso na tela e lugar no mapa. Abriram oito feiras, com 36 comerciantes que recolhem a banca ao anoitecer. Há dezoito cantos novos pelo caminho, entre poços, capelas e mirantes, e ervas e minérios agora nascem em 24 pontos que viviam vazios. Na luta, seis acertos: aparar um tiro de longe não come mais o clique seguinte, e quem cai no meio da finalização volta com a proteção inteira.
@@ -282,7 +284,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Dragões ancestrais que escutam antes de obedecer, e bichos selvagens para caçar ou domar.
+- Lobo, raposa e pégaso para montar. Cada um se deixa domar de um jeito.
 - Poderes especiais para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
