@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.36 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.37 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -77,12 +77,15 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 | **Zharak** | Deserto vermelho. Água virou moeda, e a moeda virou sangue. | Zahir |
 | **Vargard** | Neve e lagos congelados. Os mortos do norte não ficam mortos. | Hrimgard |
 
-- **Três atos, 43 missões.** No segundo ato, quatro cidades pedem socorro na mesma noite. Você decide qual estrada tomar primeiro.
-- **45 lugares para descobrir** fora das cidades. Procure o Poço das Vozes e a Ponte sem Rio.
+- **Três atos, 49 missões.** No segundo ato, quatro cidades pedem socorro na mesma noite. Você decide qual estrada tomar primeiro.
+- **51 lugares para descobrir** fora das cidades. Procure o Poço das Vozes e a Ponte sem Rio.
+- **Uma aldeia que não está em mapa nenhum.** Fica na mata de Lúmora. Tem pão quente, criança na rua e um conselho só: saia antes do escuro.
+- **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
+- **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. De noite elas fecham.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
-- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão.
+- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que é lobo mesmo quando não parece, e **Vorath**, o Ceifador dos Céus.
 
 ## O mapa de quem voltou
 
@@ -120,7 +123,7 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
 - **Saber fugir.** Longe das estradas rondam três caçadores raros que quase ninguém derruba. Ferro arrastando, corvos gritando ou um sino no escuro são o aviso. Se um deles vir você, corra para onde há gente: ele não entra.
 - **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego. Em grupo, só passa quando todos deitam. Com monstro por perto, não.
-- **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
+- **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço, sente fome e cria laço com quem cuida dele. Lá no alto, os ventos erguem quem voa e as nuvens seguram quem cai.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
 Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
@@ -160,11 +163,11 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | Mouse | Câmera e mira (a roda aproxima, até a primeira pessoa, e afasta) | <kbd>L</kbd> | Acender ou apagar a lanterna |
 | <kbd>Shift</kbd> | Correr | <kbd>H</kbd> | Chamar a montaria (segure para escolher) |
 | <kbd>Espaço</kbd> | Pular (voando, subir) | <kbd>X</kbd> | Montar ou desmontar |
-| <kbd>Q</kbd> | Esquivar (em luta, passo curto; de novo, rolamento) | <kbd>Z</kbd> | Voando: descer e pousar |
+| <kbd>Q</kbd> | Esquivar (em luta, passo curto; de novo, rolamento; voando, a montaria rola) | <kbd>Z</kbd> | Voando: descer e pousar |
 | Clique esquerdo | Ataque leve (muda com o lado em que você anda) | <kbd>I</kbd> | Inventário |
 | Clique direito | Golpe pesado (segure: carrega; em inimigo tonto: finaliza) | <kbd>C</kbd> | Personagem |
 | <kbd>F</kbd> | Defender (no tempo certo, apara e abre o contra-ataque) | <kbd>K</kbd> | Habilidades |
-| <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> | Usar habilidades | <kbd>J</kbd> | Diário de missões |
+| <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> | Usar habilidades (na sela, <kbd>1</kbd> e <kbd>2</kbd> são as da montaria) | <kbd>J</kbd> | Diário de missões |
 | <kbd>R</kbd> | Golpe próprio da arma | <kbd>M</kbd> | Mapa |
 | <kbd>5</kbd> <kbd>6</kbd> | Poção de vida, poção de energia | <kbd>P</kbd> | Companheiros |
 | <kbd>T</kbd> | Travar a mira | <kbd>O</kbd> | Co-op online |
@@ -215,10 +218,11 @@ As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para es
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.36, de 29 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.37, de 29 de dezembro de 2026.**
 
 **29 de dezembro**
 
+- **2.2.37** · Na mata de Lúmora há uma aldeia que não está em mapa nenhum, com dezessete moradores e uma história que termina do jeito que você decidir. É a casa de **Lucas Wolf**, o Alfa. Outras seis alcateias ganharam toca e nome pelos reinos. Acima das nuvens há sete ilhas que flutuam, colunas de vento que erguem quem voa e **Vorath**, que acende a brasa entre as placas antes de cada golpe. As montarias sentem fome, criam laço com quem cuida delas e rolam no ar com a tecla de esquiva.
 - **2.2.36** · As ruas das cinco cidades e as quatro estradas ganharam nome, com placa na esquina, aviso na tela e lugar no mapa. Abriram oito feiras, com 36 comerciantes que recolhem a banca ao anoitecer. Há dezoito cantos novos pelo caminho, entre poços, capelas e mirantes, e ervas e minérios agora nascem em 24 pontos que viviam vazios. Na luta, seis acertos: aparar um tiro de longe não come mais o clique seguinte, e quem cai no meio da finalização volta com a proteção inteira.
 - **2.2.35** · A luta e o andar mudaram. O herói arranca, freia e faz a curva com peso, e o pé não escorrega. Cada arma tem a sua sequência, a sua guarda e o seu golpe para o lado em que você anda. Aparar abre um contra-ataque, e o golpe pesado em quem ficou tonto termina a luta de vez. Os inimigos esperam a vez, cercam, aprendem o golpe repetido e sentem de que lado apanharam.
 - **2.2.34** · Mais dois caçadores raros rondam longe das estradas, e nunca vem o mesmo duas vezes seguidas. **Sibilo**, o assassino de capuz e máscara de osso, chega quando os corvos gritam e ataca pelas costas: apare na hora certa e ele fica aberto. **Nezhar**, o mago de crânio de bode, paira com cinco velas acesas e abre uma fila de fogo no seu caminho; quando desce ao chão, cansado, é a hora de bater.
@@ -276,6 +280,8 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
+- O castelo queimado no alto da montanha, e quem ainda manda nele.
+- Dragões ancestrais que escutam antes de obedecer, e bichos selvagens para caçar ou domar.
 - Poderes especiais para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
