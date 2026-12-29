@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.33 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.34 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -116,7 +116,7 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
-- **Saber fugir.** Longe das estradas há caçadores raros que quase ninguém derruba. Ferro arrastando no mato é o aviso. Se um deles vir você, corra para onde há gente: ele não entra.
+- **Saber fugir.** Longe das estradas rondam três caçadores raros que quase ninguém derruba. Ferro arrastando, corvos gritando ou um sino no escuro são o aviso. Se um deles vir você, corra para onde há gente: ele não entra.
 - **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego. Em grupo, só passa quando todos deitam. Com monstro por perto, não.
 - **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
@@ -213,10 +213,11 @@ As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para es
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.33, de 29 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.34, de 29 de dezembro de 2026.**
 
 **29 de dezembro**
 
+- **2.2.34** · Mais dois caçadores raros rondam longe das estradas, e nunca vem o mesmo duas vezes seguidas. **Sibilo**, o assassino de capuz e máscara de osso, chega quando os corvos gritam e ataca pelas costas: apare na hora certa e ele fica aberto. **Nezhar**, o mago de crânio de bode, paira com cinco velas acesas e abre uma fila de fogo no seu caminho; quando desce ao chão, cansado, é a hora de bater.
 - **2.2.33** · VR, em teste: com um óculos de realidade virtual, abra o jogo no navegador dele e escolha **Entrar em VR**. Você olha com a cabeça, balança a arma com a mão, ergue o escudo, puxa a corda do arco e abre as janelas do jogo na sua frente.
 
 **28 de dezembro**
