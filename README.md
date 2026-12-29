@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.37 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.38 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -82,10 +82,11 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Uma aldeia que não está em mapa nenhum.** Fica na mata de Lúmora. Tem pão quente, criança na rua e um conselho só: saia antes do escuro.
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
 - **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
+- **Um castelo queimado** no alto de uma montanha negra, no norte de Vargard. Dá para ver de longe, e um caminho só dá a volta na montanha até o portão.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. De noite elas fecham.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
-- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que é lobo mesmo quando não parece, e **Vorath**, o Ceifador dos Céus.
+- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que é lobo mesmo quando não parece, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que ainda guarda o castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
 
 ## O mapa de quem voltou
 
@@ -116,7 +117,7 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 
 ## O que se aprende para durar
 
-- **Lutar.** Ataque leve, golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio. De perto há oito jeitos de lutar: a sequência, a guarda e o golpe de lado mudam com o que você tem na mão. Apare na hora certa e contra-ataque; deixe o inimigo tonto e termine a luta.
+- **Lutar.** Ataque leve, golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio. Fora eles há três armas míticas, cada uma com três habilidades, guardadas por quem você tem de vencer. De perto há oito jeitos de lutar: a sequência, a guarda e o golpe de lado mudam com o que você tem na mão. Apare na hora certa e contra-ataque; deixe o inimigo tonto e termine a luta.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
@@ -168,7 +169,7 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | Clique direito | Golpe pesado (segure: carrega; em inimigo tonto: finaliza) | <kbd>C</kbd> | Personagem |
 | <kbd>F</kbd> | Defender (no tempo certo, apara e abre o contra-ataque) | <kbd>K</kbd> | Habilidades |
 | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> | Usar habilidades (na sela, <kbd>1</kbd> e <kbd>2</kbd> são as da montaria) | <kbd>J</kbd> | Diário de missões |
-| <kbd>R</kbd> | Golpe próprio da arma | <kbd>M</kbd> | Mapa |
+| <kbd>R</kbd> | Golpe próprio da arma (com arma mítica, também <kbd>8</kbd> e <kbd>9</kbd>) | <kbd>M</kbd> | Mapa |
 | <kbd>5</kbd> <kbd>6</kbd> | Poção de vida, poção de energia | <kbd>P</kbd> | Companheiros |
 | <kbd>T</kbd> | Travar a mira | <kbd>O</kbd> | Co-op online |
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
@@ -193,7 +194,7 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico direito | Primeira ou terceira pessoa |
 | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Telecinese (Mago, a partir do nível 12) | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico esquerdo | Andar devagar (liga ou desliga) |
 
-Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
+Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <kbd>RT</kbd> são a segunda e a terceira habilidade dela, e o golpe de perto fica só no teclado. Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
 ### Com óculos de VR (em teste)
 
@@ -208,7 +209,7 @@ Abra o endereço do jogo no navegador do próprio óculos, ou no Chrome do compu
 | Lateral da outra mão + analógico esquerdo | Poções, lanterna e inventário (apertar: pausa) | Lateral da outra mão + analógico direito | Montaria (apertar: mapa) |
 | Virar o pulso da outra mão para o rosto | Relógio com vida, vigor e poções | Apertar os dois analógicos por um segundo | Acertar a sua altura e a frente |
 
-As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para escolher. Em **Configurações → VR** dá para trocar a mão da arma, jogar sentado, virar aos poucos ou de uma vez e escurecer a beira da vista ao andar, que ajuda quem enjoa. O VR é novo e ainda está em teste: se algo ficar estranho no seu óculos, conte no Discord com o nome dele.
+Com uma arma mítica, segure o botão lateral da outra mão: o gatilho e o botão lateral da mão da arma viram a segunda e a terceira habilidade dela. As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para escolher. Em **Configurações → VR** dá para trocar a mão da arma, jogar sentado, virar aos poucos ou de uma vez e escurecer a beira da vista ao andar, que ajuda quem enjoa. O VR é novo e ainda está em teste: se algo ficar estranho no seu óculos, conte no Discord com o nome dele.
 
 ## Antes de partir
 
@@ -218,10 +219,11 @@ As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para es
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.37, de 29 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.38, de 29 de dezembro de 2026.**
 
 **29 de dezembro**
 
+- **2.2.38** · No norte de Vargard, no alto de uma montanha negra, há um castelo queimado que se vê de longe, e nele ainda manda o **Rei das Cinzas**. No fundo do vale do norte, atrás de uma porta sem maçaneta, espera **Balton**, com três servos. A chave está em duas metades: uma com o Rei, a outra com Lucas Wolf. Cada um dos três guarda uma arma mítica, com três habilidades, que vem na primeira vitória e não se perde.
 - **2.2.37** · Na mata de Lúmora há uma aldeia que não está em mapa nenhum, com dezessete moradores e uma história que termina do jeito que você decidir. É a casa de **Lucas Wolf**, o Alfa. Outras seis alcateias ganharam toca e nome pelos reinos. Acima das nuvens há sete ilhas que flutuam, colunas de vento que erguem quem voa e **Vorath**, que acende a brasa entre as placas antes de cada golpe. As montarias sentem fome, criam laço com quem cuida delas e rolam no ar com a tecla de esquiva.
 - **2.2.36** · As ruas das cinco cidades e as quatro estradas ganharam nome, com placa na esquina, aviso na tela e lugar no mapa. Abriram oito feiras, com 36 comerciantes que recolhem a banca ao anoitecer. Há dezoito cantos novos pelo caminho, entre poços, capelas e mirantes, e ervas e minérios agora nascem em 24 pontos que viviam vazios. Na luta, seis acertos: aparar um tiro de longe não come mais o clique seguinte, e quem cai no meio da finalização volta com a proteção inteira.
 - **2.2.35** · A luta e o andar mudaram. O herói arranca, freia e faz a curva com peso, e o pé não escorrega. Cada arma tem a sua sequência, a sua guarda e o seu golpe para o lado em que você anda. Aparar abre um contra-ataque, e o golpe pesado em quem ficou tonto termina a luta de vez. Os inimigos esperam a vez, cercam, aprendem o golpe repetido e sentem de que lado apanharam.
@@ -280,7 +282,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- O castelo queimado no alto da montanha, e quem ainda manda nele.
 - Dragões ancestrais que escutam antes de obedecer, e bichos selvagens para caçar ou domar.
 - Poderes especiais para o Guerreiro, o Arqueiro e o Assassino.
 
