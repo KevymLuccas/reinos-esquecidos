@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.32 · atualizada em 28 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.33 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -190,15 +190,34 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 
 Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
+### Com óculos de VR (em teste)
+
+Abra o endereço do jogo no navegador do próprio óculos, ou no Chrome do computador com o óculos ligado nele, e escolha **Entrar em VR**, no título ou na pausa. O botão só aparece quando o navegador avisa que há um óculos pronto. Você olha com a cabeça, e um passo na sua sala vale um passo no jogo.
+
+| Óculos | Ação | Óculos | Ação |
+|---|---|---|---|
+| Balançar a arma, ou o gatilho da mão dela | Ataque leve | Analógico esquerdo | Andar (apertar corre) |
+| Botão lateral da mão da arma | Golpe pesado | Analógico direito | Virar (apertar trava a mira; para baixo, saca ou guarda a arma) |
+| Gatilho da outra mão | Defender | <kbd>A</kbd> / <kbd>B</kbd> | Pular / esquivar |
+| <kbd>X</kbd> / <kbd>Y</kbd> | Interagir / golpe próprio da arma | Lateral da outra mão + <kbd>A</kbd> <kbd>B</kbd> <kbd>X</kbd> <kbd>Y</kbd> | Usar habilidades |
+| Lateral da outra mão + analógico esquerdo | Poções, lanterna e inventário (apertar: pausa) | Lateral da outra mão + analógico direito | Montaria (apertar: mapa) |
+| Virar o pulso da outra mão para o rosto | Relógio com vida, vigor e poções | Apertar os dois analógicos por um segundo | Acertar a sua altura e a frente |
+
+As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para escolher. Em **Configurações → VR** dá para trocar a mão da arma, jogar sentado, virar aos poucos ou de uma vez e escurecer a beira da vista ao andar, que ajuda quem enjoa. O VR é novo e ainda está em teste: se algo ficar estranho no seu óculos, conte no Discord com o nome dele.
+
 ## Antes de partir
 
-- **Nada para instalar, e dá para jogar sem cadastro.** Abra o endereço num computador, com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados. O navegador precisa de WebGL 2.
+- **Nada para instalar, e dá para jogar sem cadastro.** Abra o endereço num computador, com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados. Com óculos de VR, use o navegador dele. O navegador precisa de WebGL 2.
 - **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre. Se preferir, fixe em Baixo, Médio ou Alto.
 - **O progresso fica no seu navegador e, se você quiser, na sua conta.** O jogo salva sozinho nos momentos importantes, há três espaços manuais e uma lista de heróis guardados, de onde se recupera uma versão que seria apagada. Sem conta, limpar os dados do site apaga tudo, janela anônima não guarda nada e outro computador começa do zero.
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.32, de 28 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.33, de 29 de dezembro de 2026.**
+
+**29 de dezembro**
+
+- **2.2.33** · VR, em teste: com um óculos de realidade virtual, abra o jogo no navegador dele e escolha **Entrar em VR**. Você olha com a cabeça, balança a arma com a mão, ergue o escudo, puxa a corda do arco e abre as janelas do jogo na sua frente.
 
 **28 de dezembro**
 

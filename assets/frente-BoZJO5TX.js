@@ -1,0 +1,1 @@
+const o={ha:!1,mao:.05,feixe:.055,telao:.06},a=e=>`gl_Position.z = ${(2*e-1).toFixed(3)} * gl_Position.w;`,t=e=>void(o.ha&&e.getContext().depthRange(0,o.mao)),n=e=>void(o.ha&&e.getContext().depthRange(0,1));function d(e){e.onBeforeRender=t,e.onAfterRender=n}export{o as F,d as n,a as p};
