@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.40 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.41 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -68,6 +68,14 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/balton.jpg" width="420" alt="Balton de asas abertas, coroa e cajado com orbe escuro na Sala do Trono"><br><sub>Atrás da porta sem maçaneta espera Balton, metade homem, metade morte.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/vr.jpg" width="420" alt="Visão estereoscópica em óculos de VR com as mãos articuladas empunhando duas adagas diante de uma Sombra"><br><sub>Nos óculos de VR, as duas mãos, a lâmina e o perigo ficam a um palmo do rosto.</sub></td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/lobo.jpg" width="420" alt="O herói montado em um lobo montês escuro com sela de couro e estribos nos campos de Eldoria"><br><sub>Lobo montês não se compra: vença o líder da matilha sem matá-lo e estenda a mão.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/raposa-da-nevoa.jpg" width="420" alt="O herói na sela leve da raposa-da-névoa cinza-clara de cauda fofa entre a cerração da madrugada"><br><sub>A raposa-da-névoa só aparece de madrugada. Deixe comida no chão e recue sem correr.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/pegaso.jpg" width="420" alt="O herói voa nas costas de um pégaso branco de asas abertas e sela azul-marinho sobre a floresta"><br><sub>De sela de voo no lombo, o pégaso corta o céu acima das copas e plana sem cansar.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/pegaso-lago.jpg" width="420" alt="Pégaso selvagem branco sem arreio bebendo na margem de um lago calmo antes do amanhecer"><br><sub>Antes do sol nascer, o pégaso desce para beber. Se você correr, ele abre as asas e vai embora.</sub></td>
+  </tr>
 </table>
 
 ## Quem você vai ser
@@ -99,7 +107,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
 - **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
 - **Cinco dragões ancestrais** que dormem pelo mundo e trocam de covil. Boato de taverna, marca no chão e o faro da sua montaria levam até eles. Nenhum se compra nem se ganha à força.
-- **Campos vivos fora dos muros.** Manadas de cavalos pastam com seus potros, fogem de barulho brusco e viram presa quando as matilhas saem para caçar.
+- **Campos vivos fora dos muros.** Manadas de cavalos pastam com seus potros, raposas cor de ferrugem cruzam o mato, a raposa-da-névoa espreita Lúmora de madrugada e um pégaso selvagem desce do céu para beber em água parada antes do amanhecer.
 - **Um castelo queimado** no alto de uma montanha negra, no norte de Vargard. Dá para ver de longe, e um caminho só dá a volta na montanha até o portão.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. De noite elas fecham.
@@ -141,8 +149,8 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
 - **Saber fugir.** Longe das estradas rondam três caçadores raros que quase ninguém derruba. Ferro arrastando, corvos gritando ou um sino no escuro são o aviso. Se um deles vir você, corra para onde há gente: ele não entra.
-- **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego. Em grupo, só passa quando todos deitam. Com monstro por perto, não.
-- **Montar.** Cavalo de estrada, réptil de guerra e dragão. Cada um cobra o seu preço, sente fome e cria laço com quem cuida dele. Cavalo selvagem se doma: chegue devagar, com erva na mão, e segure firme na crina. Dragão ancestral escuta antes de obedecer. Lá no alto, os ventos erguem quem voa e as nuvens seguram quem cai.
+- **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego; nas fogueiras, depois de descansar, também dá para dormir até a madrugada. Em grupo, o sono na barraca só passa quando todos deitam. Com monstro por perto, não.
+- **Montar.** Cavalo de estrada, réptil de guerra, lobo montês, raposa-da-névoa, pégaso e dragão. Cada um tem o seu terreno, sente fome, cria laço com quem cuida dele e usa uma sela própria, vendida nos estábulos, para liberar a segunda habilidade. Cavalo selvagem aceita quem chega devagar com erva na mão; o lobo exige vencer o líder da matilha sem matá-lo; a raposa-da-névoa aparece de madrugada em Lúmora para quem deixa comida no chão e se afasta; o pégaso bebe em lago parado antes do sol nascer e foge de quem corre; e o dragão ancestral escuta antes de obedecer. Lá no alto, os ventos erguem quem voa e as nuvens seguram quem cai.
 - **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
 Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
@@ -237,10 +245,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.40, de 30 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.41, de 30 de dezembro de 2026.**
 
 **30 de dezembro**
 
+- **2.2.41** · Três montarias novas para domar e selar: o **lobo montês**, a **raposa-da-névoa** e o **pégaso**. Vença o líder da matilha sem matá-lo e estenda a mão para ganhar o lobo; deixe comida no chão na mata de Lúmora de madrugada e recue sem correr para conquistar a raposa-da-névoa, que agora tem corpo próprio ao lado das raposas comuns cor de ferrugem; ou chegue andando à margem do Lago Parado ou da Lagoa das Luzes antes do amanhecer, com erva na mochila, para o pégaso não abrir as asas. Nas fogueiras agora dá para dormir até a madrugada, e os estábulos vendem a sela certa de cada espécie para liberar a segunda habilidade.
 - **2.2.40** · VR mais firme para jogar de verdade: o chão não some mais na neblina, a criação de personagem cabe inteira e alinhada no ponteiro (com botão de sortear nome e sem abrir dois teclados), as mãos têm cinco poses articuladas com braçais de couro, e a luta ganhou aviso rubro de perigo nas bordas, barras discretas de vida e vigor, guia rápido de botões na mão livre e barra dos inimigos de perto.
 
 **29 de dezembro**
@@ -305,7 +314,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Lobo, raposa-da-névoa e pégaso para domar e montar. Cada um se deixa conquistar de um jeito.
 - Reforma grande de animações e combate de cinema nas quatro classes, nas 18 armas, nas três armas míticas, nos chefes da saga, nos caçadores, nos dragões e nas criaturas.
 - Cinco reinos respirando: vento dobrando o capim na passagem, clima próprio de cada região, animais silvestres nas matas, viajantes e carroças pelas estradas, rotina de dia, noite e chuva nas cidades e áudio 3D de combate e ambiente.
 
