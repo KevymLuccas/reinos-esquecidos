@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.39 · atualizada em 29 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.40 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -220,7 +220,11 @@ Com uma arma mítica, segure o botão lateral da outra mão: o gatilho e o botã
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.39, de 29 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.40, de 30 de dezembro de 2026.**
+
+**30 de dezembro**
+
+- **2.2.40** · VR mais firme para jogar de verdade: o chão não some mais na neblina, a criação de personagem cabe inteira e alinhada no ponteiro (com botão de sortear nome e sem abrir dois teclados), as mãos têm cinco poses articuladas com braçais de couro, e a luta ganhou aviso rubro de perigo nas bordas, barras discretas de vida e vigor, guia rápido de botões na mão livre e barra dos inimigos de perto.
 
 **29 de dezembro**
 
