@@ -52,6 +52,22 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/dupla.jpg" width="420" alt="Guerreiro e mago lado a lado na estrada da floresta, em co-op"><br><sub>Duas tochas espantam mais sombra que uma.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/painel.jpg" width="420" alt="Inventário aberto, comparando a espada lendária Dente do Inverno com a arma equipada"><br><sub>Compare antes de trocar. Sua vida depende do ferro.</sub></td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/feira.jpg" width="420" alt="Bancas de tecido e ervas na feira da Vila de Auren, com moradores comprando durante o dia"><br><sub>Oito feiras pelos reinos. Quando escurece, cada banca fecha.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/manada.jpg" width="420" alt="Manada de cavalos selvagens e potros pastando livre entre os pinheiros"><br><sub>Cavalos selvagens andam em bando. Chegue devagar e com erva na mão.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/ceu.jpg" width="420" alt="Fortaleza antiga sobre uma ilha flutuante acima do mar de nuvens"><br><sub>Acima das nuvens há sete ilhas. Nenhuma está vazia.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/ancestral.jpg" width="420" alt="O herói na sela do dragão ancestral prateado Aetherion diante dos cristais do covil"><br><sub>Cinco dragões ancestrais trocam de covil. Só voa neles quem passa na prova.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/lucas-wolf.jpg" width="420" alt="Lucas Wolf transformado no Alfa Primordial entre as árvores gigantes de Lúmora"><br><sub>Lucas Wolf, o Alfa Primordial. Na mata de Lúmora, a noite tem dono.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/rei-das-cinzas.jpg" width="420" alt="O Rei das Cinzas em armadura negra empunhando a Devastadora do Abismo diante do trono"><br><sub>No alto da montanha negra, o Rei das Cinzas ainda guarda o próprio trono.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/balton.jpg" width="420" alt="Balton de asas abertas, coroa e cajado com orbe escuro na Sala do Trono"><br><sub>Atrás da porta sem maçaneta espera Balton, metade homem, metade morte.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/vr.jpg" width="420" alt="Visão estereoscópica em óculos de VR com as mãos articuladas empunhando duas adagas diante de uma Sombra"><br><sub>Nos óculos de VR, as duas mãos, a lâmina e o perigo ficam a um palmo do rosto.</sub></td>
+  </tr>
 </table>
 
 ## Quem você vai ser
@@ -83,6 +99,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
 - **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
 - **Cinco dragões ancestrais** que dormem pelo mundo e trocam de covil. Boato de taverna, marca no chão e o faro da sua montaria levam até eles. Nenhum se compra nem se ganha à força.
+- **Campos vivos fora dos muros.** Manadas de cavalos pastam com seus potros, fogem de barulho brusco e viram presa quando as matilhas saem para caçar.
 - **Um castelo queimado** no alto de uma montanha negra, no norte de Vargard. Dá para ver de longe, e um caminho só dá a volta na montanha até o portão.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. De noite elas fecham.
@@ -114,7 +131,7 @@ Alguém andou o mundo de ponta a ponta, viveu para voltar e anotou tudo: cidade,
   </tr>
 </table>
 
-Cada reino traz também a planta da cidade, com quem trabalha atrás de cada porta. Só não está marcado o que anda sem rumo: os Montaros, as matilhas da noite e o ferro que arrasta no mato.
+Cada reino traz também a planta da cidade, com quem trabalha atrás de cada porta. Só não está marcado o que se esconde, o que chegou depois dessa folha ou o que troca de pouso: a aldeia secreta de Mansidão, as seis tocas das alcateias, as sete ilhas acima das nuvens, os covis móveis dos cinco dragões ancestrais, o castelo queimado do norte, a porta de Balton, os Montaros, as matilhas da noite e os três caçadores raros.
 
 ## O que se aprende para durar
 
@@ -210,7 +227,7 @@ Abra o endereço do jogo no navegador do próprio óculos, ou no Chrome do compu
 | Lateral da outra mão + analógico esquerdo | Poções, lanterna e inventário (apertar: pausa) | Lateral da outra mão + analógico direito | Montaria (apertar: mapa) |
 | Virar o pulso da outra mão para o rosto | Relógio com vida, vigor e poções | Apertar os dois analógicos por um segundo | Acertar a sua altura e a frente |
 
-Com uma arma mítica, segure o botão lateral da outra mão: o gatilho e o botão lateral da mão da arma viram a segunda e a terceira habilidade dela. As janelas do jogo abrem na sua frente: aponte a mão e aperte o gatilho para escolher. Em **Configurações → VR** dá para trocar a mão da arma, jogar sentado, virar aos poucos ou de uma vez e escurecer a beira da vista ao andar, que ajuda quem enjoa. O VR é novo e ainda está em teste: se algo ficar estranho no seu óculos, conte no Discord com o nome dele.
+As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discretas de vida e vigor durante a luta, vida dos inimigos de perto e borda rubra com vibração quando o perigo aperta. Segurar o botão lateral da outra mão abre na tela um guia rápido dos atalhos; com uma arma mítica, o gatilho e o botão lateral da mão da arma viram a segunda e a terceira habilidade dela. As janelas do jogo abrem alinhadas na sua frente (com botão de sortear nome na criação e teclado único): aponte a mão e aperte o gatilho para escolher. Em **Configurações → VR** dá para trocar a mão da arma, jogar sentado, virar aos poucos ou de uma vez e escurecer a beira da vista ao andar, que ajuda quem enjoa. O VR é novo e ainda está em teste: se algo ficar estranho no seu óculos, conte no Discord com o nome dele.
 
 ## Antes de partir
 
@@ -288,11 +305,13 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Lobo, raposa e pégaso para montar. Cada um se deixa domar de um jeito.
-- Poderes especiais para o Guerreiro, o Arqueiro e o Assassino.
+- Lobo, raposa-da-névoa e pégaso para domar e montar. Cada um se deixa conquistar de um jeito.
+- Reforma grande de animações e combate de cinema nas quatro classes, nas 18 armas, nas três armas míticas, nos chefes da saga, nos caçadores, nos dragões e nas criaturas.
+- Cinco reinos respirando: vento dobrando o capim na passagem, clima próprio de cada região, animais silvestres nas matas, viajantes e carroças pelas estradas, rotina de dia, noite e chuva nas cidades e áudio 3D de combate e ambiente.
 
 **Na fila da forja**
 
+- Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 - Jogar no celular, com toque.
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
