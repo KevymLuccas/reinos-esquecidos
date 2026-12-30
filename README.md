@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.42 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.43 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -61,7 +61,7 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/ancestral.jpg" width="420" alt="O herói na sela do dragão ancestral prateado Aetherion diante dos cristais do covil"><br><sub>Cinco dragões ancestrais trocam de covil. Só voa neles quem passa na prova.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="midia/lucas-wolf.jpg" width="420" alt="Lucas Wolf transformado no Alfa Primordial avançando em postura baixa de garras abertas diante da alcateia em Lúmora"><br><sub>Lucas Wolf, o Alfa Primordial. Corre rente ao chão e rasga com as duas garras.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/lucas-wolf.jpg" width="420" alt="Lucas Wolf na forma do Alfa Primordial em Mansidão, na mata de Lúmora"><br><sub>Lucas Wolf em Mansidão. Na forma de Alfa Primordial, ele volta a lutar de pé.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/rei-das-cinzas.jpg" width="420" alt="O Rei das Cinzas erguendo a montante rubra no pátio de pedra do Castelo das Cinzas"><br><sub>No alto da montanha negra, o Rei das Cinzas arrasta a montante faiscando nas pedras.</sub></td>
   </tr>
   <tr>
@@ -116,7 +116,7 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. Os moradores carregam cestos, caixas e baldes pelo caminho, os ferreiros batem e temperam o ferro em brasa com vapor, viajantes aquecem as mãos nas fogueiras de estrada e, de noite ou na chuva, cada banca fecha.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
-- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que corre nas quatro patas e ataca com as duas garras liderando os postos da alcateia, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que arrasta a montante faiscando nas lajes do castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
+- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que lidera a alcateia e luta de pé nas três formas, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que arrasta a montante faiscando nas lajes do castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
 
 ## O mapa de quem voltou
 
@@ -249,11 +249,12 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.42, de 30 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.43, de 30 de dezembro de 2026.**
 
 **30 de dezembro**
 
-- **2.2.42** · Combate de cinema, chefes com golpes próprios, cinco reinos vivos e áudio 3D: o herói ganhou ataques em disparada e saindo da esquiva, rastros simultâneos nas duas mãos em adagas, garras e punhos, escudo firme no flanco e elástico em primeira pessoa, faíscas nos choques de lâmina e câmera de finalização que desvia de paredes. **Lucas Wolf** agora corre rente ao chão nas quatro patas, uiva abrindo o peito e ataca muito mais veloz alternando as duas garras ao lado dos quatro postos da alcateia; o **Rei das Cinzas** arrasta a montante faiscando nas pedras, esmaga o chão na Prisão, abre a capa nos Espinhos e crava a espada no Julgamento Final; **Balton** ganhou braço de osso baixo em repouso, gestos exclusivos para cada poder e voo rasante na fase final; **Varkas** muda de postura conforme perde a armadura, os **cinco dragões ancestrais** carregam o bote com sopros elementais próprios e todas as criaturas vergam o corpo quando ficam expostas. Pelo mundo, ondas de vento dobram o capim que abre na sua passagem, passos e chuva fazem anéis na água, cada reino ganhou clima e fauna reativa, moradores e ferreiros trabalham vivos nas cidades e 38 novas famílias de som 3D trazem timbre por arma, abafamento por distância e eco de pedra em cavernas e salões.
+- **2.2.43** · **Lucas Wolf voltou a lutar de pé.** O humano, a meia-forma e o Alfa Primordial recuperaram os movimentos da 2.2.41. Quando fica exposto, ele volta à guarda sem apoiar as garras no chão. A alcateia mantém os movimentos da 2.2.42. Os avisos de ataque, o dano e as recompensas continuam iguais.
+- **2.2.42** · Combate de cinema, chefes com golpes próprios, cinco reinos vivos e áudio 3D: o herói ganhou ataques em disparada e saindo da esquiva, rastros simultâneos nas duas mãos em adagas, garras e punhos, escudo firme no flanco e elástico em primeira pessoa, faíscas nos choques de lâmina e câmera de finalização que desvia de paredes. A alcateia de **Lucas Wolf** ganhou movimentos próprios para cada posto. Os gestos do chefe voltaram ao estilo clássico na 2.2.43. Já o **Rei das Cinzas** arrasta a montante faiscando nas pedras, esmaga o chão na Prisão, abre a capa nos Espinhos e crava a espada no Julgamento Final; **Balton** ganhou braço de osso baixo em repouso, gestos exclusivos para cada poder e voo rasante na fase final; **Varkas** muda de postura conforme perde a armadura, os **cinco dragões ancestrais** carregam o bote com sopros elementais próprios e todas as criaturas vergam o corpo quando ficam expostas. Pelo mundo, ondas de vento dobram o capim que abre na sua passagem, passos e chuva fazem anéis na água, cada reino ganhou clima e fauna reativa, moradores e ferreiros trabalham vivos nas cidades e 38 novas famílias de som 3D trazem timbre por arma, abafamento por distância e eco de pedra em cavernas e salões.
 - **2.2.41** · Três montarias novas para domar e selar: o **lobo montês**, a **raposa-da-névoa** e o **pégaso**. Vença o líder da matilha sem matá-lo e estenda a mão para ganhar o lobo; deixe comida no chão na mata de Lúmora de madrugada e recue sem correr para conquistar a raposa-da-névoa, que agora tem corpo próprio ao lado das raposas comuns cor de ferrugem; ou chegue andando à margem do Lago Parado ou da Lagoa das Luzes antes do amanhecer, com erva na mochila, para o pégaso não abrir as asas. Nas fogueiras agora dá para dormir até a madrugada, e os estábulos vendem a sela certa de cada espécie para liberar a segunda habilidade.
 - **2.2.40** · VR mais firme para jogar de verdade: o chão não some mais na neblina, a criação de personagem cabe inteira e alinhada no ponteiro (com botão de sortear nome e sem abrir dois teclados), as mãos têm cinco poses articuladas com braçais de couro, e a luta ganhou aviso rubro de perigo nas bordas, barras discretas de vida e vigor, guia rápido de botões na mão livre e barra dos inimigos de perto.
 
@@ -323,6 +324,8 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 - Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
+
+- Revisar a posição dos braços, o contato dos golpes, a agilidade dos chefes e a saída dos sopros dos dragões.
 
 - Novas montarias terrestres e aladas pelos reinos, com seus ninhos e hábitos próprios.
 - Fendas do ar e masmorras nas ilhas acima das nuvens.
