@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.45 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.46 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -234,6 +234,21 @@ Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <k
 
 Abra o endereço no navegador do celular ou do tablet (Android, iPhone ou iPad), tanto deitado quanto em pé: no primeiro toque aparecem os controles na tela, todas as dicas trocam os nomes de tecla pelos botões do toque e dá para andar, girar a câmera e bater ou beber poção com vários dedos ao mesmo tempo.
 
+#### Tela cheia e modo de jogo
+
+No título ou na pausa, toque em **Tela cheia e modo de jogo**. O jogo passa a segurar os gestos que atrapalhavam: pinça e toque duplo não dão zoom na página, arrastar não rola nem recarrega, o toque longo não abre menu e o **voltar** abre a pausa em vez de sair. Para destravar, use o mesmo botão na pausa.
+
+| Onde você joga | Como ficar sem as barras |
+|---|---|
+| Android (Chrome, Edge, Firefox ou Samsung Internet) | O botão pede a tela cheia. Se o navegador recusar, o jogo avisa e ensina o caminho. |
+| iPad | O botão pede a tela cheia. Instalado na tela inicial, abre sempre sem barras. |
+| iPhone | O Safari não deixa uma página ocupar a tela toda: toque em **Compartilhar → Adicionar à Tela de Início** e abra pelo ícone. |
+| Link aberto dentro de um app (Instagram e afins) | Escolha **Abrir no navegador** no menu do app, ou use **Copiar link**. |
+
+> **No iPhone e no iPad, guarde o herói numa conta antes de instalar.** O jogo instalado guarda os dados separado do Safari.
+
+<p align="center"><img src="midia/celular-tela-cheia.jpg" width="240" alt="Título do jogo com o celular em pé, com o botão Tela cheia e modo de jogo no canto de baixo"></p>
+
 <table>
   <tr>
     <td width="40%" align="center" valign="middle"><img src="midia/celular-em-pe.jpg" width="240" alt="Reinos Esquecidos rodando com o celular em pé na Vila de Auren, com o herói centralizado acima dos polegares"><br><sub>Jogo em pé, sem sobrepor barras nem polegares.</sub></td>
@@ -275,10 +290,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.45, de 30 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.46, de 30 de dezembro de 2026.**
 
 **30 de dezembro**
 
+- **2.2.46** · **Tela cheia no celular.** O botão de tela cheia agora responde ao toque e aparece também no título e na pausa. O **modo de jogo** trava zoom, rolagem, recarga sem querer e menu de toque longo, e o voltar abre a pausa. No iPhone, onde o Safari não oferece tela cheia, o jogo ensina a instalar na tela inicial; quem abriu o link por dentro de um app recebe o caminho para o navegador.
 - **2.2.45** · **Editor completo do HUD no celular.** Em **Configurações → Toque na tela → Editar HUD** (no título ou na pausa), agora dá para personalizar toda a tela do jogo no Android, no iPhone e no iPad: arraste com o dedo ou ajuste nas setas finas qualquer um dos 34 blocos e botões (alavanca, ataque, golpe pesado, pulo, esquiva, defesa, interagir, mira, empurrão, golpe da arma, telecinese, habilidades míticas, atalhos 1 a 6, barras de vida e vigor, minimapa, barra de chefe, objetivo, grupo, montaria, avisos, dicas e atalhos do topo), mude o tamanho com pinça de dois dedos ou controle deslizante, regule a transparência e oculte o que não quiser ver (mantendo o botão de **Pausa** sempre protegido). Os perfis ficam salvos separadamente para o celular **deitado** e **em pé**, com botão de **Desfazer** e quatro predefinições prontas (**Padrão**, **Combate**, **4 dedos** e **Tela limpa**).
 - **2.2.44** · **No celular, deitado ou em pé.** O jogo inteiro agora roda direto no navegador do Android, do iPhone e do iPad sem precisar de teclado nem mouse: alavanca analógica fluida com trava de **Passo lento** (para domar cavalos, raposa-da-névoa e pégaso sem espantar) e corrida no anel externo, câmera livre com pinça de dois dedos até a 1ª pessoa, multi-toque simultâneo na barra de habilidades e poções, e camadas automáticas para combate nas quatro classes, armas míticas, Telecinese do Mago, natação, montarias e voo. Mochila, lojas e forja mostram a comparação do item ao primeiro toque, o mapa aceita arrasto e pinça, o co-op ganhou botão de **Colar** o código da sala, o som pausa sozinho ao minimizar o navegador, a tela permanece acesa durante a partida e o teto inteligente de resolução com modo **Economia de bateria** evita superaquecimento e queda de quadros em aparelhos de pouca memória.
 - **2.2.43** · **Lucas Wolf voltou a lutar de pé.** O humano, a meia-forma e o Alfa Primordial recuperaram os movimentos da 2.2.41. Quando fica exposto, ele volta à guarda sem apoiar as garras no chão. A alcateia mantém os movimentos da 2.2.42. Os avisos de ataque, o dano e as recompensas continuam iguais.
