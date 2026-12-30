@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
 
-<p align="center"><sub>Versão 2.2.41 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.42 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -61,11 +61,11 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/ancestral.jpg" width="420" alt="O herói na sela do dragão ancestral prateado Aetherion diante dos cristais do covil"><br><sub>Cinco dragões ancestrais trocam de covil. Só voa neles quem passa na prova.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="midia/lucas-wolf.jpg" width="420" alt="Lucas Wolf transformado no Alfa Primordial entre as árvores gigantes de Lúmora"><br><sub>Lucas Wolf, o Alfa Primordial. Na mata de Lúmora, a noite tem dono.</sub></td>
-    <td width="50%" align="center" valign="top"><img src="midia/rei-das-cinzas.jpg" width="420" alt="O Rei das Cinzas em armadura negra empunhando a Devastadora do Abismo diante do trono"><br><sub>No alto da montanha negra, o Rei das Cinzas ainda guarda o próprio trono.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/lucas-wolf.jpg" width="420" alt="Lucas Wolf transformado no Alfa Primordial avançando em postura baixa de garras abertas diante da alcateia em Lúmora"><br><sub>Lucas Wolf, o Alfa Primordial. Corre rente ao chão e rasga com as duas garras.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/rei-das-cinzas.jpg" width="420" alt="O Rei das Cinzas erguendo a montante rubra no pátio de pedra do Castelo das Cinzas"><br><sub>No alto da montanha negra, o Rei das Cinzas arrasta a montante faiscando nas pedras.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="midia/balton.jpg" width="420" alt="Balton de asas abertas, coroa e cajado com orbe escuro na Sala do Trono"><br><sub>Atrás da porta sem maçaneta espera Balton, metade homem, metade morte.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/balton.jpg" width="420" alt="Balton de asas abertas cravando o cajado no Mar de Fogo Preto e Branco na Sala do Trono"><br><sub>Atrás da porta sem maçaneta, Balton ergue o Mar de Fogo Preto e Branco ao pé do trono.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/vr.jpg" width="420" alt="Visão estereoscópica em óculos de VR com as mãos articuladas empunhando duas adagas diante de uma Sombra"><br><sub>Nos óculos de VR, as duas mãos, a lâmina e o perigo ficam a um palmo do rosto.</sub></td>
   </tr>
   <tr>
@@ -75,6 +75,10 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
   <tr>
     <td width="50%" align="center" valign="top"><img src="midia/pegaso.jpg" width="420" alt="O herói voa nas costas de um pégaso branco de asas abertas e sela azul-marinho sobre a floresta"><br><sub>De sela de voo no lombo, o pégaso corta o céu acima das copas e plana sem cansar.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/pegaso-lago.jpg" width="420" alt="Pégaso selvagem branco sem arreio bebendo na margem de um lago calmo antes do amanhecer"><br><sub>Antes do sol nascer, o pégaso desce para beber. Se você correr, ele abre as asas e vai embora.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/duelo-garras.jpg" width="420" alt="O herói corta o ar com um rastro luminoso e arranca faísca e sangue de dois mortos-vivos na mata"><br><sub>Adagas, garras e punhos riscam o ar com as duas mãos, e cada choque de aço solta faísca e eco.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/mundo-vivo.jpg" width="420" alt="Praça do Poço em Auren com moradores andando, feirantes nas bancas e a fogueira acesa ao lado do poço"><br><sub>As cidades vivem a rotina: moradores carregam volumes, feirantes atendem e todos reagem à luta e à chuva.</sub></td>
   </tr>
 </table>
 
@@ -107,12 +111,12 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
 - **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
 - **Cinco dragões ancestrais** que dormem pelo mundo e trocam de covil. Boato de taverna, marca no chão e o faro da sua montaria levam até eles. Nenhum se compra nem se ganha à força.
-- **Campos vivos fora dos muros.** Manadas de cavalos pastam com seus potros, raposas cor de ferrugem cruzam o mato, a raposa-da-névoa espreita Lúmora de madrugada e um pégaso selvagem desce do céu para beber em água parada antes do amanhecer.
+- **Campos vivos fora dos muros.** O vento varre as encostas em ondas, o capim alto e as moitas abrem na sua passagem, a chuva e os passos desenham anéis na água rasa e cada região respira do seu jeito: esporos luminosos sobem das raízes em Lúmora, o frio mostra o sopro em Vargard, véus de areia correm em Zharak e aves e coelhos do campo disparam ao som de golpes. Pelas matas também pastam manadas de cavalos com seus potros, raposas cor de ferrugem, a raposa-da-névoa e o pégaso selvagem da madrugada.
 - **Um castelo queimado** no alto de uma montanha negra, no norte de Vargard. Dá para ver de longe, e um caminho só dá a volta na montanha até o portão.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
-- **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. De noite elas fecham.
+- **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. Os moradores carregam cestos, caixas e baldes pelo caminho, os ferreiros batem e temperam o ferro em brasa com vapor, viajantes aquecem as mãos nas fogueiras de estrada e, de noite ou na chuva, cada banca fecha.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
-- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que é lobo mesmo quando não parece, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que ainda guarda o castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
+- **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que corre nas quatro patas e ataca com as duas garras liderando os postos da alcateia, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que arrasta a montante faiscando nas lajes do castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
 
 ## O mapa de quem voltou
 
@@ -143,15 +147,15 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 
 ## O que se aprende para durar
 
-- **Lutar.** Ataque leve, golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com um golpe próprio. Fora eles há três armas míticas, cada uma com três habilidades, guardadas por quem você tem de vencer. De perto há oito jeitos de lutar: a sequência, a guarda e o golpe de lado mudam com o que você tem na mão. Apare na hora certa e contra-ataque; deixe o inimigo tonto e termine a luta.
+- **Lutar.** Ataque leve (inclusive em disparada e logo ao sair da esquiva), golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com golpe e timbre próprios, além de três armas míticas com três habilidades cada, guardadas por quem você tem de vencer. Adagas, garras e punhos riscam o ar com as duas mãos ao mesmo tempo, o escudo fecha firme no flanco e responde com coice elástico em primeira pessoa, bloqueios e aparadas soltam faísca e tinido metálico que destacam o choque do aço, e cavernas e salões devolvem o eco da briga. Quando um chefe ou inimigo verga o corpo exausto, é a brecha para finalizar.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
-- **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões chegam do céu. Quem vê o aviso tem um instante para se preparar.
+- **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões carregam o peso nas patas e no peito antes do bote ou do sopro. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
 - **Temer a noite.** Um dia inteiro dura 20 minutos. No escuro o medo cresce, matilhas caçam quem anda longe do abrigo, os inimigos percebem você de mais longe e aparece o que não aparece de dia. Se o chão tremer, procure dois olhos vermelhos acima das árvores e saia do caminho.
-- **Saber fugir.** Longe das estradas rondam três caçadores raros que quase ninguém derruba. Ferro arrastando, corvos gritando ou um sino no escuro são o aviso. Se um deles vir você, corra para onde há gente: ele não entra.
+- **Saber fugir.** Longe das estradas rondam três caçadores raros que quase ninguém derruba: Varkas muda de postura e fica mais feroz a cada placa de armadura que perde, Sibilo corta agachado com as duas lâminas e Nezhar conjura deslizando entre velas acesas. Se um deles vir você, corra para onde há gente: ele não entra.
 - **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego; nas fogueiras, depois de descansar, também dá para dormir até a madrugada. Em grupo, o sono na barraca só passa quando todos deitam. Com monstro por perto, não.
 - **Montar.** Cavalo de estrada, réptil de guerra, lobo montês, raposa-da-névoa, pégaso e dragão. Cada um tem o seu terreno, sente fome, cria laço com quem cuida dele e usa uma sela própria, vendida nos estábulos, para liberar a segunda habilidade. Cavalo selvagem aceita quem chega devagar com erva na mão; o lobo exige vencer o líder da matilha sem matá-lo; a raposa-da-névoa aparece de madrugada em Lúmora para quem deixa comida no chão e se afasta; o pégaso bebe em lago parado antes do sol nascer e foge de quem corre; e o dragão ancestral escuta antes de obedecer. Lá no alto, os ventos erguem quem voa e as nuvens seguram quem cai.
-- **Ter companhia.** Ysolde, a Caçadora, luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
+- **Ter companhia.** Ysolde, a Caçadora, acompanha o seu passo, aproveita quando você deixa um inimigo tonto e luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
 Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
 
@@ -245,10 +249,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.41, de 30 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.42, de 30 de dezembro de 2026.**
 
 **30 de dezembro**
 
+- **2.2.42** · Combate de cinema, chefes com golpes próprios, cinco reinos vivos e áudio 3D: o herói ganhou ataques em disparada e saindo da esquiva, rastros simultâneos nas duas mãos em adagas, garras e punhos, escudo firme no flanco e elástico em primeira pessoa, faíscas nos choques de lâmina e câmera de finalização que desvia de paredes. **Lucas Wolf** agora corre rente ao chão nas quatro patas, uiva abrindo o peito e ataca muito mais veloz alternando as duas garras ao lado dos quatro postos da alcateia; o **Rei das Cinzas** arrasta a montante faiscando nas pedras, esmaga o chão na Prisão, abre a capa nos Espinhos e crava a espada no Julgamento Final; **Balton** ganhou braço de osso baixo em repouso, gestos exclusivos para cada poder e voo rasante na fase final; **Varkas** muda de postura conforme perde a armadura, os **cinco dragões ancestrais** carregam o bote com sopros elementais próprios e todas as criaturas vergam o corpo quando ficam expostas. Pelo mundo, ondas de vento dobram o capim que abre na sua passagem, passos e chuva fazem anéis na água, cada reino ganhou clima e fauna reativa, moradores e ferreiros trabalham vivos nas cidades e 38 novas famílias de som 3D trazem timbre por arma, abafamento por distância e eco de pedra em cavernas e salões.
 - **2.2.41** · Três montarias novas para domar e selar: o **lobo montês**, a **raposa-da-névoa** e o **pégaso**. Vença o líder da matilha sem matá-lo e estenda a mão para ganhar o lobo; deixe comida no chão na mata de Lúmora de madrugada e recue sem correr para conquistar a raposa-da-névoa, que agora tem corpo próprio ao lado das raposas comuns cor de ferrugem; ou chegue andando à margem do Lago Parado ou da Lagoa das Luzes antes do amanhecer, com erva na mochila, para o pégaso não abrir as asas. Nas fogueiras agora dá para dormir até a madrugada, e os estábulos vendem a sela certa de cada espécie para liberar a segunda habilidade.
 - **2.2.40** · VR mais firme para jogar de verdade: o chão não some mais na neblina, a criação de personagem cabe inteira e alinhada no ponteiro (com botão de sortear nome e sem abrir dois teclados), as mãos têm cinco poses articuladas com braçais de couro, e a luta ganhou aviso rubro de perigo nas bordas, barras discretas de vida e vigor, guia rápido de botões na mão livre e barra dos inimigos de perto.
 
@@ -314,13 +319,13 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Reforma grande de animações e combate de cinema nas quatro classes, nas 18 armas, nas três armas míticas, nos chefes da saga, nos caçadores, nos dragões e nas criaturas.
-- Cinco reinos respirando: vento dobrando o capim na passagem, clima próprio de cada região, animais silvestres nas matas, viajantes e carroças pelas estradas, rotina de dia, noite e chuva nas cidades e áudio 3D de combate e ambiente.
+- Jogar no celular, com controles completos de toque, telas adaptadas e modo leve para poupar bateria.
+- Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
 
-- Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
-- Jogar no celular, com toque.
+- Novas montarias terrestres e aladas pelos reinos, com seus ninhos e hábitos próprios.
+- Fendas do ar e masmorras nas ilhas acima das nuvens.
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -340,6 +345,7 @@ Achou um defeito ou teve uma ideia? O jogo tem um [servidor no Discord](https://
 - **Músicas:** Kevin MacLeod ([incompetech.com](https://incompetech.com)), "Black Vortex", "Crossing the Chasm", "Gathering Darkness" e "Myst on the Moor", [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Sons de cavalo:** congusbongus (OpenGameArt), "Horse gallop on different surfaces"; Lemasson A, Remeuf K, Trabalon M, Cuir F e Hausberger M, "Mares Prefer the Voices of Highly Fertile Stallions" (PLOS ONE, via Wikimedia Commons). Ambos em [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Demais sons e músicas de terceiros:** a maior parte vem do OpenGameArt, em CC0 ou domínio público.
+- **Animações:** Quaternius (Tomás Laulhé) e Kay Lousberg ([KayKit](https://github.com/KayKit-Game-Assets)), em [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 - **Ícones:** Lorc, Delapouite, Skoll, Carl Olsen, DarkZaitzev, Faithtoken, sbed, Willdabeast e Zeromancer, de [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - **Texturas:** [Poly Haven](https://polyhaven.com), CC0.
 - **Fontes:** The Oswald Project Authors e The Barlow Project Authors, SIL Open Font License 1.1.
