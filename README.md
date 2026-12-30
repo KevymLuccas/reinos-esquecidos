@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.44 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.45 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -234,7 +234,12 @@ Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <k
 
 Abra o endereço no navegador do celular ou do tablet (Android, iPhone ou iPad), tanto deitado quanto em pé: no primeiro toque aparecem os controles na tela, todas as dicas trocam os nomes de tecla pelos botões do toque e dá para andar, girar a câmera e bater ou beber poção com vários dedos ao mesmo tempo.
 
-<p align="center"><img src="midia/celular-em-pe.jpg" width="280" alt="Reinos Esquecidos rodando com o celular em pé na Vila de Auren, com o herói centralizado acima dos polegares"></p>
+<table>
+  <tr>
+    <td width="40%" align="center" valign="middle"><img src="midia/celular-em-pe.jpg" width="240" alt="Reinos Esquecidos rodando com o celular em pé na Vila de Auren, com o herói centralizado acima dos polegares"><br><sub>Jogo em pé, sem sobrepor barras nem polegares.</sub></td>
+    <td width="60%" align="center" valign="middle"><img src="midia/celular-hud-editor.jpg" width="480" alt="Editor visual completo do HUD aberto nas configurações do celular, com grade de alinhamento, peças selecionáveis e perfis rápidos"><br><sub>Em <b>Configurações → Toque na tela → Editar HUD</b>, você arrasta, amplia, esmaece ou oculta qualquer barra e botão.</sub></td>
+  </tr>
+</table>
 
 | No toque | Ação | No toque | Ação |
 |---|---|---|---|
@@ -245,7 +250,7 @@ Abra o endereço no navegador do celular ou do tablet (Android, iPhone ou iPad),
 | **Ataque** / **Pesado** | Ataque leve (em dragão, segure para soprar) e golpe pesado carregado ou finalização | **Montaria** | Toque chama ou monta/desmonta; segurar abre a escolha e a comida da montaria |
 | **Defender**, **Esquivar** e **Pular** | Guarda e aparada, esquiva (no voo, giro) e pulo (no voo, **Subir** e **Descer**; na água, **Braçada**) | Minimapa, brasão e topo | Toque no minimapa abre o **Mapa** (com arrasto e pinça); no topo ficam **Pausa**, **Mochila**, **Chat**, **Câmera** e **Tela cheia** |
 
-Na mochila, nas lojas e na forja, um toque no item já fixa a comparação completa com o que você está usando e botões largos para equipar, usar, forjar ou vender, com uma faixa rápida no topo para pular entre inventário, personagem, habilidades, missões, mapa, companheiros e co-op. Em **Configurações → Toque na tela** dá para ligar o **Modo canhoto**, regular tamanho, transparência e sensibilidade, inverter o eixo vertical e ativar a **Economia de bateria**. Se você ligar um controle Bluetooth no celular, os botões na tela saem da frente sozinhos e voltam quando você tocar num menu.
+Na mochila, nas lojas e na forja, um toque no item já fixa a comparação completa com o que você está usando e botões largos para equipar, usar, forjar ou vender, com uma faixa rápida no topo para pular entre inventário, personagem, habilidades, missões, mapa, companheiros e co-op. Em **Configurações → Toque na tela** dá para abrir o **Editar HUD** (no título ou na pausa) para mover, redimensionar com pinça, ajustar transparência ou ocultar qualquer um dos 34 botões e barras do jogo, salvando perfis separados para o celular **deitado** e **em pé** e contando com predefinições prontas (**Combate**, **4 dedos**, **Tela limpa** e **Padrão**), além de ligar o **Modo canhoto**, regular sensibilidade, inverter o eixo vertical e ativar a **Economia de bateria**. Se você ligar um controle Bluetooth no celular, os botões na tela saem da frente sozinhos e voltam quando você tocar num menu.
 
 ### Com óculos de VR (em teste)
 
@@ -270,10 +275,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.44, de 30 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.45, de 30 de dezembro de 2026.**
 
 **30 de dezembro**
 
+- **2.2.45** · **Editor completo do HUD no celular.** Em **Configurações → Toque na tela → Editar HUD** (no título ou na pausa), agora dá para personalizar toda a tela do jogo no Android, no iPhone e no iPad: arraste com o dedo ou ajuste nas setas finas qualquer um dos 34 blocos e botões (alavanca, ataque, golpe pesado, pulo, esquiva, defesa, interagir, mira, empurrão, golpe da arma, telecinese, habilidades míticas, atalhos 1 a 6, barras de vida e vigor, minimapa, barra de chefe, objetivo, grupo, montaria, avisos, dicas e atalhos do topo), mude o tamanho com pinça de dois dedos ou controle deslizante, regule a transparência e oculte o que não quiser ver (mantendo o botão de **Pausa** sempre protegido). Os perfis ficam salvos separadamente para o celular **deitado** e **em pé**, com botão de **Desfazer** e quatro predefinições prontas (**Padrão**, **Combate**, **4 dedos** e **Tela limpa**).
 - **2.2.44** · **No celular, deitado ou em pé.** O jogo inteiro agora roda direto no navegador do Android, do iPhone e do iPad sem precisar de teclado nem mouse: alavanca analógica fluida com trava de **Passo lento** (para domar cavalos, raposa-da-névoa e pégaso sem espantar) e corrida no anel externo, câmera livre com pinça de dois dedos até a 1ª pessoa, multi-toque simultâneo na barra de habilidades e poções, e camadas automáticas para combate nas quatro classes, armas míticas, Telecinese do Mago, natação, montarias e voo. Mochila, lojas e forja mostram a comparação do item ao primeiro toque, o mapa aceita arrasto e pinça, o co-op ganhou botão de **Colar** o código da sala, o som pausa sozinho ao minimizar o navegador, a tela permanece acesa durante a partida e o teto inteligente de resolução com modo **Economia de bateria** evita superaquecimento e queda de quadros em aparelhos de pouca memória.
 - **2.2.43** · **Lucas Wolf voltou a lutar de pé.** O humano, a meia-forma e o Alfa Primordial recuperaram os movimentos da 2.2.41. Quando fica exposto, ele volta à guarda sem apoiar as garras no chão. A alcateia mantém os movimentos da 2.2.42. Os avisos de ataque, o dano e as recompensas continuam iguais.
 - **2.2.42** · Combate de cinema, chefes com golpes próprios, cinco reinos vivos e áudio 3D: o herói ganhou ataques em disparada e saindo da esquiva, rastros simultâneos nas duas mãos em adagas, garras e punhos, escudo firme no flanco e elástico em primeira pessoa, faíscas nos choques de lâmina e câmera de finalização que desvia de paredes. A alcateia de **Lucas Wolf** ganhou movimentos próprios para cada posto. Os gestos do chefe voltaram ao estilo clássico na 2.2.43. Já o **Rei das Cinzas** arrasta a montante faiscando nas pedras, esmaga o chão na Prisão, abre a capa nos Espinhos e crava a espada no Julgamento Final; **Balton** ganhou braço de osso baixo em repouso, gestos exclusivos para cada poder e voo rasante na fase final; **Varkas** muda de postura conforme perde a armadura, os **cinco dragões ancestrais** carregam o bote com sopros elementais próprios e todas as criaturas vergam o corpo quando ficam expostas. Pelo mundo, ondas de vento dobram o capim que abre na sua passagem, passos e chuva fazem anéis na água, cada reino ganhou clima e fauna reativa, moradores e ferreiros trabalham vivos nas cidades e 38 novas famílias de som 3D trazem timbre por arma, abafamento por distância e eco de pedra em cavernas e salões.
@@ -348,43 +354,5 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 **Na fila da forja**
 
 - Novas montarias terrestres e aladas pelos reinos, com seus ninhos e hábitos próprios.
-- Fendas do ar e masmorras nas ilhas acima das nuvens.
-
-<p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
-
-## Quem acendeu o fogo
-
-Achou um defeito ou teve uma ideia? O jogo tem um [servidor no Discord](https://discord.gg/qTb8TNX7ue), com lugar para os dois.
-
-**Reinos Esquecidos é um projeto de Welson e Luccão**, criado para aprendizado: design de jogo, programação, arte 3D e jogo online. O desenvolvimento é nativo de IA, com inteligência artificial em todas as etapas, da ideia aos testes.
-
-**Forjado com** Three.js e WebGL, TypeScript, Vite, WebRTC com PeerJS, Web Audio, IndexedDB, IA generativa e GitHub Pages.
-
-<details>
-<summary><b>Créditos de terceiros</b></summary>
-
-<br>
-
-- **Músicas:** Kevin MacLeod ([incompetech.com](https://incompetech.com)), "Black Vortex", "Crossing the Chasm", "Gathering Darkness" e "Myst on the Moor", [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Sons de cavalo:** congusbongus (OpenGameArt), "Horse gallop on different surfaces"; Lemasson A, Remeuf K, Trabalon M, Cuir F e Hausberger M, "Mares Prefer the Voices of Highly Fertile Stallions" (PLOS ONE, via Wikimedia Commons). Ambos em [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Demais sons e músicas de terceiros:** a maior parte vem do OpenGameArt, em CC0 ou domínio público.
-- **Animações:** Quaternius (Tomás Laulhé) e Kay Lousberg ([KayKit](https://github.com/KayKit-Game-Assets)), em [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-- **Ícones:** Lorc, Delapouite, Skoll, Carl Olsen, DarkZaitzev, Faithtoken, sbed, Willdabeast e Zeromancer, de [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
-- **Texturas:** [Poly Haven](https://polyhaven.com), CC0.
-- **Fontes:** The Oswald Project Authors e The Barlow Project Authors, SIL Open Font License 1.1.
-
-Sons e músicas foram recortados e ajustados. A lista completa está no jogo: menu principal, botão **Créditos**.
-
-</details>
-
-<p><sub>Este repositório guarda o jogo publicado, pronto para rodar. O código-fonte não está aqui.</sub></p>
-
-<p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
-
-<p align="center">
-  <a href="https://kevymluccas.github.io/reinos-esquecidos/"><img src="midia/jogar.svg" width="460" alt="Jogar agora, direto no navegador"></a>
-</p>
-
-<p align="center"><a href="https://kevymluccas.github.io/reinos-esquecidos/">https://kevymluccas.github.io/reinos-esquecidos/</a></p>
 
 <p align="center"><i>Até a próxima noite.</i></p>
