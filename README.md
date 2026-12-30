@@ -17,9 +17,9 @@
   <img src="midia/dupla.svg" width="250" alt="Co-op online">
 </p>
 
-<p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro.</p>
+<p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.43 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.44 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -79,6 +79,10 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
   <tr>
     <td width="50%" align="center" valign="top"><img src="midia/duelo-garras.jpg" width="420" alt="O herói corta o ar com um rastro luminoso e arranca faísca e sangue de dois mortos-vivos na mata"><br><sub>Adagas, garras e punhos riscam o ar com as duas mãos, e cada choque de aço solta faísca e eco.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/mundo-vivo.jpg" width="420" alt="Praça do Poço em Auren com moradores andando, feirantes nas bancas e a fogueira acesa ao lado do poço"><br><sub>As cidades vivem a rotina: moradores carregam volumes, feirantes atendem e todos reagem à luta e à chuva.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/celular-deitado.jpg" width="420" alt="Reinos Esquecidos rodando no celular deitado na Vila de Auren ao entardecer, com alavanca analógica à esquerda e roda de combate à direita"><br><sub>No celular, a alavanca sente a força do dedo, o passo lento não espanta a caça e a roda de golpe muda com a arma e a sela.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/celular-mochila.jpg" width="420" alt="Inventário adaptado para toque no celular, com barra superior de abas rápidas e comparação da arma ao lado"><br><sub>Mochila, forja e mapa feitos para o dedo: toque num item para comparar na hora ou faça pinça para ver o nome das ruas.</sub></td>
   </tr>
 </table>
 
@@ -163,26 +167,26 @@ Morrer custa um quarto das moedas e devolve você ao último descanso. É para d
 
 ## Não vá sozinho
 
-Cabem até quatro jogadores numa sala. Cada um traz o próprio personagem e fica com o próprio saque.
+Cabem até quatro jogadores numa sala, misturando computador, celular, controle e VR. Cada um traz o próprio personagem e fica com o próprio saque.
 
 1. Todos abrem o jogo e entram com seu personagem.
-2. Quem vai receber aperta <kbd>O</kbd>, clica em **Criar sala** e depois em **Copiar código**.
+2. Quem vai receber aperta <kbd>O</kbd> (ou abre **Co-op** pela mochila ou pela pausa), escolhe **Criar sala** e toca em **Copiar código**.
 3. Mande o código de 5 caracteres aos amigos.
-4. Quem chega aperta <kbd>O</kbd>, digita o código e clica em **Entrar**.
+4. Quem chega abre **Co-op**, toca em **Colar** (ou digita o código) e entra.
 
-O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a conversa azedar, há duelo: <kbd>E</kbd> perto do outro para desafiar. Ninguém perde equipamento nem moeda; só a poção bebida não volta.
+O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a conversa azedar, há duelo: <kbd>E</kbd> (ou **Interagir**) perto do outro para desafiar. Ninguém perde equipamento nem moeda; só a poção bebida não volta.
 
-> **Não conectou?** Todos precisam estar na mesma versão: recarreguem a página com <kbd>Ctrl</kbd> + <kbd>F5</kbd>. Algumas redes de empresa ou de celular podem bloquear a conexão.
+> **Não conectou?** Todos precisam estar na mesma versão: recarreguem a página. Algumas redes de empresa ou de celular podem bloquear a conexão direta entre navegadores.
 
 ## Leve o herói com você
 
-Com uma conta, você para num computador e continua em outro, com o mesmo herói. Não pedimos e-mail.
+Com uma conta, você para num computador ou celular e continua em outro, com o mesmo herói. Não pedimos e-mail.
 
 1. Na tela do título, abra **Conta** e escolha **Criar conta**.
 2. Invente um apelido, de 3 a 16 caracteres, e uma senha, de 10 ou mais.
-3. Guarde o código de recuperação que aparece na tela. Só ele abre a conta se você esquecer a senha.
-4. Marque os heróis deste navegador que vão para ela e clique em **Guardar na conta**.
-5. No outro computador, abra **Conta** e escolha **Entrar**.
+3. Guarde o código de recuperação que aparece na tela (dá para copiar com um toque ou baixar). Só ele abre a conta se você esquecer a senha.
+4. Marque os heróis deste navegador que vão para ela e escolha **Guardar na conta**.
+5. No outro computador ou celular, abra **Conta** e escolha **Entrar**.
 
 Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senha, sair de todos os aparelhos, baixar os heróis e apagar a conta. Jogar sem conta continua igual.
 
@@ -226,6 +230,23 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 
 Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <kbd>RT</kbd> são a segunda e a terceira habilidade dela, e o golpe de perto fica só no teclado. Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
+### No celular
+
+Abra o endereço no navegador do celular ou do tablet (Android, iPhone ou iPad), tanto deitado quanto em pé: no primeiro toque aparecem os controles na tela, todas as dicas trocam os nomes de tecla pelos botões do toque e dá para andar, girar a câmera e bater ou beber poção com vários dedos ao mesmo tempo.
+
+<p align="center"><img src="midia/celular-em-pe.jpg" width="280" alt="Reinos Esquecidos rodando com o celular em pé na Vila de Auren, com o herói centralizado acima dos polegares"></p>
+
+| No toque | Ação | No toque | Ação |
+|---|---|---|---|
+| Alavanca à esquerda | Andar (inclinar pouco vai devagar; encostar na borda corre) | **Interagir** | Conversar, pegar, coletar, domar nos puxões e reerguer aliado (acende perto) |
+| **Passo lento** / **Correr** | Liga ou desliga o passo silencioso (doma de cavalos, raposa e pégaso) ou a corrida | **Habilidades 1 a 4** e **Poções** | Toque direto nos quadrados da barra inferior (na sela, 1 e 2 são da montaria) |
+| Arrastar a área livre | Câmera e mira (desacelera de leve ao cruzar um inimigo) | **Golpe da arma**, **Empurrão** e **Mira** | Botões acima da roda de combate (com arma mítica, somam a 2ª e a 3ª habilidade) |
+| Pinça com dois dedos | Aproximar e afastar a câmera (fechar/abrir até o fim entra e sai da 1ª pessoa) | **Telecinese** (Mago, nv. 12+) | Botão próprio; segurando o alvo, **Ataque** arremessa, **Pesado** crava e **Esquivar** solta |
+| **Ataque** / **Pesado** | Ataque leve (em dragão, segure para soprar) e golpe pesado carregado ou finalização | **Montaria** | Toque chama ou monta/desmonta; segurar abre a escolha e a comida da montaria |
+| **Defender**, **Esquivar** e **Pular** | Guarda e aparada, esquiva (no voo, giro) e pulo (no voo, **Subir** e **Descer**; na água, **Braçada**) | Minimapa, brasão e topo | Toque no minimapa abre o **Mapa** (com arrasto e pinça); no topo ficam **Pausa**, **Mochila**, **Chat**, **Câmera** e **Tela cheia** |
+
+Na mochila, nas lojas e na forja, um toque no item já fixa a comparação completa com o que você está usando e botões largos para equipar, usar, forjar ou vender, com uma faixa rápida no topo para pular entre inventário, personagem, habilidades, missões, mapa, companheiros e co-op. Em **Configurações → Toque na tela** dá para ligar o **Modo canhoto**, regular tamanho, transparência e sensibilidade, inverter o eixo vertical e ativar a **Economia de bateria**. Se você ligar um controle Bluetooth no celular, os botões na tela saem da frente sozinhos e voltam quando você tocar num menu.
+
 ### Com óculos de VR (em teste)
 
 Abra o endereço do jogo no navegador do próprio óculos, ou no Chrome do computador com o óculos ligado nele, e escolha **Entrar em VR**, no título ou na pausa. O botão só aparece quando o navegador avisa que há um óculos pronto. Você olha com a cabeça, e um passo na sua sala vale um passo no jogo.
@@ -243,16 +264,17 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## Antes de partir
 
-- **Nada para instalar, e dá para jogar sem cadastro.** Abra o endereço num computador, com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados. Com óculos de VR, use o navegador dele. O navegador precisa de WebGL 2.
-- **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre. Se preferir, fixe em Baixo, Médio ou Alto.
-- **O progresso fica no seu navegador e, se você quiser, na sua conta.** O jogo salva sozinho nos momentos importantes, há três espaços manuais e uma lista de heróis guardados, de onde se recupera uma versão que seria apagada. Sem conta, limpar os dados do site apaga tudo, janela anônima não guarda nada e outro computador começa do zero.
+- **Nada para instalar, e dá para jogar sem cadastro.** Abra o endereço num computador (com teclado e mouse ou com controle, de preferência no Chrome ou no Edge atualizados) ou no navegador do celular e do tablet (Android, iPhone e iPad, deitado ou em pé). Com óculos de VR, use o navegador dele. O navegador precisa de WebGL 2.
+- **O gráfico se ajusta.** No Automático, o jogo mede o desempenho e alivia o peso quando a máquina sofre; no celular, ele também segura a densidade de pixels das telas Retina e AMOLED para não esquentar o aparelho à toa, além do modo **Economia de bateria** nas configurações. Se preferir, fixe em Baixo, Médio ou Alto.
+- **O progresso fica no seu navegador e, se você quiser, na sua conta.** O jogo salva sozinho nos momentos importantes, há três espaços manuais e uma lista de heróis guardados, de onde se recupera uma versão que seria apagada. Sem conta, limpar os dados do site apaga tudo, janela anônima não guarda nada e outro aparelho começa do zero.
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.43, de 30 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.44, de 30 de dezembro de 2026.**
 
 **30 de dezembro**
 
+- **2.2.44** · **No celular, deitado ou em pé.** O jogo inteiro agora roda direto no navegador do Android, do iPhone e do iPad sem precisar de teclado nem mouse: alavanca analógica fluida com trava de **Passo lento** (para domar cavalos, raposa-da-névoa e pégaso sem espantar) e corrida no anel externo, câmera livre com pinça de dois dedos até a 1ª pessoa, multi-toque simultâneo na barra de habilidades e poções, e camadas automáticas para combate nas quatro classes, armas míticas, Telecinese do Mago, natação, montarias e voo. Mochila, lojas e forja mostram a comparação do item ao primeiro toque, o mapa aceita arrasto e pinça, o co-op ganhou botão de **Colar** o código da sala, o som pausa sozinho ao minimizar o navegador, a tela permanece acesa durante a partida e o teto inteligente de resolução com modo **Economia de bateria** evita superaquecimento e queda de quadros em aparelhos de pouca memória.
 - **2.2.43** · **Lucas Wolf voltou a lutar de pé.** O humano, a meia-forma e o Alfa Primordial recuperaram os movimentos da 2.2.41. Quando fica exposto, ele volta à guarda sem apoiar as garras no chão. A alcateia mantém os movimentos da 2.2.42. Os avisos de ataque, o dano e as recompensas continuam iguais.
 - **2.2.42** · Combate de cinema, chefes com golpes próprios, cinco reinos vivos e áudio 3D: o herói ganhou ataques em disparada e saindo da esquiva, rastros simultâneos nas duas mãos em adagas, garras e punhos, escudo firme no flanco e elástico em primeira pessoa, faíscas nos choques de lâmina e câmera de finalização que desvia de paredes. A alcateia de **Lucas Wolf** ganhou movimentos próprios para cada posto. Os gestos do chefe voltaram ao estilo clássico na 2.2.43. Já o **Rei das Cinzas** arrasta a montante faiscando nas pedras, esmaga o chão na Prisão, abre a capa nos Espinhos e crava a espada no Julgamento Final; **Balton** ganhou braço de osso baixo em repouso, gestos exclusivos para cada poder e voo rasante na fase final; **Varkas** muda de postura conforme perde a armadura, os **cinco dragões ancestrais** carregam o bote com sopros elementais próprios e todas as criaturas vergam o corpo quando ficam expostas. Pelo mundo, ondas de vento dobram o capim que abre na sua passagem, passos e chuva fazem anéis na água, cada reino ganhou clima e fauna reativa, moradores e ferreiros trabalham vivos nas cidades e 38 novas famílias de som 3D trazem timbre por arma, abafamento por distância e eco de pedra em cavernas e salões.
 - **2.2.41** · Três montarias novas para domar e selar: o **lobo montês**, a **raposa-da-névoa** e o **pégaso**. Vença o líder da matilha sem matá-lo e estenda a mão para ganhar o lobo; deixe comida no chão na mata de Lúmora de madrugada e recue sem correr para conquistar a raposa-da-névoa, que agora tem corpo próprio ao lado das raposas comuns cor de ferrugem; ou chegue andando à margem do Lago Parado ou da Lagoa das Luzes antes do amanhecer, com erva na mochila, para o pégaso não abrir as asas. Nas fogueiras agora dá para dormir até a madrugada, e os estábulos vendem a sela certa de cada espécie para liberar a segunda habilidade.
@@ -320,12 +342,10 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Jogar no celular, com controles completos de toque, telas adaptadas e modo leve para poupar bateria.
+- Revisar a posição dos braços, o contato dos golpes, a agilidade dos chefes e a saída dos sopros dos dragões.
 - Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
-
-- Revisar a posição dos braços, o contato dos golpes, a agilidade dos chefes e a saída dos sopros dos dragões.
 
 - Novas montarias terrestres e aladas pelos reinos, com seus ninhos e hábitos próprios.
 - Fendas do ar e masmorras nas ilhas acima das nuvens.
