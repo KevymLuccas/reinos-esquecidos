@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.54 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.55 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -152,6 +152,7 @@ Herói antigo continua exatamente como era.
 - **Uma aldeia que não está em mapa nenhum.** Fica na mata de Lúmora. Tem pão quente, criança na rua e um conselho só: saia antes do escuro.
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
 - **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
+- **Claustro dos Ventos.** Atrás do altar do Templo da Aurora, uma Fenda do Ar leva a uma masmorra suspensa: patamares, guardas, armadilhas, um ninho escondido e **O Último Vigia**. Lá em cima há também a **Prova dos Cinco Ventos**, um circuito de voo entre anéis, e um cofre com uma página da história em cada uma das sete ilhas.
 - **Cinco dragões ancestrais** que dormem pelo mundo e trocam de covil. Boato de taverna, marca no chão e o faro da sua montaria levam até eles. Nenhum se compra nem se ganha à força.
 - **Campos vivos fora dos muros.** O vento varre as encostas em ondas, o capim alto e as moitas abrem na sua passagem, a chuva e os passos desenham anéis na água rasa e cada região respira do seu jeito: esporos luminosos sobem das raízes em Lúmora, o frio mostra o sopro em Vargard, véus de areia correm em Zharak e aves e coelhos do campo disparam ao som de golpes. Pelas matas também pastam manadas de cavalos com seus potros, raposas cor de ferrugem, a raposa-da-névoa e o pégaso selvagem da madrugada.
 - **Um castelo queimado** no alto de uma montanha negra, no norte de Vargard. Dá para ver de longe, e um caminho só dá a volta na montanha até o portão.
@@ -159,6 +160,13 @@ Herói antigo continua exatamente como era.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. Os moradores carregam cestos, caixas e baldes pelo caminho, os ferreiros batem e temperam o ferro em brasa com vapor, viajantes aquecem as mãos nas fogueiras de estrada e, de noite ou na chuva, cada banca fecha.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
 - **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que lidera a alcateia e luta de pé nas três formas, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que arrasta a montante faiscando nas lajes do castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/claustro.jpg" width="420" alt="Plataformas de pedra suspensas sobre as nuvens, com colunas e estandartes, e o nome Claustro dos Ventos na tela"><br><sub>Claustro dos Ventos: a guarda subiu atrás da porta.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/claustro-luta.jpg" width="420" alt="Guerreiro cercado por sombras num pátio de pedra suspenso no céu"><br><sub>E alguém ainda está de vigia.</sub></td>
+  </tr>
+</table>
 
 <p align="center"><img src="midia/atlas.jpg" width="720" alt="Atlas em pergaminho com os cinco reinos, estradas, cidades e a lista de missões ao lado"><br><sub>O atlas, com os cinco reinos, os filtros e a missão que você escolheu seguir.</sub></p>
 
@@ -192,6 +200,7 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 ## O que se aprende para durar
 
 - **Lutar.** Ataque leve (inclusive em disparada e logo ao sair da esquiva), golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com golpe e timbre próprios, além de três armas míticas com três habilidades cada, guardadas por quem você tem de vencer. Adagas, garras e punhos riscam o ar com as duas mãos ao mesmo tempo, o escudo fecha firme no flanco e responde com coice elástico em primeira pessoa, bloqueios e aparadas soltam faísca e tinido metálico que destacam o choque do aço, e cavernas e salões devolvem o eco da briga. Quando um chefe ou inimigo verga o corpo exausto, é a brecha para finalizar.
+- **Usar o poder da classe.** A partir do nível 12, a mesma tecla faz o que só a sua classe faz. O Guerreiro lança o **Grilhão de Ferro**, que puxa até quatro inimigos e os derruba. O Arqueiro salta para trás e solta a **Flecha-Âncora**, que prende e estoura. O Assassino dá o **Passo Fantasma**, atravessa o bando e deixa um corte que abre depois. O Mago continua com a Telecinese. Chefes apanham, mas não são arrastados.
 - **Defender.** Guarda levantada segura cerca de 90% do golpe. Cada pancada custa vigor, conforme o peso dela, e a guarda só cai quando o vigor acaba. Aparar no tempo certo não deixa passar nada e ainda devolve vigor. Golpe marcado com **"Rompe a guarda"** não se segura: esquive.
 - **Cuidar do fôlego.** Vigor e energia são barras separadas. Correr, defender e esquivar gastam vigor; habilidade gasta energia; andar não gasta nada. Os pontos de habilidade também evoluem vigor, energia, a recuperação dos dois, o custo das habilidades e a guarda, em cinco níveis cada. Os pontos são raros: um a cada dois níveis até o 50 (depois, a cada cinco), além dos que vêm de inimigos à sua altura, chefes novos e missões.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
@@ -204,6 +213,13 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 - **Ter companhia.** Ysolde, a Caçadora, acompanha o seu passo, aproveita quando você deixa um inimigo tonto e luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
 Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/poder-guerreiro.jpg" width="420" alt="Guerreiro puxando três mortos-vivos com correntes de ferro"><br><sub>Grilhão de Ferro.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/poder-assassino.jpg" width="420" alt="Cortes em cruz sobre dois inimigos depois do avanço do Assassino"><br><sub>Passo Fantasma: o corte chega depois.</sub></td>
+  </tr>
+</table>
 
 <p align="center"><img src="midia/evolucao.jpg" width="640" alt="Janela de Habilidades com os talentos da classe e a evolução de fôlego, energia e guarda"></p>
 
@@ -254,7 +270,7 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | <kbd>B</kbd> | Golpe de perto (empurra quem colou) | <kbd>Esc</kbd> | Pausa (solta o mouse) |
 | <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>7</kbd> | Primeira ou terceira pessoa |
 | <kbd>0</kbd> | Trocar a missão que a bússola segue | Segurar <kbd>Espaço</kbd> | Pular uma cena |
-| <kbd>G</kbd> | Telecinese (Mago, a partir do nível 12) | <kbd>Caps Lock</kbd> | Andar devagar (segure) |
+| <kbd>G</kbd> | Poder da classe (a partir do nível 12) | <kbd>Caps Lock</kbd> | Andar devagar (segure) |
 
 ### Com controle
 
@@ -271,7 +287,7 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>LB</kbd> / <kbd>L1</kbd> | Defender (no tempo certo, apara) | <kbd>View</kbd> / <kbd>Share</kbd> | Inventário (<kbd>LB</kbd> e <kbd>RB</kbd> trocam de painel) |
 | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>RT</kbd> / <kbd>R2</kbd> | Golpe de perto (empurra quem colou) | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>View</kbd> / <kbd>Share</kbd> | Mapa |
 | <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico direito | Primeira ou terceira pessoa |
-| <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Telecinese (Mago, a partir do nível 12) | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico esquerdo | Andar devagar (liga ou desliga) |
+| <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Poder da classe (a partir do nível 12) | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico esquerdo | Andar devagar (liga ou desliga) |
 
 <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>Menu</kbd> / <kbd>Options</kbd> troca a missão que a bússola segue, e segurar <kbd>A</kbd> pula uma cena. Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <kbd>RT</kbd> são a segunda e a terceira habilidade dela, e o golpe de perto fica só no teclado. Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
@@ -306,7 +322,7 @@ No título ou na pausa, toque em **Tela cheia e modo de jogo**. O jogo passa a s
 | Alavanca à esquerda | Andar (inclinar pouco vai devagar; encostar na borda corre) | **Interagir** | Conversar, pegar, coletar, domar nos puxões e reerguer aliado (acende perto) |
 | **Passo lento** / **Correr** | Liga ou desliga o passo silencioso (doma de cavalos, raposa e pégaso) ou a corrida | **Habilidades 1 a 4** e **Poções** | Toque direto nos quadrados da barra inferior (na sela, 1 e 2 são da montaria) |
 | Arrastar a área livre | Câmera e mira (desacelera de leve ao cruzar um inimigo) | **Golpe da arma**, **Empurrão** e **Mira** | Botões acima da roda de combate (com arma mítica, somam a 2ª e a 3ª habilidade) |
-| Pinça com dois dedos | Aproximar e afastar a câmera (fechar/abrir até o fim entra e sai da 1ª pessoa) | **Telecinese** (Mago, nv. 12+) | Botão próprio; segurando o alvo, **Ataque** arremessa, **Pesado** crava e **Esquivar** solta |
+| Pinça com dois dedos | Aproximar e afastar a câmera (fechar/abrir até o fim entra e sai da 1ª pessoa) | **Poder da classe** (nv. 12+) | Botão próprio. Na Telecinese do Mago, segurando o alvo, **Ataque** arremessa, **Pesado** crava e **Esquivar** solta |
 | **Ataque** / **Pesado** | Ataque leve (em dragão, segure para soprar) e golpe pesado carregado ou finalização | **Montaria** | Toque chama ou monta/desmonta; segurar abre a escolha e a comida da montaria |
 | **Defender**, **Esquivar** e **Pular** | Guarda e aparada, esquiva (no voo, giro) e pulo (no voo, **Subir** e **Descer**; na água, **Braçada**) | Minimapa, brasão e topo | Toque no minimapa abre o **Mapa** (com arrasto e pinça); no topo ficam **Pausa**, **Mochila**, **Chat**, **Câmera** e **Tela cheia** |
 
@@ -335,10 +351,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.54, de 31 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.55, de 31 de dezembro de 2026.**
 
 **31 de dezembro**
 
+- **2.2.55** · **Poderes de classe e uma masmorra no céu.** Guerreiro, Arqueiro e Assassino ganharam o seu poder de nível 12, na mesma tecla da Telecinese. Nas Ilhas Acima das Nuvens abriu o **Claustro dos Ventos**, com chefe próprio, além da Prova dos Cinco Ventos e de um cofre em cada ilha. Na tela: o nome da região ficou menor no celular e espera a conversa acabar, avisos longos aparecem um de cada vez, a mochila e a loja dizem por que um item não serve, e atributos usam vírgula. No co-op, todos precisam estar na mesma versão.
 - **2.2.54** · **Dois povos novos.** Agora dá para criar um **Sáurio de Zharak** ou um **Rajar de Eldoria**, o povo felino, com opções próprias de focinho, cauda, crista ou juba. Espada e machado de uma mão descansam apontados para o chão. A Aparição ganhou um véu novo e o Draugr, o Soterrado, o Besteiro e o Escudeiro ganharam peças com volume. Em telas baixas, o mapa e a pausa não cortam mais as linhas. No co-op, todos precisam estar na mesma versão.
 - **2.2.53** · **A jornada inteira.** Menu novo, com **Selecionar personagem** e **Cooperativo**. Criação de personagem em dez passos, com quatro povos e sete origens. A história foi de 3 para **8 atos** e o nível vai até **150**. Herói novo ganha prólogo e tutorial, os marcos da campanha têm cenas e as conversas têm voz e legenda. Chegaram a **bússola**, os alfinetes e o mapa em atlas. O passo agora soa no instante em que o pé toca o chão, e cada arma e cada coisa atingida tem o seu som. Quem já jogava mantém herói, itens e progresso. No co-op, todos precisam estar na mesma versão.
 - **2.2.52** · **Para quem está chegando.** O herói novo agora acorda de frente para Mirela, na porta da hospedaria. As crianças das cidades deixaram de parecer velhos em miniatura e Vó Luzia, de Mansidão, agora é uma senhora. A Torre do Sineiro e dois bandos de Karvorn voltaram a ser alcançáveis a pé, e o Cão da Cova vencido não enfia mais a cabeça no chão.
@@ -422,7 +439,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 - Cenas também nos Atos IV a VIII.
 - Fechar os dedos na empunhadura, acertar o braço que entra no peito depois da investida com a montante.
-- Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
+- Combate e desafios próprios nas outras ilhas do céu.
 
 **Na fila da forja**
 
