@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.46 · atualizada em 30 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.47 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -83,6 +83,10 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
   <tr>
     <td width="50%" align="center" valign="top"><img src="midia/celular-deitado.jpg" width="420" alt="Reinos Esquecidos rodando no celular deitado na Vila de Auren ao entardecer, com alavanca analógica à esquerda e roda de combate à direita"><br><sub>No celular, a alavanca sente a força do dedo, o passo lento não espanta a caça e a roda de golpe muda com a arma e a sela.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/celular-mochila.jpg" width="420" alt="Inventário adaptado para toque no celular, com barra superior de abas rápidas e comparação da arma ao lado"><br><sub>Mochila, forja e mapa feitos para o dedo: toque num item para comparar na hora ou faça pinça para ver o nome das ruas.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/sopro.jpg" width="420" alt="O herói voa montado no dragão ancestral Aetherion, que sopra um jato de luz saindo da boca sobre a cidade coberta de neve"><br><sub>O sopro nasce dentro da boca, no chão e em pleno voo.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/defesa.jpg" width="420" alt="Aviso vermelho Rompe a Guarda sobre um Esquecido na praça, com as barras de vida, vigor e energia no canto da tela"><br><sub>Quando aparece "Rompe a guarda", não adianta segurar o escudo: saia da frente.</sub></td>
   </tr>
 </table>
 
@@ -152,6 +156,8 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 ## O que se aprende para durar
 
 - **Lutar.** Ataque leve (inclusive em disparada e logo ao sair da esquiva), golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com golpe e timbre próprios, além de três armas míticas com três habilidades cada, guardadas por quem você tem de vencer. Adagas, garras e punhos riscam o ar com as duas mãos ao mesmo tempo, o escudo fecha firme no flanco e responde com coice elástico em primeira pessoa, bloqueios e aparadas soltam faísca e tinido metálico que destacam o choque do aço, e cavernas e salões devolvem o eco da briga. Quando um chefe ou inimigo verga o corpo exausto, é a brecha para finalizar.
+- **Defender.** Guarda levantada segura cerca de 90% do golpe. Cada pancada custa vigor, conforme o peso dela, e a guarda só cai quando o vigor acaba. Aparar no tempo certo não deixa passar nada e ainda devolve vigor. Golpe marcado com **"Rompe a guarda"** não se segura: esquive.
+- **Cuidar do fôlego.** Vigor e energia são barras separadas. Correr, defender e esquivar gastam vigor; habilidade gasta energia; andar não gasta nada. Os pontos de habilidade também evoluem vigor, energia, a recuperação dos dois, o custo das habilidades e a guarda, em cinco níveis cada.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões carregam o peso nas patas e no peito antes do bote ou do sopro. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
@@ -162,6 +168,8 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 - **Ter companhia.** Ysolde, a Caçadora, acompanha o seu passo, aproveita quando você deixa um inimigo tonto e luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
 
 Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
+
+<p align="center"><img src="midia/evolucao.jpg" width="640" alt="Janela de Habilidades com os talentos da classe e a evolução de fôlego, energia e guarda"></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -290,7 +298,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.46, de 30 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.47, de 31 de dezembro de 2026.**
+
+**31 de dezembro**
+
+- **2.2.47** · **Defesa, fôlego e sopro.** Defender passou a segurar cerca de 90% do golpe, e a guarda só quebra quando o vigor acaba. **Vigor** e **energia** viraram barras separadas: correr não come mais a energia das habilidades e a corrida dura bem mais. Há seis evoluções novas, de cinco níveis, e o aviso **"Rompe a guarda"** nos golpes que o escudo não segura. Sombras, Aparições, Sibilo, Nezhar e o espectro do Balton não somem mais sem parar: são no máximo dois saltos seguidos, com aviso antes e um bom descanso depois. E o **sopro dos dragões** agora sai de dentro da boca, montado ou inimigo, no chão e em voo.
 
 **30 de dezembro**
 
@@ -364,7 +376,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Revisar a posição dos braços, o contato dos golpes, a agilidade dos chefes e a saída dos sopros dos dragões.
+- Revisar a posição dos braços, o contato dos golpes e a agilidade dos chefes.
 - Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
