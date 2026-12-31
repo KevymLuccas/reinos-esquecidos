@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.53 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.54 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -119,7 +119,7 @@ A classe define sua arma, suas quatro habilidades e seus talentos. Não dá para
 
 Depois vem o resto de quem você é, numa criação em dez passos com o herói girando na sua frente:
 
-- **Quatro povos**, qualquer um em qualquer classe: **Humano**, **Elfo de Lúmora**, **Anão de Karvorn** e **Orc de Vargard**. O que se ganha de um lado se perde do outro.
+- **Seis povos**, qualquer um em qualquer classe: **Humano**, **Elfo de Lúmora**, **Anão de Karvorn**, **Orc de Vargard**, **Sáurio de Zharak** (focinho, escamas, crista e cauda) e **Rajar de Eldoria** (o povo felino). O que se ganha de um lado se perde do outro.
 - **Corpo e rosto de verdade**: altura, porte, peso, músculos, ombros, quadril, pernas, traços do rosto, olhos e pele.
 - **Cabelo, barba, bigode, cicatrizes, sardas, tatuagens, pintura, traje e voz.**
 - **Sete origens**: Filho das Fronteiras, Herdeiro de uma Casa Caída, Errante sem Passado e as origens de Karvorn, Lúmora, Zharak e Vargard. A origem muda atributos, moedas e o que alguns moradores dizem a você.
@@ -127,6 +127,13 @@ Depois vem o resto de quem você é, numa criação em dez passos com o herói g
 Herói antigo continua exatamente como era.
 
 <p align="center"><img src="midia/criacao.jpg" width="720" alt="Criação de personagem no passo de espécie, com um guerreiro humano girando ao lado"><br><sub>Primeiro passo: de que povo você veio.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/povo-sauro.jpg" width="420" alt="Criação de personagem com um Sáurio de Zharak de focinho comprido e crista vermelha"><br><sub>Sáurio de Zharak: couro grosso e paciência de quem espera na areia.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/povo-rajar.jpg" width="420" alt="Tela de seleção com um Rajar de Eldoria, felino de armadura na praça"><br><sub>Rajar de Eldoria: salta antes de pensar.</sub></td>
+  </tr>
+</table>
 
 ## Até onde vão as estradas
 
@@ -328,10 +335,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.53, de 31 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.54, de 31 de dezembro de 2026.**
 
 **31 de dezembro**
 
+- **2.2.54** · **Dois povos novos.** Agora dá para criar um **Sáurio de Zharak** ou um **Rajar de Eldoria**, o povo felino, com opções próprias de focinho, cauda, crista ou juba. Espada e machado de uma mão descansam apontados para o chão. A Aparição ganhou um véu novo e o Draugr, o Soterrado, o Besteiro e o Escudeiro ganharam peças com volume. Em telas baixas, o mapa e a pausa não cortam mais as linhas. No co-op, todos precisam estar na mesma versão.
 - **2.2.53** · **A jornada inteira.** Menu novo, com **Selecionar personagem** e **Cooperativo**. Criação de personagem em dez passos, com quatro povos e sete origens. A história foi de 3 para **8 atos** e o nível vai até **150**. Herói novo ganha prólogo e tutorial, os marcos da campanha têm cenas e as conversas têm voz e legenda. Chegaram a **bússola**, os alfinetes e o mapa em atlas. O passo agora soa no instante em que o pé toca o chão, e cada arma e cada coisa atingida tem o seu som. Quem já jogava mantém herói, itens e progresso. No co-op, todos precisam estar na mesma versão.
 - **2.2.52** · **Para quem está chegando.** O herói novo agora acorda de frente para Mirela, na porta da hospedaria. As crianças das cidades deixaram de parecer velhos em miniatura e Vó Luzia, de Mansidão, agora é uma senhora. A Torre do Sineiro e dois bandos de Karvorn voltaram a ser alcançáveis a pé, e o Cão da Cova vencido não enfia mais a cabeça no chão.
 - **2.2.51** · **Chefes mais ágeis.** O Rei das Cinzas luta mais depressa nas três fases, sem pausas mortas, e o Passo do Abismo agora tem limite. Balton emenda os golpes e descansa pouco, o passo na sombra ficou raro e avisado, e os servos estão mais perigosos, principalmente o Cavaleiro. **Lucas Wolf** transformado ficou bem maior: dispara nas quatro patas, freia, se ergue e só então ataca, com uivos e falas novas com legenda.
@@ -412,8 +420,6 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Dois povos novos para criar: o sáurio de Zharak e o rajar de Eldoria, um povo felino.
-- Armas de uma mão descansando apontadas para baixo e o véu da Aparição refeito.
 - Cenas também nos Atos IV a VIII.
 - Fechar os dedos na empunhadura, acertar o braço que entra no peito depois da investida com a montante.
 - Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
