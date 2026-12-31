@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.50 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.51 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -61,7 +61,7 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/ancestral.jpg" width="420" alt="O herói na sela do dragão ancestral prateado Aetherion diante dos cristais do covil"><br><sub>Cinco dragões ancestrais trocam de covil. Só voa neles quem passa na prova.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="midia/lucas-wolf.jpg" width="420" alt="Lucas Wolf na forma do Alfa Primordial em Mansidão, na mata de Lúmora"><br><sub>Lucas Wolf em Mansidão. Na forma de Alfa Primordial, ele volta a lutar de pé.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/lucas-wolf.jpg" width="420" alt="Três tamanhos de Lucas Wolf transformado, de pé em Mansidão, ao lado de um herói"><br><sub>Lucas Wolf transformado, ao lado de um herói: ficou bem maior. Dispara nas quatro patas e se ergue para atacar.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/rei-das-cinzas.jpg" width="420" alt="O Rei das Cinzas erguendo a montante rubra no pátio de pedra do Castelo das Cinzas"><br><sub>No alto da montanha negra, o Rei das Cinzas arrasta a montante faiscando nas pedras.</sub></td>
   </tr>
   <tr>
@@ -304,10 +304,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.50, de 31 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.51, de 31 de dezembro de 2026.**
 
 **31 de dezembro**
 
+- **2.2.51** · **Chefes mais ágeis.** O Rei das Cinzas luta mais depressa nas três fases, sem pausas mortas, e o Passo do Abismo agora tem limite. Balton emenda os golpes e descansa pouco, o passo na sombra ficou raro e avisado, e os servos estão mais perigosos, principalmente o Cavaleiro. **Lucas Wolf** transformado ficou bem maior: dispara nas quatro patas, freia, se ergue e só então ataca, com uivos e falas novas com legenda.
 - **2.2.50** · **Cada ponto conta.** Pontos de habilidade ficaram raros (um a cada dois níveis até o 50 e, depois, a cada cinco; o resto vem de inimigos à sua altura, chefes novos e missões) e cada um vale bem mais: o quinto grau dá maestria, com recarga 25% menor. O nível máximo subiu para 150, embora o mundo ainda vá até por volta do 42. Inimigo muito fraco rende pouca experiência, e bicho comum de nível baixo não solta mais relíquia. Quem já jogava não perde nível, pontos nem itens. Lobos, aranhas e escorpiões recuam quando um do bando cai, o dragão Azkhar avisa antes de mergulhar e o pé não escorrega mais na freada.
 - **2.2.49** · **Combate e pulo.** O golpe de perto agora só acerta quando a arma chega de verdade no inimigo. Cada arma pesa de um jeito: montante e machado seguram mais o impacto e soam mais graves; adagas são rápidas e secas. Golpe que rompe a guarda agora rompe mesmo, com aviso e som. E o pulo foi refeito: o herói toma impulso, recolhe as pernas no alto, amortece a queda e não perde o embalo quando salta correndo.
 - **2.2.48** · **Braços e empunhadura.** Os braços de heróis, moradores e inimigos agora respeitam os limites do corpo: os pulsos pararam de torcer e os cotovelos dobram de um jeito bem mais natural. Nas armas grandes, como a montante, o machado e a lança, a segunda mão fica no cabo, e o arco não escapa mais da mão ao ser guardado. Também voltaram os movimentos que sumiam na terceira pessoa depois de usar a primeira.
@@ -385,7 +386,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Fechar os dedos na empunhadura, acertar o braço que entra no peito depois da investida com a montante e dar mais agilidade aos chefes.
+- Fechar os dedos na empunhadura, acertar o braço que entra no peito depois da investida com a montante.
 - Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
