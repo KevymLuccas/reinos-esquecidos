@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.48 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.49 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -90,6 +90,9 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
   </tr>
   <tr>
     <td width="100%" colspan="2" align="center" valign="top"><img src="midia/empunhadura.jpg" width="640" alt="Guerreiro segurando a montante com as duas mãos no cabo"><br><sub>Arma grande pede as duas mãos. Agora elas ficam lá.</sub></td>
+  </tr>
+  <tr>
+    <td width="100%" colspan="2" align="center" valign="top"><img src="midia/pulo.jpg" width="640" alt="Quatro momentos do pulo correndo: impulso, subida, alto do salto e descida"><br><sub>Pulo correndo: toma impulso, recolhe as pernas, amortece a queda e segue correndo.</sub></td>
   </tr>
 </table>
 
@@ -301,10 +304,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.48, de 31 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.49, de 31 de dezembro de 2026.**
 
 **31 de dezembro**
 
+- **2.2.49** · **Combate e pulo.** O golpe de perto agora só acerta quando a arma chega de verdade no inimigo. Cada arma pesa de um jeito: montante e machado seguram mais o impacto e soam mais graves; adagas são rápidas e secas. Golpe que rompe a guarda agora rompe mesmo, com aviso e som. E o pulo foi refeito: o herói toma impulso, recolhe as pernas no alto, amortece a queda e não perde o embalo quando salta correndo.
 - **2.2.48** · **Braços e empunhadura.** Os braços de heróis, moradores e inimigos agora respeitam os limites do corpo: os pulsos pararam de torcer e os cotovelos dobram de um jeito bem mais natural. Nas armas grandes, como a montante, o machado e a lança, a segunda mão fica no cabo, e o arco não escapa mais da mão ao ser guardado. Também voltaram os movimentos que sumiam na terceira pessoa depois de usar a primeira.
 - **2.2.47** · **Defesa, fôlego e sopro.** Defender passou a segurar cerca de 90% do golpe, e a guarda só quebra quando o vigor acaba. **Vigor** e **energia** viraram barras separadas: correr não come mais a energia das habilidades e a corrida dura bem mais. Há seis evoluções novas, de cinco níveis, e o aviso **"Rompe a guarda"** nos golpes que o escudo não segura. Sombras, Aparições, Sibilo, Nezhar e o espectro do Balton não somem mais sem parar: são no máximo dois saltos seguidos, com aviso antes e um bom descanso depois. E o **sopro dos dragões** agora sai de dentro da boca, montado ou inimigo, no chão e em voo.
 
@@ -380,7 +384,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Fechar os dedos na empunhadura, melhorar o contato dos golpes e a agilidade dos chefes.
+- Fechar os dedos na empunhadura, acertar o braço que entra no peito depois da investida com a montante e dar mais agilidade aos chefes.
 - Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 
 **Na fila da forja**
