@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.49 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.50 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -163,7 +163,7 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 
 - **Lutar.** Ataque leve (inclusive em disparada e logo ao sair da esquiva), golpe pesado, golpe de perto, esquiva e aparo. São 18 tipos de arma, cada um com golpe e timbre próprios, além de três armas míticas com três habilidades cada, guardadas por quem você tem de vencer. Adagas, garras e punhos riscam o ar com as duas mãos ao mesmo tempo, o escudo fecha firme no flanco e responde com coice elástico em primeira pessoa, bloqueios e aparadas soltam faísca e tinido metálico que destacam o choque do aço, e cavernas e salões devolvem o eco da briga. Quando um chefe ou inimigo verga o corpo exausto, é a brecha para finalizar.
 - **Defender.** Guarda levantada segura cerca de 90% do golpe. Cada pancada custa vigor, conforme o peso dela, e a guarda só cai quando o vigor acaba. Aparar no tempo certo não deixa passar nada e ainda devolve vigor. Golpe marcado com **"Rompe a guarda"** não se segura: esquive.
-- **Cuidar do fôlego.** Vigor e energia são barras separadas. Correr, defender e esquivar gastam vigor; habilidade gasta energia; andar não gasta nada. Os pontos de habilidade também evoluem vigor, energia, a recuperação dos dois, o custo das habilidades e a guarda, em cinco níveis cada.
+- **Cuidar do fôlego.** Vigor e energia são barras separadas. Correr, defender e esquivar gastam vigor; habilidade gasta energia; andar não gasta nada. Os pontos de habilidade também evoluem vigor, energia, a recuperação dos dois, o custo das habilidades e a guarda, em cinco níveis cada. Os pontos são raros: um a cada dois níveis até o 50 (depois, a cada cinco), além dos que vêm de inimigos à sua altura, chefes novos e missões.
 - **Forjar.** Corte madeira, minere, esfole feras e faça a própria arma. Ela guarda o nome de quem a fez. Há também marcenaria, alquimia e encantamento.
 - **Ler os sinais.** Nenhuma criatura aparece do nada. Os mortos rompem a terra, os lobos saltam da toca, as aranhas descem por um fio, as sombras se formam na fumaça e os dragões carregam o peso nas patas e no peito antes do bote ou do sopro. Quem vê o aviso tem um instante para se preparar.
 - **Contar com a guarda.** Os monstros respeitam o muro das cidades e dos acampamentos de gente. O que cruzar a linha é caçado por guardas.
@@ -304,10 +304,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.49, de 31 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.50, de 31 de dezembro de 2026.**
 
 **31 de dezembro**
 
+- **2.2.50** · **Cada ponto conta.** Pontos de habilidade ficaram raros (um a cada dois níveis até o 50 e, depois, a cada cinco; o resto vem de inimigos à sua altura, chefes novos e missões) e cada um vale bem mais: o quinto grau dá maestria, com recarga 25% menor. O nível máximo subiu para 150, embora o mundo ainda vá até por volta do 42. Inimigo muito fraco rende pouca experiência, e bicho comum de nível baixo não solta mais relíquia. Quem já jogava não perde nível, pontos nem itens. Lobos, aranhas e escorpiões recuam quando um do bando cai, o dragão Azkhar avisa antes de mergulhar e o pé não escorrega mais na freada.
 - **2.2.49** · **Combate e pulo.** O golpe de perto agora só acerta quando a arma chega de verdade no inimigo. Cada arma pesa de um jeito: montante e machado seguram mais o impacto e soam mais graves; adagas são rápidas e secas. Golpe que rompe a guarda agora rompe mesmo, com aviso e som. E o pulo foi refeito: o herói toma impulso, recolhe as pernas no alto, amortece a queda e não perde o embalo quando salta correndo.
 - **2.2.48** · **Braços e empunhadura.** Os braços de heróis, moradores e inimigos agora respeitam os limites do corpo: os pulsos pararam de torcer e os cotovelos dobram de um jeito bem mais natural. Nas armas grandes, como a montante, o machado e a lança, a segunda mão fica no cabo, e o arco não escapa mais da mão ao ser guardado. Também voltaram os movimentos que sumiam na terceira pessoa depois de usar a primeira.
 - **2.2.47** · **Defesa, fôlego e sopro.** Defender passou a segurar cerca de 90% do golpe, e a guarda só quebra quando o vigor acaba. **Vigor** e **energia** viraram barras separadas: correr não come mais a energia das habilidades e a corrida dura bem mais. Há seis evoluções novas, de cinco níveis, e o aviso **"Rompe a guarda"** nos golpes que o escudo não segura. Sombras, Aparições, Sibilo, Nezhar e o espectro do Balton não somem mais sem parar: são no máximo dois saltos seguidos, com aviso antes e um bom descanso depois. E o **sopro dos dragões** agora sai de dentro da boca, montado ou inimigo, no chão e em voo.
