@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.52 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.53 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -91,6 +91,14 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/defesa.jpg" width="420" alt="Aviso vermelho Rompe a Guarda sobre um Esquecido na praça, com as barras de vida, vigor e energia no canto da tela"><br><sub>Quando aparece "Rompe a guarda", não adianta segurar o escudo: saia da frente.</sub></td>
   </tr>
   <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/menu.jpg" width="420" alt="Tela de título com o menu novo sobre a Vila de Auren"><br><sub>O menu novo, com a vila ao fundo.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/herois.jpg" width="420" alt="Tela de seleção de personagem com um mago na praça e a ficha dele ao lado"><br><sub>Cada herói com a sua ficha: onde parou, o que veste e quanto já andou.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/conversa.jpg" width="420" alt="Mirela conversa com o herói na porta da hospedaria, com a legenda embaixo"><br><sub>As conversas têm voz, gesto e legenda no tempo da fala.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/bussola.jpg" width="420" alt="Herói na estrada da floresta com a bússola no alto da tela apontando a missão"><br><sub>A bússola mostra o rumo e a distância. Dá para desligar e se perder por conta própria.</sub></td>
+  </tr>
+  <tr>
     <td width="100%" colspan="2" align="center" valign="top"><img src="midia/empunhadura.jpg" width="640" alt="Guerreiro segurando a montante com as duas mãos no cabo"><br><sub>Arma grande pede as duas mãos. Agora elas ficam lá.</sub></td>
   </tr>
   <tr>
@@ -109,7 +117,16 @@ A classe define sua arma, suas quatro habilidades e seus talentos. Não dá para
 | **Mago** | Estudou o que destruiu os antigos. | Cajados e varinha |
 | **Assassino** | Rápido, silencioso e muito mais frágil do que parece. | Adagas, kunais e katana |
 
-Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errante sem Passado. Ela muda seus atributos, suas moedas e o que alguns moradores dizem a você.
+Depois vem o resto de quem você é, numa criação em dez passos com o herói girando na sua frente:
+
+- **Quatro povos**, qualquer um em qualquer classe: **Humano**, **Elfo de Lúmora**, **Anão de Karvorn** e **Orc de Vargard**. O que se ganha de um lado se perde do outro.
+- **Corpo e rosto de verdade**: altura, porte, peso, músculos, ombros, quadril, pernas, traços do rosto, olhos e pele.
+- **Cabelo, barba, bigode, cicatrizes, sardas, tatuagens, pintura, traje e voz.**
+- **Sete origens**: Filho das Fronteiras, Herdeiro de uma Casa Caída, Errante sem Passado e as origens de Karvorn, Lúmora, Zharak e Vargard. A origem muda atributos, moedas e o que alguns moradores dizem a você.
+
+Herói antigo continua exatamente como era.
+
+<p align="center"><img src="midia/criacao.jpg" width="720" alt="Criação de personagem no passo de espécie, com um guerreiro humano girando ao lado"><br><sub>Primeiro passo: de que povo você veio.</sub></p>
 
 ## Até onde vão as estradas
 
@@ -121,7 +138,9 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 | **Zharak** | Deserto vermelho. Água virou moeda, e a moeda virou sangue. | Zahir |
 | **Vargard** | Neve e lagos congelados. Os mortos do norte não ficam mortos. | Hrimgard |
 
-- **Três atos, 49 missões.** No segundo ato, quatro cidades pedem socorro na mesma noite. Você decide qual estrada tomar primeiro.
+- **Oito atos, 80 missões principais, até o nível 150.** No segundo ato, quatro cidades pedem socorro na mesma noite e você decide qual estrada tomar primeiro. Depois do Senhor das Cinzas vêm a Coroa Partida, os Cinco Ancestrais, as Fendas Abertas, o caminho acima das nuvens e a Primeira Porta.
+- **Um começo contado dentro do jogo.** Herói novo vê um prólogo com os próprios moradores e aprende os gestos um cartão por vez. As Fendas, as cartas, a chegada às quatro cidades e os primeiros chefes têm cenas, que dá para pular.
+- **Bússola, alfinetes e um atlas.** A bússola aponta a missão escolhida, o mapa virou um pergaminho com filtros, dá para marcar até oito alfinetes e o caminho desvia pelos portões.
 - **51 lugares para descobrir** fora das cidades. Procure o Poço das Vozes e a Ponte sem Rio.
 - **Uma aldeia que não está em mapa nenhum.** Fica na mata de Lúmora. Tem pão quente, criança na rua e um conselho só: saia antes do escuro.
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
@@ -133,6 +152,8 @@ Depois vem a origem: Filho das Fronteiras, Herdeiro de uma Casa Caída ou Errant
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. Os moradores carregam cestos, caixas e baldes pelo caminho, os ferreiros batem e temperam o ferro em brasa com vapor, viajantes aquecem as mãos nas fogueiras de estrada e, de noite ou na chuva, cada banca fecha.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
 - **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que lidera a alcateia e luta de pé nas três formas, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que arrasta a montante faiscando nas lajes do castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
+
+<p align="center"><img src="midia/atlas.jpg" width="720" alt="Atlas em pergaminho com os cinco reinos, estradas, cidades e a lista de missões ao lado"><br><sub>O atlas, com os cinco reinos, os filtros e a missão que você escolheu seguir.</sub></p>
 
 ## O mapa de quem voltou
 
@@ -198,11 +219,11 @@ O mundo é o de quem abriu a sala. Se um aliado cair, dá para reerguê-lo. Se a
 
 Com uma conta, você para num computador ou celular e continua em outro, com o mesmo herói. Não pedimos e-mail.
 
-1. Na tela do título, abra **Conta** e escolha **Criar conta**.
+1. Na tela do título, abra **Gerenciar conta** e escolha **Criar conta**.
 2. Invente um apelido, de 3 a 16 caracteres, e uma senha, de 10 ou mais.
 3. Guarde o código de recuperação que aparece na tela (dá para copiar com um toque ou baixar). Só ele abre a conta se você esquecer a senha.
 4. Marque os heróis deste navegador que vão para ela e escolha **Guardar na conta**.
-5. No outro computador ou celular, abra **Conta** e escolha **Entrar**.
+5. No outro computador ou celular, abra **Gerenciar conta** e escolha **Entrar**.
 
 Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senha, sair de todos os aparelhos, baixar os heróis e apagar a conta. Jogar sem conta continua igual.
 
@@ -225,6 +246,7 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
 | <kbd>B</kbd> | Golpe de perto (empurra quem colou) | <kbd>Esc</kbd> | Pausa (solta o mouse) |
 | <kbd>Y</kbd> <kbd>N</kbd> | Aceitar ou recusar duelo | <kbd>7</kbd> | Primeira ou terceira pessoa |
+| <kbd>0</kbd> | Trocar a missão que a bússola segue | Segurar <kbd>Espaço</kbd> | Pular uma cena |
 | <kbd>G</kbd> | Telecinese (Mago, a partir do nível 12) | <kbd>Caps Lock</kbd> | Andar devagar (segure) |
 
 ### Com controle
@@ -244,7 +266,7 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico direito | Primeira ou terceira pessoa |
 | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Telecinese (Mago, a partir do nível 12) | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico esquerdo | Andar devagar (liga ou desliga) |
 
-Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <kbd>RT</kbd> são a segunda e a terceira habilidade dela, e o golpe de perto fica só no teclado. Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
+<kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>Menu</kbd> / <kbd>Options</kbd> troca a missão que a bússola segue, e segurar <kbd>A</kbd> pula uma cena. Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <kbd>RT</kbd> são a segunda e a terceira habilidade dela, e o golpe de perto fica só no teclado. Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
 ### No celular
 
@@ -306,10 +328,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.52, de 31 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.53, de 31 de dezembro de 2026.**
 
 **31 de dezembro**
 
+- **2.2.53** · **A jornada inteira.** Menu novo, com **Selecionar personagem** e **Cooperativo**. Criação de personagem em dez passos, com quatro povos e sete origens. A história foi de 3 para **8 atos** e o nível vai até **150**. Herói novo ganha prólogo e tutorial, os marcos da campanha têm cenas e as conversas têm voz e legenda. Chegaram a **bússola**, os alfinetes e o mapa em atlas. O passo agora soa no instante em que o pé toca o chão, e cada arma e cada coisa atingida tem o seu som. Quem já jogava mantém herói, itens e progresso. No co-op, todos precisam estar na mesma versão.
 - **2.2.52** · **Para quem está chegando.** O herói novo agora acorda de frente para Mirela, na porta da hospedaria. As crianças das cidades deixaram de parecer velhos em miniatura e Vó Luzia, de Mansidão, agora é uma senhora. A Torre do Sineiro e dois bandos de Karvorn voltaram a ser alcançáveis a pé, e o Cão da Cova vencido não enfia mais a cabeça no chão.
 - **2.2.51** · **Chefes mais ágeis.** O Rei das Cinzas luta mais depressa nas três fases, sem pausas mortas, e o Passo do Abismo agora tem limite. Balton emenda os golpes e descansa pouco, o passo na sombra ficou raro e avisado, e os servos estão mais perigosos, principalmente o Cavaleiro. **Lucas Wolf** transformado ficou bem maior: dispara nas quatro patas, freia, se ergue e só então ataca, com uivos e falas novas com legenda.
 - **2.2.50** · **Cada ponto conta.** Pontos de habilidade ficaram raros (um a cada dois níveis até o 50 e, depois, a cada cinco; o resto vem de inimigos à sua altura, chefes novos e missões) e cada um vale bem mais: o quinto grau dá maestria, com recarga 25% menor. O nível máximo subiu para 150, embora o mundo ainda vá até por volta do 42. Inimigo muito fraco rende pouca experiência, e bicho comum de nível baixo não solta mais relíquia. Quem já jogava não perde nível, pontos nem itens. Lobos, aranhas e escorpiões recuam quando um do bando cai, o dragão Azkhar avisa antes de mergulhar e o pé não escorrega mais na freada.
@@ -389,6 +412,9 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
+- Dois povos novos para criar: o sáurio de Zharak e o rajar de Eldoria, um povo felino.
+- Armas de uma mão descansando apontadas para baixo e o véu da Aparição refeito.
+- Cenas também nos Atos IV a VIII.
 - Fechar os dedos na empunhadura, acertar o braço que entra no peito depois da investida com a montante.
 - Poderes especiais novos para o Guerreiro, o Arqueiro e o Assassino.
 
