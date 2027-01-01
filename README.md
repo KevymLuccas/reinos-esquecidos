@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.56 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.57 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -103,6 +103,10 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/assassino-adagas.jpg" width="420" alt="Assassino cortando o ar com as duas adagas no meio da mata"><br><sub>O Assassino com os golpes refeitos.</sub></td>
   </tr>
   <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/ilha-guardiao.jpg" width="420" alt="Herói diante do Arauto do Ceifador, que ergue a espada no alto de uma ilha do céu"><br><sub>O Arauto do Ceifador só abre a couraça depois que o raio o acerta.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/cena-chefe.jpg" width="420" alt="Cena de apresentação de Nezhar, o Mago Diabólico, numa ilha do céu, com legenda"><br><sub>Os grandes chefes agora se apresentam antes de tentar matar você.</sub></td>
+  </tr>
+  <tr>
     <td width="100%" colspan="2" align="center" valign="top"><img src="midia/empunhadura.jpg" width="640" alt="Guerreiro segurando a montante com as duas mãos no cabo"><br><sub>Arma grande pede as duas mãos. Agora elas ficam lá.</sub></td>
   </tr>
   <tr>
@@ -157,12 +161,13 @@ Herói antigo continua exatamente como era.
 | **Vargard** | Neve e lagos congelados. Os mortos do norte não ficam mortos. | Hrimgard |
 
 - **Oito atos, 80 missões principais, até o nível 150.** No segundo ato, quatro cidades pedem socorro na mesma noite e você decide qual estrada tomar primeiro. Depois do Senhor das Cinzas vêm a Coroa Partida, os Cinco Ancestrais, as Fendas Abertas, o caminho acima das nuvens e a Primeira Porta.
-- **Um começo contado dentro do jogo.** Herói novo vê um prólogo com os próprios moradores e aprende os gestos um cartão por vez. As Fendas, as cartas, a chegada às quatro cidades e os primeiros chefes têm cenas, que dá para pular.
+- **Um começo contado dentro do jogo.** Herói novo vê um prólogo com os próprios moradores e aprende os gestos um cartão por vez. As Fendas, as cartas, a chegada às quatro cidades, os grandes chefes e as viradas da história até o último ato têm cenas, que dá para pular.
 - **Bússola, alfinetes e um atlas.** A bússola aponta a missão escolhida, o mapa virou um pergaminho com filtros, dá para marcar até oito alfinetes e o caminho desvia pelos portões.
 - **51 lugares para descobrir** fora das cidades. Procure o Poço das Vozes e a Ponte sem Rio.
 - **Uma aldeia que não está em mapa nenhum.** Fica na mata de Lúmora. Tem pão quente, criança na rua e um conselho só: saia antes do escuro.
 - **Alcateias com toca e nome.** Seis pelos reinos, fora a maior. De dia quase todos dormem. De noite caçam juntos, e a toca só entra no seu mapa depois que você a acha.
 - **Um céu com sete ilhas** acima das nuvens, com templo, fortaleza e bosque. Só se chega voando, e o lugar já tem dono.
+- **Um guardião em cada ilha.** No marco de seis delas dá para chamar quem vigia o lugar, e cada um pede um jeito próprio de lutar: um só abre a couraça com o raio, outro manda você correr do olho de Vorath. Quem vence leva uma peça que não se acha em outro canto.
 - **Claustro dos Ventos.** Atrás do altar do Templo da Aurora, uma Fenda do Ar leva a uma masmorra suspensa: patamares, guardas, armadilhas, um ninho escondido e **O Último Vigia**. Lá em cima há também a **Prova dos Cinco Ventos**, um circuito de voo entre anéis, e um cofre com uma página da história em cada uma das sete ilhas.
 - **Cinco dragões ancestrais** que dormem pelo mundo e trocam de covil. Boato de taverna, marca no chão e o faro da sua montaria levam até eles. Nenhum se compra nem se ganha à força.
 - **Campos vivos fora dos muros.** O vento varre as encostas em ondas, o capim alto e as moitas abrem na sua passagem, a chuva e os passos desenham anéis na água rasa e cada região respira do seu jeito: esporos luminosos sobem das raízes em Lúmora, o frio mostra o sopro em Vargard, véus de areia correm em Zharak e aves e coelhos do campo disparam ao som de golpes. Pelas matas também pastam manadas de cavalos com seus potros, raposas cor de ferrugem, a raposa-da-névoa e o pégaso selvagem da madrugada.
@@ -362,7 +367,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.56, de 1 de janeiro de 2027.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.57, de 1 de janeiro de 2027.**
+
+**1 de janeiro**
+
+- **2.2.57** · **Guardiões no céu e a história em cena.** Seis ilhas acima das nuvens ganharam guardião, com jeito próprio de lutar e um baú no fim. Os Atos IV a VIII agora têm cenas nas viradas da história e na chegada dos grandes chefes, todas dá para pular. Também: a câmera não atravessa mais os telhados das casas, a segunda mão fica mais firme na lança, o pomo da espada deixou de ser uma bola branca, os lobisomens se transformam melhor e o dragão ancestral agora deixa mesmo a escama na mochila. No co-op, todos precisam estar na mesma versão.
 
 **31 de dezembro**
 
@@ -449,9 +458,8 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 
 **Sobre a bigorna agora**
 
-- Cenas também nos Atos IV a VIII.
-- A segunda mão firme na lança durante o golpe pesado, e uma câmera que não atravesse telhados.
-- Combate e desafios próprios nas outras ilhas do céu.
+- Escudo, braço e cajado sem atravessar a mão nem passar na frente do rosto.
+- Um jogo mais leve, para segurar melhor os quadros por segundo.
 
 **Na fila da forja**
 
