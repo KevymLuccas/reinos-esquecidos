@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.55 · atualizada em 31 de dezembro de 2026 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.56 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -99,6 +99,10 @@ Há mil anos, um império abriu portas que não devia e virou ruína em uma úni
     <td width="50%" align="center" valign="top"><img src="midia/bussola.jpg" width="420" alt="Herói na estrada da floresta com a bússola no alto da tela apontando a missão"><br><sub>A bússola mostra o rumo e a distância. Dá para desligar e se perder por conta própria.</sub></td>
   </tr>
   <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/lucas-golpe.jpg" width="420" alt="Lucas Wolf de pé, com os dois braços erguidos para o golpe pesado, diante das casas de Mansidão"><br><sub>Lucas Wolf arma o golpe pesado sem largar a postura.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/assassino-adagas.jpg" width="420" alt="Assassino cortando o ar com as duas adagas no meio da mata"><br><sub>O Assassino com os golpes refeitos.</sub></td>
+  </tr>
+  <tr>
     <td width="100%" colspan="2" align="center" valign="top"><img src="midia/empunhadura.jpg" width="640" alt="Guerreiro segurando a montante com as duas mãos no cabo"><br><sub>Arma grande pede as duas mãos. Agora elas ficam lá.</sub></td>
   </tr>
   <tr>
@@ -132,6 +136,13 @@ Herói antigo continua exatamente como era.
   <tr>
     <td width="50%" align="center" valign="top"><img src="midia/povo-sauro.jpg" width="420" alt="Criação de personagem com um Sáurio de Zharak de focinho comprido e crista vermelha"><br><sub>Sáurio de Zharak: couro grosso e paciência de quem espera na areia.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/povo-rajar.jpg" width="420" alt="Tela de seleção com um Rajar de Eldoria, felino de armadura na praça"><br><sub>Rajar de Eldoria: salta antes de pensar.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/capa-viva.jpg" width="420" alt="Guerreiro correndo de costas pela mata, com a capa escura solta no ar"><br><sub>A capa agora é pano: levanta na corrida e balança quando você para.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/mao-no-cabo.jpg" width="420" alt="Mão enluvada do guerreiro com os dedos fechados em volta do cabo da espada"><br><sub>Os dedos fecham no cabo.</sub></td>
   </tr>
 </table>
 
@@ -351,10 +362,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.55, de 31 de dezembro de 2026.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.56, de 1 de janeiro de 2027.**
 
 **31 de dezembro**
 
+- **2.2.56** · **Mãos, capa e postura.** Os dedos agora fecham no cabo das armas, e os moradores seguram de verdade a vassoura, o martelo, o cesto e a tocha. A capa do guerreiro e o manto do mago viraram pano com peso: não partem mais no passo, levantam na corrida e balançam quando você para. **Lucas Wolf** e a alcateia ganharam golpes, andar e corrida próprios, sem a coluna torcida, e os golpes do **Assassino** foram refeitos. Também: depois do nível 50 os inimigos batem mais e os chefes aguentam mais; as barras de vida, vigor e energia ficaram maiores, com o número dentro; no céu o minimapa mostra as ilhas; a câmera não se enfia nas rochas; e o braço não atravessa mais o peito depois da investida. No co-op, todos precisam estar na mesma versão.
 - **2.2.55** · **Poderes de classe e uma masmorra no céu.** Guerreiro, Arqueiro e Assassino ganharam o seu poder de nível 12, na mesma tecla da Telecinese. Nas Ilhas Acima das Nuvens abriu o **Claustro dos Ventos**, com chefe próprio, além da Prova dos Cinco Ventos e de um cofre em cada ilha. Na tela: o nome da região ficou menor no celular e espera a conversa acabar, avisos longos aparecem um de cada vez, a mochila e a loja dizem por que um item não serve, e atributos usam vírgula. No co-op, todos precisam estar na mesma versão.
 - **2.2.54** · **Dois povos novos.** Agora dá para criar um **Sáurio de Zharak** ou um **Rajar de Eldoria**, o povo felino, com opções próprias de focinho, cauda, crista ou juba. Espada e machado de uma mão descansam apontados para o chão. A Aparição ganhou um véu novo e o Draugr, o Soterrado, o Besteiro e o Escudeiro ganharam peças com volume. Em telas baixas, o mapa e a pausa não cortam mais as linhas. No co-op, todos precisam estar na mesma versão.
 - **2.2.53** · **A jornada inteira.** Menu novo, com **Selecionar personagem** e **Cooperativo**. Criação de personagem em dez passos, com quatro povos e sete origens. A história foi de 3 para **8 atos** e o nível vai até **150**. Herói novo ganha prólogo e tutorial, os marcos da campanha têm cenas e as conversas têm voz e legenda. Chegaram a **bússola**, os alfinetes e o mapa em atlas. O passo agora soa no instante em que o pé toca o chão, e cada arma e cada coisa atingida tem o seu som. Quem já jogava mantém herói, itens e progresso. No co-op, todos precisam estar na mesma versão.
@@ -438,7 +450,7 @@ O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de test
 **Sobre a bigorna agora**
 
 - Cenas também nos Atos IV a VIII.
-- Fechar os dedos na empunhadura, acertar o braço que entra no peito depois da investida com a montante.
+- A segunda mão firme na lança durante o golpe pesado, e uma câmera que não atravesse telhados.
 - Combate e desafios próprios nas outras ilhas do céu.
 
 **Na fila da forja**
