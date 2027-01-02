@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.59 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.60 · atualizada em 2 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -125,7 +125,7 @@ A classe define sua arma, suas quatro habilidades e seus talentos. Não dá para
 | **Mago** | Estudou o que destruiu os antigos. | Cajados e varinha |
 | **Assassino** | Rápido, silencioso e muito mais frágil do que parece. | Adagas, kunais e katana |
 
-Depois vem o resto de quem você é, numa criação em dez passos com o herói girando na sua frente:
+Depois vem o resto de quem você é, numa criação em dez passos com o herói girando na sua frente (ou em três, se você quiser começar com o visual que já está na tela):
 
 - **Seis povos**, qualquer um em qualquer classe: **Humano**, **Elfo de Lúmora**, **Anão de Karvorn**, **Orc de Vargard**, **Sáurio de Zharak** (focinho, escamas, crista e cauda) e **Rajar de Eldoria** (o povo felino). O que se ganha de um lado se perde do outro.
 - **Corpo e rosto de verdade**: altura, porte, peso, músculos, ombros, quadril, pernas, traços do rosto, olhos e pele.
@@ -175,7 +175,7 @@ Herói antigo continua exatamente como era.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. Os moradores carregam cestos, caixas e baldes pelo caminho, os ferreiros batem e temperam o ferro em brasa com vapor, viajantes aquecem as mãos nas fogueiras de estrada e, de noite ou na chuva, cada banca fecha.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
-- **Um velho de boca suja.** Shinato anda pelo mundo, aparece do nada perto de você, xinga e joga pedra. Se encostar um dedo nele, levanta um chefe de quatro braços com asas: escudo, espada, lança e cajado, cada um com o seu golpe. Dá para fugir. Quem vence leva o **Arsenal Celestial**, uma vez por herói.
+- **Um velho de boca suja.** Em metade das sessões, uma única vez, Shinato aparece do nada perto de você, xinga, joga pedra e vai embora. Se bater nele três vezes de propósito, levanta um chefe de quatro braços com asas: escudo, espada, lança e cajado, cada um com o seu golpe. Ele é **nível 150**: tem vida de sobra, se regenera, não fica parado nem atordoado, e abaixo do 150 se cura mais rápido do que você consegue bater. Dá para fugir. Quem vence leva o **Arsenal Celestial**, uma vez por herói, e a arma só mostra a força toda nas mãos de um nível 150.
 - **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que lidera a alcateia e luta de pé nas três formas, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que arrasta a montante faiscando nas lajes do castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
 
 <table>
@@ -234,9 +234,9 @@ Cada reino traz também a planta da cidade, com quem trabalha atrás de cada por
 - **Saber fugir.** Longe das estradas rondam três caçadores raros que quase ninguém derruba: Varkas muda de postura e fica mais feroz a cada placa de armadura que perde, Sibilo corta agachado com as duas lâminas e Nezhar conjura deslizando entre velas acesas. Se um deles vir você, corra para onde há gente: ele não entra.
 - **Acampar.** Nas barracas dos acampamentos, deitar faz a noite passar e devolve o fôlego; nas fogueiras, depois de descansar, também dá para dormir até a madrugada. Em grupo, o sono na barraca só passa quando todos deitam. Com monstro por perto, não.
 - **Montar.** Cavalo de estrada, réptil de guerra, lobo montês, raposa-da-névoa, pégaso e dragão. Cada um tem o seu terreno, sente fome, cria laço com quem cuida dele e usa uma sela própria, vendida nos estábulos, para liberar a segunda habilidade. Cavalo selvagem aceita quem chega devagar com erva na mão; o lobo exige vencer o líder da matilha sem matá-lo; a raposa-da-névoa aparece de madrugada em Lúmora para quem deixa comida no chão e se afasta; o pégaso bebe em lago parado antes do sol nascer e foge de quem corre; e o dragão ancestral escuta antes de obedecer. Lá no alto, os ventos erguem quem voa e as nuvens seguram quem cai.
-- **Ter companhia.** Ysolde, a Caçadora, acompanha o seu passo, aproveita quando você deixa um inimigo tonto e luta ao seu lado. Se ela cair diante de um chefe e ninguém a reerguer a tempo, não volta.
+- **Ter companhia.** Ysolde, a Caçadora, acompanha o seu passo, aproveita quando você deixa um inimigo tonto e luta ao seu lado. Se ela cair diante de um chefe, a contagem aparece na tela: reerga a tempo ou ela não volta.
 
-Morrer custa um quarto das moedas e devolve você ao último descanso. É para doer.
+Morrer custa um quarto das moedas e devolve você ao último descanso (contra o Rei Sem Coroa, à porta dele). É para doer.
 
 <table>
   <tr>
@@ -375,10 +375,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.59, de 1 de janeiro de 2027.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.60, de 2 de janeiro de 2027.**
 
 **1 de janeiro**
 
+- **2.2.60** · **Shinato na medida e o primeiro ato mais justo.** O Shinato agora só aparece uma vez por sessão, em metade delas, e só se transforma depois de três golpes de propósito. O Rei Sem Coroa ficou menos impiedoso, quem cai volta à porta dele e a Ysolde mostra a contagem para ser salva. As conversas ganharam um enquadramento melhor, há menos caminhada vazia até as ruínas e dá para começar um herói em três telas. O Shinato Supremo virou desafio de fim de jogo (nível 150, vida de sobra, regeneração e muito mais veloz) e o Arsenal Celestial ficou mais fraco, inclusive o de quem já tinha. Os pés não flutuam mais no passo curto, no pulo e no pouso.
 - **2.2.59** · **Shinato não desiste mais.** Depois de atordoado ou de levar um tranco, o Shinato Supremo ficava parado apanhando. Agora ele se recompõe e volta a atacar.
 - **2.2.58** · **Shinato.** Um velho chato anda pelo mundo e, se apanhar, vira um chefe de quatro braços que deixa o Arsenal Celestial. Também: o chão das arenas do céu deixou de ser listrado, os moradores abrem roda no duelo com Lucas Wolf, o marco sai da frente da câmera durante a luta, a onda de fogo e a beira das ilhas de neve ficaram mais bonitas. No co-op, todos precisam estar na mesma versão.
 - **2.2.57** · **Guardiões no céu e a história em cena.** Seis ilhas acima das nuvens ganharam guardião, com jeito próprio de lutar e um baú no fim. Os Atos IV a VIII agora têm cenas nas viradas da história e na chegada dos grandes chefes, todas dá para pular. Também: a câmera não atravessa mais os telhados das casas, a segunda mão fica mais firme na lança, o pomo da espada deixou de ser uma bola branca, os lobisomens se transformam melhor e o dragão ancestral agora deixa mesmo a escama na mochila. No co-op, todos precisam estar na mesma versão.
