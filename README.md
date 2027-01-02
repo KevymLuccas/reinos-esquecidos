@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.58 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.59 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -375,10 +375,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.58, de 1 de janeiro de 2027.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.59, de 1 de janeiro de 2027.**
 
 **1 de janeiro**
 
+- **2.2.59** · **Shinato não desiste mais.** Depois de atordoado ou de levar um tranco, o Shinato Supremo ficava parado apanhando. Agora ele se recompõe e volta a atacar.
 - **2.2.58** · **Shinato.** Um velho chato anda pelo mundo e, se apanhar, vira um chefe de quatro braços que deixa o Arsenal Celestial. Também: o chão das arenas do céu deixou de ser listrado, os moradores abrem roda no duelo com Lucas Wolf, o marco sai da frente da câmera durante a luta, a onda de fogo e a beira das ilhas de neve ficaram mais bonitas. No co-op, todos precisam estar na mesma versão.
 - **2.2.57** · **Guardiões no céu e a história em cena.** Seis ilhas acima das nuvens ganharam guardião, com jeito próprio de lutar e um baú no fim. Os Atos IV a VIII agora têm cenas nas viradas da história e na chegada dos grandes chefes, todas dá para pular. Também: a câmera não atravessa mais os telhados das casas, a segunda mão fica mais firme na lança, o pomo da espada deixou de ser uma bola branca, os lobisomens se transformam melhor e o dragão ancestral agora deixa mesmo a escama na mochila. No co-op, todos precisam estar na mesma versão.
 
