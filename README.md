@@ -19,7 +19,7 @@
 
 <p align="center">RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até quatro, no computador, no celular, no controle ou em VR.</p>
 
-<p align="center"><sub>Versão 2.2.57 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
+<p align="center"><sub>Versão 2.2.58 · atualizada em 1 de janeiro de 2027 · <a href="#o-mapa-de-quem-voltou">o mapa do mundo</a> · <a href="#no-celular">no celular</a> · <a href="#o-que-já-saiu-da-forja">o que já saiu da forja</a> · <a href="#ainda-na-bigorna">o que vem aí</a></sub></p>
 
 <p align="center"><img src="midia/divisor.svg" width="880" alt=""></p>
 
@@ -175,12 +175,20 @@ Herói antigo continua exatamente como era.
 - **Ruas com nome.** As cinco cidades e as quatro estradas têm placa. O nome da rua aparece na tela quando você entra nela, e no mapa quando você aproxima.
 - **Oito feiras, 36 comerciantes.** Uma em cada cidade e três na beira da estrada, cada banca com o seu estoque. Os moradores carregam cestos, caixas e baldes pelo caminho, os ferreiros batem e temperam o ferro em brasa com vapor, viajantes aquecem as mãos nas fogueiras de estrada e, de noite ou na chuva, cada banca fecha.
 - **Catacumbas de três andares** sob as ruínas de Eldoria. No fundo, um rei quer a coroa de volta.
+- **Um velho de boca suja.** Shinato anda pelo mundo, aparece do nada perto de você, xinga e joga pedra. Se encostar um dedo nele, levanta um chefe de quatro braços com asas: escudo, espada, lança e cajado, cada um com o seu golpe. Dá para fugir. Quem vence leva o **Arsenal Celestial**, uma vez por herói.
 - **Chefes nos cinco reinos.** A Matriarca da Teia, o Devorador das Minas e um marechal morto há mil anos, montado num dragão. Fora das missões, **Lucas Wolf**, que lidera a alcateia e luta de pé nas três formas, **Vorath**, o Ceifador dos Céus, e o **Rei das Cinzas**, que arrasta a montante faiscando nas lajes do castelo dele. Atrás de uma porta sem maçaneta, no fundo do vale do norte, espera **Balton**: a chave está em duas metades, e cada metade tem dono.
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top"><img src="midia/claustro.jpg" width="420" alt="Plataformas de pedra suspensas sobre as nuvens, com colunas e estandartes, e o nome Claustro dos Ventos na tela"><br><sub>Claustro dos Ventos: a guarda subiu atrás da porta.</sub></td>
     <td width="50%" align="center" valign="top"><img src="midia/claustro-luta.jpg" width="420" alt="Guerreiro cercado por sombras num pátio de pedra suspenso no céu"><br><sub>E alguém ainda está de vigia.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="midia/shinato-velho.jpg" width="420" alt="Velho magro de barba branca e cajado torto no meio do mato, com a legenda Doeu? Que pena. Chora mais."><br><sub>Shinato. Ignore se conseguir.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="midia/shinato-supremo.jpg" width="420" alt="Shinato Supremo de armadura escura, asas azuis e quatro braços com lança, cajado, espada e escudo"><br><sub>O que acontece quando você não ignora.</sub></td>
   </tr>
 </table>
 
@@ -279,7 +287,7 @@ Em **Minha conta** dá para voltar a uma versão antiga do herói, trocar a senh
 | Clique direito | Golpe pesado (segure: carrega; em inimigo tonto: finaliza) | <kbd>C</kbd> | Personagem |
 | <kbd>F</kbd> | Defender (no tempo certo, apara e abre o contra-ataque) | <kbd>K</kbd> | Habilidades |
 | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> | Usar habilidades (na sela, <kbd>1</kbd> e <kbd>2</kbd> são as da montaria) | <kbd>J</kbd> | Diário de missões |
-| <kbd>R</kbd> | Golpe próprio da arma (com arma mítica, também <kbd>8</kbd> e <kbd>9</kbd>) | <kbd>M</kbd> | Mapa |
+| <kbd>R</kbd> | Golpe próprio da arma (com arma mítica, também <kbd>8</kbd> e <kbd>9</kbd>; o Arsenal Celestial usa ainda <kbd>N</kbd>) | <kbd>M</kbd> | Mapa |
 | <kbd>5</kbd> <kbd>6</kbd> | Poção de vida, poção de energia | <kbd>P</kbd> | Companheiros |
 | <kbd>T</kbd> | Travar a mira | <kbd>O</kbd> | Co-op online |
 | <kbd>V</kbd> | Sacar ou guardar a arma | <kbd>Enter</kbd> | Chat |
@@ -305,7 +313,7 @@ Ligue um controle de Xbox, de PlayStation ou genérico e aperte qualquer botão:
 | <kbd>Menu</kbd> / <kbd>Options</kbd> | Pausa | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico direito | Primeira ou terceira pessoa |
 | <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>LB</kbd> / <kbd>L1</kbd> | Poder da classe (a partir do nível 12) | <kbd>LT</kbd> / <kbd>L2</kbd> + apertar o analógico esquerdo | Andar devagar (liga ou desliga) |
 
-<kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>Menu</kbd> / <kbd>Options</kbd> troca a missão que a bússola segue, e segurar <kbd>A</kbd> pula uma cena. Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <kbd>RT</kbd> são a segunda e a terceira habilidade dela, e o golpe de perto fica só no teclado. Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
+Com o Arsenal Celestial na mão, <kbd>LT</kbd> + apertar o analógico direito solta a quarta habilidade dele, e a câmera se troca nas opções. <kbd>LT</kbd> / <kbd>L2</kbd> + <kbd>Menu</kbd> / <kbd>Options</kbd> troca a missão que a bússola segue, e segurar <kbd>A</kbd> pula uma cena. Com uma arma mítica na mão, <kbd>LT</kbd> + <kbd>RB</kbd> e <kbd>LT</kbd> + <kbd>RT</kbd> são a segunda e a terceira habilidade dela, e o golpe de perto fica só no teclado. Em **Configurações → Controle** dá para escolher o tipo do controle, ajustar a velocidade da câmera e a zona morta, inverter o eixo vertical e desligar a vibração. Se algum botão do seu controle não fizer o que a tela diz, use o **Remapear** de lá: o jogo pede um botão de cada vez e guarda a ordem. O chat continua no teclado.
 
 ### No celular
 
@@ -367,10 +375,11 @@ As mãos respondem aos dedos em cinco poses, com braçais de couro, barras discr
 
 ## O que já saiu da forja
 
-O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.57, de 1 de janeiro de 2027.**
+O jogo recebe uma atualização por vez, e cada uma só vai ao ar depois de testada sozinha. **No ar agora: versão 2.2.58, de 1 de janeiro de 2027.**
 
 **1 de janeiro**
 
+- **2.2.58** · **Shinato.** Um velho chato anda pelo mundo e, se apanhar, vira um chefe de quatro braços que deixa o Arsenal Celestial. Também: o chão das arenas do céu deixou de ser listrado, os moradores abrem roda no duelo com Lucas Wolf, o marco sai da frente da câmera durante a luta, a onda de fogo e a beira das ilhas de neve ficaram mais bonitas. No co-op, todos precisam estar na mesma versão.
 - **2.2.57** · **Guardiões no céu e a história em cena.** Seis ilhas acima das nuvens ganharam guardião, com jeito próprio de lutar e um baú no fim. Os Atos IV a VIII agora têm cenas nas viradas da história e na chegada dos grandes chefes, todas dá para pular. Também: a câmera não atravessa mais os telhados das casas, a segunda mão fica mais firme na lança, o pomo da espada deixou de ser uma bola branca, os lobisomens se transformam melhor e o dragão ancestral agora deixa mesmo a escama na mochila. No co-op, todos precisam estar na mesma versão.
 
 **31 de dezembro**
